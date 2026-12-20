@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.14)  21 JUN 2026 14:36
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.14)  20 DEC 2026 23:48
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -565,98 +565,120 @@ Package fontspec Info:
 (fontspec)             - 'normal' (m/n) with NFSS spec.: <->"BabelStone
 (fontspec)             Han/OT:script=hani;language=dflt;"
 
+(../latex-jyutcitzi/load.tex (../latex-jyutcitzi/johab.tex
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Serif/BI" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Serif/B" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Serif/I" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'JyutcitziJohabSerif(0)' created for font
+(fontspec)             'Jyutcitzi Johab Serif' with options [Script =
+(fontspec)             Default,RawFeature = {+ccmp,+liga,+rlig}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Jyutcitzi Johab
+(fontspec)             Serif/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;"
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Sans/BI" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Sans/B" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Sans/I" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'JyutcitziJohabSans(0)' created for font
+(fontspec)             'Jyutcitzi Johab Sans' with options [Script =
+(fontspec)             Default,RawFeature = {+ccmp,+liga,+rlig}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Jyutcitzi Johab
+(fontspec)             Sans/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;"
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab PMingLiU/BI"
+(fontspec)             (it probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab PMingLiU/B" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab PMingLiU/I" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'JyutcitziJohabPMingLiU(0)' created for
+(fontspec)             font 'Jyutcitzi Johab PMingLiU' with options [Script =
+(fontspec)             Default,RawFeature = {+ccmp,+liga,+rlig}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Jyutcitzi Johab
+(fontspec)             PMingLiU/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;
+"
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab BabelStone/BI"
+(fontspec)             (it probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab BabelStone/B"
+(fontspec)             (it probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab BabelStone/I"
+(fontspec)             (it probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'JyutcitziJohabBabelStone(0)' created for
+(fontspec)             font 'Jyutcitzi Johab BabelStone' with options [Script
+(fontspec)             = Default,RawFeature = {+ccmp,+liga,+rlig}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Jyutcitzi Johab
+(fontspec)             BabelStone/OT:script=DFLT;language=dflt;+ccmp,+liga,+rli
+g;"
+
+))
 
 Package xeCJK Warning: Redefining CJKfamily `\CJKsfdefault' (STXihei).
-
-
-! Package fontspec Error: 
-(fontspec)                The font "JyutcitziWithPMingLiURegular" cannot be
-(fontspec)                found; this may be but usually is not a fontspec
-(fontspec)                bug. Either there is a typo in the font name/file,
-(fontspec)                the font is not installed (correctly), or there is
-(fontspec)                a bug in the underlying font loading engine
-(fontspec)                (XeTeX/luaotfload).
-
-For immediate help type H <return>.
- ...                                              
-                                                  
-l.32 }
-      
-
-A font might not be found for many reasons.
- Check the spelling, where the font is installed etc. etc.
-
- When in doubt, ask someone for help!
-
-
-
-! Package fontspec Error: 
-(fontspec)                The font "JyutcitziWithPMingLiURegular" cannot be
-(fontspec)                found; this may be but usually is not a fontspec
-(fontspec)                bug. Either there is a typo in the font name/file,
-(fontspec)                the font is not installed (correctly), or there is
-(fontspec)                a bug in the underlying font loading engine
-(fontspec)                (XeTeX/luaotfload).
-
-For immediate help type H <return>.
- ...                                              
-                                                  
-l.32 }
-      
-
-A font might not be found for many reasons.
- Check the spelling, where the font is installed etc. etc.
-
- When in doubt, ask someone for help!
-
-
-
-! Package fontspec Error: 
-(fontspec)                The font "JyutcitziWithPMingLiURegular" cannot be
-(fontspec)                found; this may be but usually is not a fontspec
-(fontspec)                bug. Either there is a typo in the font name/file,
-(fontspec)                the font is not installed (correctly), or there is
-(fontspec)                a bug in the underlying font loading engine
-(fontspec)                (XeTeX/luaotfload).
-
-For immediate help type H <return>.
- ...                                              
-                                                  
-l.32 }
-      
-
-A font might not be found for many reasons.
- Check the spelling, where the font is installed etc. etc.
-
- When in doubt, ask someone for help!
-
-
-
-Package fontspec Info: 
-(fontspec)             Font family 'JyutcitziWithPMingLiURegular(0)' created
-(fontspec)             for font 'JyutcitziWithPMingLiURegular' with options
-(fontspec)             [Path = ../fonts/,Extension = .ttf].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->"[../fonts/JyutcitziWithPMingLiURegular.ttf]/OT"
-(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
-(fontspec)             <->"[../fonts/JyutcitziWithPMingLiURegular.ttf]/OT"
-
-
-Package fontspec Info: 
-(fontspec)             Font family 'JyutcitziWithSourceHanSerifTCRegular(0)'
-(fontspec)             created for font 'JyutcitziWithSourceHanSerifTCRegular'
-(fontspec)             with options [Path = ../fonts/,Extension = .ttf].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->"[../fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/
-OT:script=latn;language=dflt;"
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/epigraph/epigraph.sty
 Package: epigraph 2020/01/02 v1.5e typesetting epigraphs
@@ -1585,7 +1607,8 @@ LaTeX Info: Redefining \addtolength on input line 87.
 \@centerbox=\box142
 \c@ROWcellindex@=\count422
 ))
-(out/narihato-orfu-analects.aux)
+(/Users/bon/Documents/latex-books-grand-migration/book-narihato-orfu-analects/o
+ut/narihato-orfu-analects.aux)
 \openout1 = `narihato-orfu-analects.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
@@ -1718,14 +1741,9 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/b/n' undefined
 (Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 53.
 
-(out/narihato-orfu-analects.toc
 
-LaTeX Font Warning: Font shape `TU/JyutcitziWithSourceHanSerifTCRegular(0)/b/n'
- undefined
-(Font)              using `TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/n' inst
-ead on input line 1.
-
-)
+(/Users/bon/Documents/latex-books-grand-migration/book-narihato-orfu-analects/o
+ut/narihato-orfu-analects.toc)
 \tf@toc=\write5
 \openout5 = `narihato-orfu-analects.toc'.
 
@@ -1770,14 +1788,12 @@ LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <14.4> not available
 (Font)              Font shape `TU/lmtt/b/n' tried instead on input line 9.
 
 Underfull \hbox (badness 10000) in paragraph at lines 29--31
-[]\TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/n/10 See the running head / TOC
- entry for this chapter,
+[]\TU/lmr/m/n/10 See the running head / TOC entry for this chap-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 29--31
-\TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/n/10 and the title line above: Go
-etsu glyphs can sit inside
+Underfull \hbox (badness 5681) in paragraph at lines 29--31
+\TU/lmr/m/n/10 ter, and the title line above: Goetsu glyphs can sit inside
  []
 
 [6
@@ -1786,7 +1802,9 @@ etsu glyphs can sit inside
 No file narihato-orfu-analects.ind.
 [8
 
-] [9] [10] (out/narihato-orfu-analects.aux)
+] [9] [10]
+(/Users/bon/Documents/latex-books-grand-migration/book-narihato-orfu-analects/o
+ut/narihato-orfu-analects.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2022/08/05>
@@ -1797,12 +1815,13 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 31999 strings out of 468168
- 764629 string characters out of 5432815
- 1281953 words of memory out of 5000000
- 60131 multiletter control sequences out of 15000+600000
- 639875 words of font info for 126 fonts, out of 8000000 for 9000
+ 32059 strings out of 468168
+ 766606 string characters out of 5432815
+ 1282974 words of memory out of 5000000
+ 60157 multiletter control sequences out of 15000+600000
+ 639963 words of font info for 137 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  121i,12n,125p,511b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on out/narihato-orfu-analects.pdf (10 pages).
+Output written on /Users/bon/Documents/latex-books-grand-migration/book-narihat
+o-orfu-analects/out/narihato-orfu-analects.pdf (10 pages).

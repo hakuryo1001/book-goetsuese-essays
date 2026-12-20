@@ -4,22 +4,25 @@
 % -----------------------------------------------------------------------------
 
 \usepackage{ctex}
+% Jyutcitzi Johab faces.
+\IfFileExists{../latex-jyutcitzi/load.tex}{%
+  \input{../latex-jyutcitzi/load.tex}%
+}{%
+  \IfFileExists{../../latex-jyutcitzi/load.tex}{%
+    \input{../../latex-jyutcitzi/load.tex}%
+  }{%
+    \IfFileExists{../../../latex-jyutcitzi/load.tex}{%
+      \input{../../../latex-jyutcitzi/load.tex}%
+    }{%
+      \input{../../../../latex-jyutcitzi/load.tex}%
+    }%
+  }%
+}
 % Shared preamble (fonts, \jcz, \ruby, CJK). Path works from template dir or project root.
 \IfFileExists{../preamble/fonts-and-ruby.tex}{%
   \input{../preamble/fonts-and-ruby.tex}%
 }{%
   \input{preamble/fonts-and-ruby.tex}%
-}
-% Cover build often has CWD = this folder; shared file may have used project-root paths.
-% Reload Jyutcitzi so cover finds fonts/ when built from "cover-template 6x9 in/".
-\IfFileExists{../fonts/JyutcitziWithSourceHanSerifTCRegular.ttf}{%
-  \newfontfamily{\jcz}{JyutcitziWithSourceHanSerifTCRegular}[Path = ../fonts/, Extension = .ttf]%
-  \newfontfamily{\jczPMingLiU}{JyutcitziWithPMingLiURegular}[Path = ../fonts/, Extension = .ttf]%
-}{%
-  \IfFileExists{fonts/JyutcitziWithSourceHanSerifTCRegular.ttf}{%
-    \newfontfamily{\jcz}{JyutcitziWithSourceHanSerifTCRegular}[Path = fonts/, Extension = .ttf]%
-    \newfontfamily{\jczPMingLiU}{JyutcitziWithPMingLiURegular}[Path = fonts/, Extension = .ttf]%
-  }{}%
 }
 % Ideographic stacking (\jtb, \jlr, \jin, etc.) — same as main book
 \IfFileExists{../submodules/latex-ideographic-description-character/styles/katakana-stacking.tex}{%

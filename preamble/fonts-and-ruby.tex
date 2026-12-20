@@ -5,32 +5,25 @@
 % -----------------------------------------------------------------------------
 
 \setCJKmainfont{BabelStone Han}
+
+% Jyutcitzi Johab faces.
+\IfFileExists{../latex-jyutcitzi/load.tex}{%
+  \input{../latex-jyutcitzi/load.tex}%
+}{%
+  \IfFileExists{../../latex-jyutcitzi/load.tex}{%
+    \input{../../latex-jyutcitzi/load.tex}%
+  }{%
+    \IfFileExists{../../../latex-jyutcitzi/load.tex}{%
+      \input{../../../latex-jyutcitzi/load.tex}%
+    }{%
+      \input{../../../../latex-jyutcitzi/load.tex}%
+    }%
+  }%
+}
 \setCJKsansfont{BabelStone Han}
 
 % Jyutcitzi: \jcz{...} and \jczPMingLiU{...}. If font missing, fallback to pass-through.
 % Tries: ../fonts/ (cover template), fonts/ (project root), ../../fonts/ (e.g. shared).
-\makeatletter
-\IfFileExists{../fonts/JyutcitziWithSourceHanSerifTCRegular.ttf}{%
-  \newfontfamily{\jczPMingLiU}{JyutcitziWithPMingLiURegular}[Path = ../fonts/, Extension = .ttf]
-  \newfontfamily{\jcz}{JyutcitziWithSourceHanSerifTCRegular}[Path = ../fonts/, Extension = .ttf]%
-  \newcommand{\jcz@available}{}%
-}{%
-  \IfFileExists{fonts/JyutcitziWithSourceHanSerifTCRegular.ttf}{%
-    \newfontfamily{\jczPMingLiU}{JyutcitziWithPMingLiURegular}[Path = fonts/, Extension = .ttf]
-    \newfontfamily{\jcz}{JyutcitziWithSourceHanSerifTCRegular}[Path = fonts/, Extension = .ttf]%
-    \newcommand{\jcz@available}{}%
-  }{%
-    \IfFileExists{../../fonts/JyutcitziWithSourceHanSerifTCRegular.ttf}{%
-      \newfontfamily{\jczPMingLiU}{JyutcitziWithPMingLiURegular}[Path = ../../fonts/, Extension = .ttf]
-      \newfontfamily{\jcz}{JyutcitziWithSourceHanSerifTCRegular}[Path = ../../fonts/, Extension = .ttf]%
-      \newcommand{\jcz@available}{}%
-    }{%
-      \newcommand{\jcz}[1]{####1}%
-      \newcommand{\jczPMingLiU}[1]{####1}%
-    }%
-  }%
-}
-\makeatother
 \IfFileExists{../fonts/batang.ttf}{%
   \newfontfamily{\batang}{batang}[Path = ../fonts/, Extension = .ttf]
   \newCJKfontfamily\koreanfont{Batang}[Path = ../fonts/, Extension = .ttf]%
