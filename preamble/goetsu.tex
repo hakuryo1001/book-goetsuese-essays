@@ -1,13 +1,14 @@
 % -----------------------------------------------------------------------------
-% Goetsu Siauzy (吳小字) PUA glyphs — fonts/goets-siauzy.ttf
+% Goetsu Siauzy (吳小字) PUA glyphs — fonts/goetsu-siauzy.ttf
 % Load after preamble/fonts-and-ruby.tex and preamble/jyutcitzi-mode.tex.
 %
-% PUA code points share Unicode space with Jyutcitzi.  Do not call \jczOff here:
-% that switches xeCJK to BabelStone Han, which lacks PUA glyphs, and with
-% fallback disabled they become tofu.  Instead, wrap content in \goetsufont only.
+% Siauzy lives in BMP Private Use.  \goetsuPUAOn selects that face by code
+% point so Han stays BabelStone and Latin stays roman.  Do not switch the
+% whole document to \goetsufont: goetsu-siauzy.ttf also contains Latin and Han.
 %
 %   \begin{goetsu}…\end{goetsu}
 %   \goetsuinline{…}
+%   \goetsuPUAOn
 % -----------------------------------------------------------------------------
 
 \makeatletter
@@ -31,18 +32,22 @@
   \fi
 }
 
-% Prefer the book copy named goets-siauzy.ttf. Fall back to goetsusioji.ttf.
+% Prefer the book copy named goetsu-siauzy.ttf. Fall back to older names.
+\goetsu@try{fonts/}{goetsu-siauzy}
+\goetsu@try{../fonts/}{goetsu-siauzy}
+\goetsu@try{../../fonts/}{goetsu-siauzy}
+\goetsu@try{../../../fonts/}{goetsu-siauzy}
 \goetsu@try{fonts/}{goets-siauzy}
 \goetsu@try{../fonts/}{goets-siauzy}
 \goetsu@try{../../fonts/}{goets-siauzy}
 \goetsu@try{../../../fonts/}{goets-siauzy}
-\goetsu@try{fonts/}{goetsusioji}
-\goetsu@try{../fonts/}{goetsusioji}
-\goetsu@try{../../fonts/}{goetsusioji}
+\goetsu@try{fonts/}{goetsu-siauzy}
+\goetsu@try{../fonts/}{goetsu-siauzy}
+\goetsu@try{../../fonts/}{goetsu-siauzy}
 
 \ifgoetsu@defined\else
   \PackageWarningNoLine{goetsu}{%
-    goets-siauzy.ttf not found (tried fonts/, ../fonts/, ../../fonts/);%
+    goetsu-siauzy.ttf not found (tried fonts/, ../fonts/, ../../fonts/);%
     goetsu environment will pass text through unchanged%
   }%
 \fi
@@ -72,5 +77,66 @@
   }
   { }
 \ExplSyntaxOff
+
+% BMP PUA uses its own XeTeX class so \goetsuPUAOn can switch only those glyphs
+% to goetsu-siauzy.ttf.  Tokens stay installed; the flag is document-local.
+\newif\ifgoetsu@pua@on
+\goetsu@pua@onfalse
+\newXeTeXintercharclass\goetsu@pua@class
+
+\newcommand{\goetsuPUAOn}{%
+  \ifgoetsu@defined
+    \goetsu@assign@pua@class
+    \goetsu@pua@ontrue
+  \fi
+}
+\newcommand{\goetsuPUAOff}{\goetsu@pua@onfalse}
+
+\newcommand{\goetsu@assign@pua@class}{%
+  \count@="E000
+  \loop
+    \XeTeXcharclass\count@=\goetsu@pua@class
+    \ifnum\count@<"F8FF
+    \advance\count@\@ne
+  \repeat
+}
+
+% PUA used to be xeCJK Default. Copy those transitions so CJK groups still
+% open and close around Siauzy, then switch the face only while PUA is on.
+\ExplSyntaxOn
+\tl_new:N \l_goetsu_pua_tl
+\cs_new_protected:Npn \goetsu_install_pua_toks:
+  {
+    \goetsu@assign@pua@class
+    \int_step_inline:nnn { 0 } { 4095 }
+      {
+        \int_compare:nNnF {##1} = { \goetsu@pua@class }
+          {
+            \tl_set:Nx \l_goetsu_pua_tl
+              { \tex_the:D \tex_XeTeXinterchartoks:D ##1 \c_zero_int }
+            \tex_XeTeXinterchartoks:D ##1 \goetsu@pua@class =
+              {
+                \exp_not:o \l_goetsu_pua_tl
+                \ifgoetsu@pua@on \group_begin: \goetsufont \fi
+              }
+            \tl_set:Nx \l_goetsu_pua_tl
+              { \tex_the:D \tex_XeTeXinterchartoks:D \c_zero_int ##1 }
+            \tex_XeTeXinterchartoks:D \goetsu@pua@class ##1 =
+              {
+                \ifgoetsu@pua@on \group_end: \fi
+                \exp_not:o \l_goetsu_pua_tl
+              }
+          }
+      }
+  }
+\ExplSyntaxOff
+
+\newcommand{\goetsu@install@pua@toks}{%
+  \ifgoetsu@defined
+    \csname goetsu_install_pua_toks:\endcsname
+  \fi
+}
+
+\AtBeginDocument{\goetsu@install@pua@toks}
 
 \makeatother

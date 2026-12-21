@@ -13,7 +13,7 @@ from ngven_convert import to_ngven, to_ngven_list
 BOOK = Path(__file__).resolve().parents[1]
 SOURCE = BOOK / "raw" / "source"
 OUT = BOOK / "raw" / "readings"
-DICT = Path("/Users/bon/Documents/goetsuese/goetsuese-siauzy-skills/dictionaries")
+DICT = BOOK / "submodules" / "goetsuese-siauzy-skills" / "dictionaries"
 HAN_RE = re.compile(r"[\u3400-\u9fff]")
 
 # Literary defaults for MSC / classical annotation. Values come from DINISHING
@@ -188,6 +188,7 @@ LOOKED_UP = {
     "拉": ["la", "laq"],    # Wiktionary 拉 ¹la; SH IPA lᴀ; 伊拉 uses laq
     "呉": ["ngu"],          # Japanese variant of 吳; existing 吳 reading ngu
     "弾": ["dae"],          # Japanese variant of 彈; SH 彈 IPA dᴇ; existing 彈 reading dae
+    "弐": ["ni"],           # variant of 貳; chars.json 貳 ni
 }
 
 
@@ -273,6 +274,10 @@ def pick_default(ch: str, readings: list[str], register: str) -> str | None:
 
 
 def main() -> int:
+    if not DICT.is_dir():
+        raise SystemExit(
+            f"missing dictionaries at {DICT}; run git submodule update --init"
+        )
     OUT.mkdir(parents=True, exist_ok=True)
     chars: dict[str, list[str]] = {}
     words: dict[str, list[str]] = {}

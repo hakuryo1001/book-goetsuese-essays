@@ -15,7 +15,9 @@
       "index": 1,
       "src": "https://cdn-images-1.medium.com/max/1400/1*KeTMDe1Qr0d70Jyq_4AHTQ@2x.jpeg",
       "alt": "",
-      "ocr_text": ""
+      "ocr_text": "",
+      "text": "",
+      "layout": "plain"
     },
     {
       "type": "para",

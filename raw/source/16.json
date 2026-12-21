@@ -19,7 +19,9 @@
       "index": 1,
       "src": "https://cdn-images-1.medium.com/max/1400/1*_1ydil4HqCH9Ta045wtrpg@2x.jpeg",
       "alt": "",
-      "ocr_text": "89米\n鸠杖的青铜杖首及杖镦纹样"
+      "ocr_text": "89米\n鸠杖的青铜杖首及杖镦纹样",
+      "text": "1.89米\n鳩杖的青銅杖首及杖鐓紋樣",
+      "layout": "plain"
     },
     {
       "type": "para",
@@ -30,7 +32,9 @@
       "index": 2,
       "src": "https://cdn-images-1.medium.com/max/1400/1*HglZb9g-e8cp7higrGIesQ@2x.jpeg",
       "alt": "",
-      "ocr_text": "2"
+      "ocr_text": "2",
+      "text": "2",
+      "layout": "plain"
     },
     {
       "type": "para",
@@ -45,7 +49,9 @@
       "index": 3,
       "src": "https://cdn-images-1.medium.com/max/1400/1*xMQMe7FGvFodlWdhTWGyQg@2x.jpeg",
       "alt": "",
-      "ocr_text": ""
+      "ocr_text": "",
+      "text": "",
+      "layout": "plain"
     },
     {
       "type": "para",
@@ -84,7 +90,9 @@
       "index": 4,
       "src": "https://cdn-images-1.medium.com/max/1400/1*ah-dTeJXo-HuFKyJne2uKw@2x.jpeg",
       "alt": "",
-      "ocr_text": ""
+      "ocr_text": "",
+      "text": "",
+      "layout": "plain"
     },
     {
       "type": "para",
@@ -99,7 +107,9 @@
       "index": 5,
       "src": "https://cdn-images-1.medium.com/max/1400/1*g26a4Mzd7av6yNUWWR4Ejw@2x.jpeg",
       "alt": "",
-      "ocr_text": ""
+      "ocr_text": "",
+      "text": "",
+      "layout": "plain"
     },
     {
       "type": "para",
@@ -110,7 +120,9 @@
       "index": 6,
       "src": "https://cdn-images-1.medium.com/max/1400/1*wRO87zV62tjyCUZSdrRymg@2x.jpeg",
       "alt": "",
-      "ocr_text": "西施詣吳\n復國雪耻"
+      "ocr_text": "西施詣吳\n復國雪耻",
+      "text": "西施詣吳\n復國雪耻",
+      "layout": "plain"
     }
   ]
 }

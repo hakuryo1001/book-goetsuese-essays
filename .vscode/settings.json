@@ -1,0 +1,9 @@
+{
+  // Applies only when this book folder is itself a workspace root.
+  // In the latex-books-grand-migration window, Cursor loads the parent
+  // .vscode/settings.json instead. Siauzy lives in Goetsu Siauzy / Source Han
+  // Serif CN (BMP PUA). Jyutcitzi Johab is supplementary PUA. BabelStone Han
+  // also inks those BMP slots, so it stays last.
+  "editor.fontFamily": "'Fira Code', 'Goetsu Siauzy', 'Source Han Serif CN', 'Jyutcitzi Johab Serif', 'PingFang HK', 'BabelStone Han', monospace",
+  "terminal.integrated.fontFamily": "'Fira Code', 'Goetsu Siauzy', 'Source Han Serif CN', 'Jyutcitzi Johab Serif', 'PingFang HK', 'BabelStone Han', monospace"
+}

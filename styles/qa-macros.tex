@@ -1,4 +1,14 @@
-% Essay language blocks: 原文 and 吳語.
+% Essay body: no first-line indent, modest paragraph skip.
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+
+% One setup per Wu chapter. Siauzy font selection lives in the preamble.
+\newcommand{\wuessaysetup}{%
+  \linespread{1.28}\selectfont
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.35em}%
+  \raggedright
+}
 
 \newcommand{\qalanglabel}[1]{%
   \par\vspace{0.9em}%
@@ -16,9 +26,14 @@
 
 \makeatletter
 \newcommand{\mixedrestore}{\jcz@restore}
+\newcommand{\mixedruby}{%
+  \renewcommand{\ruby}[2]{%
+    \origRuby{##1}{{\fontsize{6.4}{7.2}\selectfont ##2}}%
+  }%
+}
 \makeatother
 
-% Mixed-script ruby: hanzi base, phonetic annotation.
+% Compatibility aliases. Generated files use ordinary \ruby and raw Siauzy.
 \newcommand{\wuruby}[2]{%
   \origRuby{#1}{{\goetsufont\fontsize{6.4}{7.2}\selectfont #2}}%
 }
@@ -26,10 +41,9 @@
 \newenvironment{mixedwu}{%
   \begingroup
   \jczOff
-  \linespread{1.28}\selectfont
-  \setlength{\parindent}{0pt}%
-  \setlength{\parskip}{0.35em}%
-  \raggedright
+  \goetsuPUAOn
+  \mixedruby
+  \wuessaysetup
 }{%
   \par
   \mixedrestore
@@ -38,11 +52,21 @@
 \newenvironment{srcwu}{%
   \begingroup
   \jczOff
+  \goetsuPUAOn
+  \mixedruby
   \linespread{1.35}\selectfont
   \setlength{\parindent}{0pt}%
   \setlength{\parskip}{0.45em}%
 }{%
   \par
   \mixedrestore
+  \endgroup
+}
+\newenvironment{srczh}{%
+  \begingroup
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.45em}%
+}{%
+  \par
   \endgroup
 }

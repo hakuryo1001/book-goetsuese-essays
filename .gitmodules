@@ -1,3 +1,6 @@
 [submodule "submodules/latex-ideographic-description-character"]
 	path = submodules/latex-ideographic-description-character
 	url = git@github.com:hakuryo1001/latex-ideographic-description-character.git
+[submodule "submodules/goetsuese-siauzy-skills"]
+	path = submodules/goetsuese-siauzy-skills
+	url = https://github.com/hakuryo1001/goetsuese-siauzy-skills.git

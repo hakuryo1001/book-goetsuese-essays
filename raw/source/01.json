@@ -27,7 +27,9 @@
       "index": 1,
       "src": "https://cdn-images-1.medium.com/max/1400/1*Q9-RKL_QHS0t9Jg-m0hvIg@2x.jpeg",
       "alt": "",
-      "ocr_text": "8 Feoyuat Su Ce\nsphemb.&5 Pri"
+      "ocr_text": "8 Feoyuat Su Ce\nsphemb.&5 Pri",
+      "text": "Anno 1600. Van 3 Ianuarii\nIanuarius habet dies XXXI.\nOctober habet dies XXXI.",
+      "layout": "scan"
     },
     {
       "type": "para",
@@ -42,11 +44,13 @@
       "index": 2,
       "src": "https://cdn-images-1.medium.com/max/1400/1*QIY1_0ICW8i3fTeNgLVOIg@2x.jpeg",
       "alt": "",
-      "ocr_text": "Rcgnso\nBIBLTOTHECA\nKEGIA\nMONACE NSIS.\nTeymabs\nfuem finc wsgn。\nCUL.4cfal ambulan pflu forc part.pr\nAtsgsuif ren reaimt wifom.auafl. tufnuf tennpwmiete\nehute citemplart. Sulers fe: momoraif ohycom.\ntoms.ii gun fofrnem egmyt: tntola cmn bolf\ntai bepram contiden-quurfr dugmr doutDar\nfoztuna wolu Iuna Oans watabdt! top arfol aurocarfatwa oe\nrelabisCnunr obourar z uine eutae lubo maunf agem crefhacm poutac\npulotse tc glanmn.\nwofinman.frmanfronmgobutdlmi mauc\nueanz. faurie fepboftokgodtc cbumbraeam yuelati mnmuoenurdtu puai\nafi nroun fi wnfaicuf Sas tlunf:uurtisl f nut suana Eafiek er\nebst ten iangva bae Lhou fune monoou paii mangags fort drrrur fose"
+      "ocr_text": "Rcgnso\nBIBLTOTHECA\nKEGIA\nMONACE NSIS.\nTeymabs\nfuem finc wsgn。\nCUL.4cfal ambulan pflu forc part.pr\nAtsgsuif ren reaimt wifom.auafl. tufnuf tennpwmiete\nehute citemplart. Sulers fe: momoraif ohycom.\ntoms.ii gun fofrnem egmyt: tntola cmn bolf\ntai bepram contiden-quurfr dugmr doutDar\nfoztuna wolu Iuna Oans watabdt! top arfol aurocarfatwa oe\nrelabisCnunr obourar z uine eutae lubo maunf agem crefhacm poutac\npulotse tc glanmn.\nwofinman.frmanfronmgobutdlmi mauc\nueanz. faurie fepboftokgodtc cbumbraeam yuelati mnmuoenurdtu puai\nafi nroun fi wnfaicuf Sas tlunf:uurtisl f nut suana Eafiek er\nebst ten iangva bae Lhou fune monoou paii mangags fort drrrur fose",
+      "text": "Regno\nRegnabo\nRegnavi\nSum sine regno\nBIBLIOTHECA REGIA MONACENSIS\nFORTUNA IMPERATRIX MUNDI\nO Fortuna velut luna statu variabilis,\nsemper crescis aut decrescis;\nvita detestabilis nunc obdurat et tunc curat\nludo mentis aciem, egestatem, potestatem\ndissolvit ut glaciem.\nSors immanis et inanis, rota tu volubilis,\nstatus malus, vana salus semper dissolubilis,\nobumbrata et velata michi quoque niteris;\nnunc per ludum dorsum nudum fero tui sceleris.\nSors salutis et virtutis michi nunc contraria,\nest affectus et defectus semper in angaria.\nHac in hora sine mora cordis pulsum tangite;\nquod per sortem sternit fortem, mecum omnes plangite!",
+      "layout": "scan"
     },
     {
       "type": "para",
-      "text": "11世紀～13世紀創作的詩歌彙編的德語詩歌體(Lied)文集『布蘭詩歌』(拉丁語：Carmina Burana)"
+      "text": "11世紀～13世紀創作的詩歌彙編的德語詩歌體(Lied)文集《布蘭詩歌》(拉丁語：Carmina Burana)"
     },
     {
       "type": "para",
@@ -54,14 +58,16 @@
     },
     {
       "type": "para",
-      "text": "進入15世紀以後，收錄各地德語方言的德語詞典開始被陸續出版。這個時期，以中東部高地德語方言為基礎的公文語言影響力越來越大，它得到了低地德語區的認可，逐漸發展成為知識階層、特權階層、貴族階層和資產階級的語言。馬丁·路德翻譯的『聖經』在德意志各地區獲得了巨大的成功，在德語書面文的歷史上具有里程碑的意義。兼有各地區生活經歷的路德，在研究了德語各地各階層講話方式的基礎上，極力反對當時勢力強大的拉丁語文風。他從文體上開始對德語做出規範，同時模仿希臘語的句子結構，提倡德語詞序的自由變化。他以薩克森選帝侯的公文語言為基礎，從其他地域的公文語言中獲取自己需要的詞彙和語法，發展了這種中東部高地德語的公文語言。同時，他也不忘從前輩或同代人所作的努力中汲取營養，比如神秘主義者和各時代的德語宗教材料均是他的參考對象，可以說他寫的『聖經』是各種德語語言形式的總匯合。不過，由於中古德語、中東部德語和近代德語成分相互混雜，各種語法現象和詞彙凌亂出現，路德的語言形式經歷了很長一段時間的發展後才逐漸變得有章可循起來。"
+      "text": "進入15世紀以後，收錄各地德語方言的德語詞典開始被陸續出版。這個時期，以中東部高地德語方言為基礎的公文語言影響力越來越大，它得到了低地德語區的認可，逐漸發展成為知識階層、特權階層、貴族階層和資產階級的語言。馬丁·路德翻譯的《聖經》在德意志各地區獲得了巨大的成功，在德語書面文的歷史上具有里程碑的意義。兼有各地區生活經歷的路德，在研究了德語各地各階層講話方式的基礎上，極力反對當時勢力強大的拉丁語文風。他從文體上開始對德語做出規範，同時模仿希臘語的句子結構，提倡德語詞序的自由變化。他以薩克森選帝侯的公文語言為基礎，從其他地域的公文語言中獲取自己需要的詞彙和語法，發展了這種中東部高地德語的公文語言。同時，他也不忘從前輩或同代人所作的努力中汲取營養，比如神秘主義者和各時代的德語宗教材料均是他的參考對象，可以說他寫的《聖經》是各種德語語言形式的總匯合。不過，由於中古德語、中東部德語和近代德語成分相互混雜，各種語法現象和詞彙凌亂出現，路德的語言形式經歷了很長一段時間的發展後才逐漸變得有章可循起來。"
     },
     {
       "type": "figure",
       "index": 3,
       "src": "https://cdn-images-1.medium.com/max/1400/1*VcgGnd6t6_u-xnNToCBHTg@2x.jpeg",
       "alt": "",
-      "ocr_text": "Sic\ncilige Sn\ndrift\nSCuCI\nssrrn eiu 2brifti/\nSaeptcrzretioznLloecirwwg\nD. Seartiut utlcrg/\nBtnu sno el-ndigigat Soumgelicnt no 2pifiein/\naie grdee keeilie Eiain\nOcoratc u wTewe iteo Sarids Setdlnt skteer/"
+      "ocr_text": "Sic\ncilige Sn\ndrift\nSCuCI\nssrrn eiu 2brifti/\nSaeptcrzretioznLloecirwwg\nD. Seartiut utlcrg/\nBtnu sno el-ndigigat Soumgelicnt no 2pifiein/\naie grdee keeilie Eiain\nOcoratc u wTewe iteo Sarids Setdlnt skteer/",
+      "text": "Ende des dritten Buchs der Macabeer, und Inhalt des alten Testaments.\nDie Heilige Schrifft Neuen Testaments Unsers Herrn Jesu Christi, Nach der Teutschen Ubersetzung D. Martin Luthers, Mit einer Vorrede von dem Nutz und Gebrauch dieser Ubersetzung, Mit grober Schrifft Nach fleissiger Correctur eingerichtet und ausgefertiget.\nLEMGO, Gedruckt und verlegt durch Heinrich Wilhelm Meyer, Hoch-Gräfl. Lipp. Hof-Buchdr. 1722.",
+      "layout": "plain"
     },
     {
       "type": "para",
@@ -76,7 +82,9 @@
       "index": 4,
       "src": "https://cdn-images-1.medium.com/max/1400/1*QxKyu9L7aSwxtkpzWEYLHA@2x.jpeg",
       "alt": "",
-      "ocr_text": ""
+      "ocr_text": "",
+      "text": "JUSTUS GEORGIUS SCHOTTELIUS D.\nCONSILIARIUS GUELPHICUS AULICUS ET\nCONSISTORIALIS.",
+      "layout": "plain"
     },
     {
       "type": "para",

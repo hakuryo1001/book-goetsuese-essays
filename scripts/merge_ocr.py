@@ -29,7 +29,8 @@ def main() -> int:
             if not text:
                 continue
             block["ocr_text"] = text
-            if n in IMAGE_ESSAYS:
+            # Keep a visually corrected transcription if one is already stored.
+            if n in IMAGE_ESSAYS and text and not (block.get("text") or "").strip():
                 block["text"] = text
         source_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"merged {source_path.name} pages={len(recovered)}")

@@ -3,8 +3,8 @@
   "blocks": [
     {
       "i": 0,
-      "han": "從 吳越 採集 個 創世神話 之一 – 『天和地合』",
-      "wu": "tson ngu woq tsai ziq gheq tsaon shi zhin wo ciy iq – 『 thiae ghou di gheq 』"
+      "han": "從 吳越 採集 個 創世神話 之一 – 《天和地合》",
+      "wu": "tson ngu woq tsai ziq gheq tsaon shi zhin wo ciy iq – 《 thiae ghou di gheq 》"
     },
     {
       "i": 1,
@@ -30,6 +30,11 @@
       "i": 5,
       "han": "鳥 全身 赤紅，閃閃 發光。叫 火鳥。魚 像 墨 實蓋 黑，像 山 實蓋 大。叫 鰲魚。",
       "wu": "tiau zioe shin chiq ghon ， shie shie faq kuaon 。 kiau hou tiau 。 ngei zian meq zhiq gheq heq ， zian sae zhiq gheq da 。 kiau ngau ngei 。"
+    },
+    {
+      "i": 6,
+      "han": "喚起 心裏 個 火。",
+      "wu": "huoe khi sin li gheq hou 。"
     },
     {
       "i": 8,
@@ -63,8 +68,8 @@
     },
     {
       "i": 14,
-      "han": "日本 古圖。鰲魚 負 地圖，四方 標 辰、巳、申、酉、戌、亥 等 方位，還 有 山河 地名。",
-      "wu": "niq pen ku du 。 ngau ngei veu di du ， sy faon piau zhin 、 yi 、 shin 、 yeu 、 sioq 、 ghai tai faon yu ， wae yeu sae ghou di min 。"
+      "han": "辰 巳 午 未 申 酉 戌 亥 子 丑 寅 卯\n艮 巽 坤 乾",
+      "wu": "zhin yi ngu vi shin yeu sioq ghai tsy chieu yin mau\nken sen khuen gie"
     },
     {
       "i": 15,

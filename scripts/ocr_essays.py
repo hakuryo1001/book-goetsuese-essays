@@ -98,7 +98,8 @@ def ocr_essay(n: int) -> dict[int, str]:
         dest = out_dir / f"{image.stem}.txt"
         # Keep a previous transcription if it already exists. Essay 14 pages
         # that were visually corrected must not be overwritten by Tesseract.
-        if dest.exists() and dest.stat().st_size > 0:
+        # Empty files are retried so logos and photos still get an OCR pass.
+        if dest.exists() and dest.read_text(encoding="utf-8").strip():
             text = dest.read_text(encoding="utf-8").strip()
         else:
             text = ocr_tesseract_vertical(image) if n == 14 else ocr_vision(image)
@@ -116,7 +117,8 @@ def merge_source(n: int, recovered: dict[int, str]) -> None:
             continue
         text = recovered.get(int(block["index"]), "")
         block["ocr_text"] = text
-        if n in IMAGE_ESSAYS and text:
+        # Proofread figure text stays in `text`. OCR only fills a missing reading.
+        if "text" not in block:
             block["text"] = text
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"merged OCR into {path.name}")

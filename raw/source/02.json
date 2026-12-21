@@ -19,7 +19,9 @@
       "index": 1,
       "src": "https://cdn-images-1.medium.com/max/1400/1*gIJA9Bm_cL6c_A2xiXTJLg@2x.jpeg",
       "alt": "",
-      "ocr_text": "BASIC\nGOETIAN\nGRAMMAR"
+      "ocr_text": "BASIC\nGOETIAN\nGRAMMAR",
+      "text": "BASIC\nGOETIAN\nGRAMMAR\nngu ngei phin in\nngu ngei cin zy faq\nngu ngei ki tsu ngei faq",
+      "layout": "plain"
     },
     {
       "type": "para",
@@ -42,28 +44,36 @@
       "index": 2,
       "src": "https://cdn-images-1.medium.com/max/1400/1*VgwDhvvu0mWhXqs48Dnbbw@2x.jpeg",
       "alt": "",
-      "ocr_text": "主觀感受\n過度級\n適度級\n佳級\n必教級\n形容詞生\n動形式\n容級"
+      "ocr_text": "主觀感受\n過度級\n適度級\n佳級\n必教級\n形容詞生\n動形式\n容級",
+      "text": "吳語形容詞程度級\ny 主觀感受\n過度級\n適度級\n形容詞生動形式\nx 強度\n弱級\n原型\n強級\n極度級\nz 參照物\n比較級\n頂級",
+      "layout": "chart"
     },
     {
       "type": "figure",
       "index": 3,
       "src": "https://cdn-images-1.medium.com/max/1400/1*TZGbODBk5c-yoodaYv6t3g@2x.jpeg",
       "alt": "",
-      "ocr_text": "詞根+吳小学（原漢）\nshisni\n單字詞根\nle shi\nseq shi\nX\n兴兴（兮及）\n-般不加\n1井兴（來兮）\n兴（煞兮）\n詞根+\n北吳\nsy Sy\n北吳\nshian\n強度\n云云（兮及）\n詞根+\n後置\n（相）\n詞根＋\n詞根+\nyu'ngae\nneT\nshie\nrnan\n全（有限）＋詞根\n\\文（然）\n前置\n发（顥）\n衣（猛）\n南吳\n府吳\n弱級\n原型\n強級\n極度級\n單字詞根\n罪過+\n一般不加\n公公\n範例\n罪過+\n罪過+\n罪過+\n台务+罪過\n文\n弱級\n原型\n強級\n橄度級"
+      "ocr_text": "詞根+吳小学（原漢）\nshisni\n單字詞根\nle shi\nseq shi\nX\n兴兴（兮及）\n-般不加\n1井兴（來兮）\n兴（煞兮）\n詞根+\n北吳\nsy Sy\n北吳\nshian\n強度\n云云（兮及）\n詞根+\n後置\n（相）\n詞根＋\n詞根+\nyu'ngae\nneT\nshie\nrnan\n全（有限）＋詞根\n\\文（然）\n前置\n发（顥）\n衣（猛）\n南吳\n府吳\n弱級\n原型\n強級\n極度級\n單字詞根\n罪過+\n一般不加\n公公\n範例\n罪過+\n罪過+\n罪過+\n台务+罪過\n文\n弱級\n原型\n強級\n橄度級",
+      "text": "吳語拼音\n詞根＋吳小字（原漢字）\nX 強度\n弱級：詞根＋shi shi（兮兮）／sy sy（兮兮）後置；yu'ngae（有限）＋詞根 前置\n原型：單字詞根一般不加；詞根＋shian（相）；詞根＋nen（然）\n強級：詞根＋le shi（來兮）北吳；詞根＋shie（顯）南吳\n極度級：詞根＋seq shi（煞兮）北吳；詞根＋man（蠻）南吳\n範例 罪過\n弱級：罪過＋shi shi／sy sy；yu'ngae＋罪過\n原型：單字詞根一般不加；罪過＋shian；罪過＋nen\n強級：罪過＋le shi；罪過＋shie\n極度級：罪過＋seq shi；罪過＋man",
+      "layout": "chart"
     },
     {
       "type": "figure",
       "index": 4,
       "src": "https://cdn-images-1.medium.com/max/1400/1*JzoOPuQm-VcApdUBmm9rjg@2x.jpeg",
       "alt": "",
-      "ocr_text": "吳器铲箭\n詞根+吳小学（原漢）\n單字詞根\ny\n一般不加\n主觀感受\nshian\nku Ceu\n詞根+\n（相）\n詞根＋ （平乎）\n詞根＋无 （過頭）\nnen\n文（然）\n原型\n適度級\n過度級\n0\n範例\n黑\n黑+介允\n黑+无专\nX\n原型\n適度級\n過度級"
+      "ocr_text": "吳器铲箭\n詞根+吳小学（原漢）\n單字詞根\ny\n一般不加\n主觀感受\nshian\nku Ceu\n詞根+\n（相）\n詞根＋ （平乎）\n詞根＋无 （過頭）\nnen\n文（然）\n原型\n適度級\n過度級\n0\n範例\n黑\n黑+介允\n黑+无专\nX\n原型\n適度級\n過度級",
+      "text": "吳語拼音\n詞根＋吳小字（原漢字）\ny 主觀感受\n原型：單字詞根一般不加；詞根＋shian（相）；詞根＋nen（然）\n適度級：詞根＋u le（平平）\n過度級：詞根＋ku deu（過頭）\n範例 黑\n原型：黑\n適度級：黑＋u le\n過度級：黑＋ku deu",
+      "layout": "chart"
     },
     {
       "type": "figure",
       "index": 5,
       "src": "https://cdn-images-1.medium.com/max/1400/1*OAJv7vzgSNmGNYbuXLLD7w@2x.jpeg",
       "alt": "",
-      "ocr_text": "吳器辦备\n詞根+吳小学（原漢）\n單字詞根\nmgae\nveq ku\nZ\n一般不加\n务（限）\n并无（弗過）\n詞根+<\nTsoqsy yin\nshian\n艾方\n參照物\n（足勢盈 •足輪麻•\n詞根＋\n（相）\n詞根＋\n作勢盈•作輸贏）\n後置\nnen\n$09\n頂（敢）＋詞根\n文（然）\n立（些）\n前置\n原型\n比較級\n頂級\n0\n许无\n黑+\n範例\n黑\n黑+\n文公元\nX\n文\n頂秀＋黑\n原型\n比較級\n頂級"
+      "ocr_text": "吳器辦备\n詞根+吳小学（原漢）\n單字詞根\nmgae\nveq ku\nZ\n一般不加\n务（限）\n并无（弗過）\n詞根+<\nTsoqsy yin\nshian\n艾方\n參照物\n（足勢盈 •足輪麻•\n詞根＋\n（相）\n詞根＋\n作勢盈•作輸贏）\n後置\nnen\n$09\n頂（敢）＋詞根\n文（然）\n立（些）\n前置\n原型\n比較級\n頂級\n0\n许无\n黑+\n範例\n黑\n黑+\n文公元\nX\n文\n頂秀＋黑\n原型\n比較級\n頂級",
+      "text": "吳語拼音\n詞根＋吳小字（原漢字）\nZ 參照物\n原型：單字詞根一般不加；詞根＋shian（相）；詞根＋nen（然）\n比較級：詞根＋ngae（限）；詞根＋soq（些）\n頂級：詞根＋veq ku（弗過）；Tsoq sy yin（足勢盈、足輪盤、作勢盈、作輪盤）後置；頂兮（敢）＋詞根 前置\n範例 黑\n原型：黑\n比較級：黑＋ngae／soq\n頂級：黑＋veq ku／Tsoq sy yin；頂兮＋黑",
+      "layout": "chart"
     },
     {
       "type": "para",

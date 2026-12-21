@@ -7,7 +7,7 @@ import json
 import re
 from pathlib import Path
 
-MAPPING = Path("/Users/bon/Documents/goetsuese/goetsusioji-mapping/mapping/goetsusioji.json")
+MAPPING = Path("/Users/bon/Documents/goetsuese/goetsu-siauzy-mapping/mapping/goetsu-siauzy.json")
 
 _MAP = json.loads(MAPPING.read_text(encoding="utf-8"))
 SYLLABLES: dict = _MAP["syllables"]

@@ -15,7 +15,9 @@
       "index": 1,
       "src": "https://cdn-images-1.medium.com/max/1400/1*Wm3kji3_utbcO3-LucxJQA@2x.png",
       "alt": "",
-      "ocr_text": "BASIC\nGOETIAN\nGRAMMAR"
+      "ocr_text": "BASIC\nGOETIAN\nGRAMMAR",
+      "text": "BASIC\nGOETIAN\nGRAMMAR\nngu ngei phin in\nngu ngei cin zy faq\nngu ngei ki tsu ngei faq",
+      "layout": "plain"
     },
     {
       "type": "para",

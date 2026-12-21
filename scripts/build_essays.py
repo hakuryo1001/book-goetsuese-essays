@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build essay chapters: annotated source plus mixed-script 播音體."""
+"""Build essay chapters: plain Chinese, then mixed-script 播音體."""
 
 from __future__ import annotations
 
@@ -17,6 +17,25 @@ TRANSLATIONS = BOOK / "raw" / "translations"
 LEXICON = BOOK / "raw" / "wu-lexicon.json"
 CHAPTERS = BOOK / "chapters"
 PICS = BOOK / "pics" / "essays"
+# Charts, tables, photos, posters, and illustrated pages go back into the PDF.
+# Prose and slide screenshots stay as recovered text.
+VISUAL_FIGURES = {
+    (1, 1), (1, 2), (1, 3), (1, 4),
+    (2, 1), (2, 2), (2, 3), (2, 4), (2, 5),
+    (3, 1),
+    (4, 1), (4, 2), (4, 3), (4, 4), (4, 5), (4, 6), (4, 7), (4, 8), (4, 9), (4, 10), (4, 11),
+    (5, 1),
+    (6, 1),
+    (8, 1),
+    (9, 1),
+    (10, 1), (10, 2), (10, 3),
+    (11, 1), (11, 2), (11, 3), (11, 4), (11, 7), (11, 8), (11, 9),
+    (12, 1), (12, 2), (12, 3), (12, 4), (12, 5), (12, 6), (12, 7),
+    (12, 8), (12, 9), (12, 10), (12, 11), (12, 12), (12, 13), (12, 14),
+    (13, 1),
+    (16, 1), (16, 2), (16, 3), (16, 4), (16, 5), (16, 6),
+    (18, 1),
+}
 
 HAN_RE = re.compile(r"[\u3400-\u9fff]")
 KANA_RE = re.compile(r"[\u3040-\u30ff]")
@@ -153,7 +172,7 @@ def siauzy_run(tokens: list[str], missing: list[str]) -> str:
         else:
             missing.append(tok)
             glyphs.append(escape_latex(tok))
-    return r"\wupart{" + "".join(glyphs) + "}"
+    return "".join(glyphs)
 
 
 def load_lexicon() -> tuple[set[str], dict[str, str], int]:
@@ -238,29 +257,16 @@ def segment_wu(tokens: list[str], function: set[str], content: dict[str, str], m
 
 
 def wu_content_latex(ngven: str, han: str, missing: list[str]) -> str:
-    sylls = ngven.split()
-    chars = list(han)
-    if len(chars) != len(sylls):
-        glyphs = []
-        for tok in sylls:
-            glyph = lookup_siauzy(tok)
-            if not glyph:
-                missing.append(tok)
-                glyph = tok
-            glyphs.append(glyph)
-        return r"\wuruby{" + escape_latex(han) + "}{" + "".join(glyphs) + "}"
-    bits: list[str] = []
-    for ch, tok in zip(chars, sylls):
-        if not HAN_RE.match(ch):
-            bits.append(escape_latex(ch))
-            continue
+    glyphs: list[str] = []
+    for tok in ngven.split():
         glyph = lookup_siauzy(tok)
         if not glyph:
             missing.append(tok)
-            bits.append(escape_latex(ch))
-        else:
-            bits.append(r"\wuruby{" + escape_latex(ch) + "}{" + glyph + "}")
-    return "".join(bits)
+            glyph = tok
+        glyphs.append(glyph)
+    if not han:
+        return "".join(glyphs)
+    return r"\ruby{" + escape_latex(han) + "}{" + "".join(glyphs) + "}"
 
 
 HAN_FUNCTION = set(FUNCTION_HAN)
@@ -307,16 +313,23 @@ def aligned_mixed_latex(
                 wi += 1
             continue
         ng = word_to_ngven(tok, readings, register)
-        if not ng:
+        han_chars = [ch for ch in tok if HAN_RE.match(ch)]
+        if not ng and not han_chars:
             return None
-        sylls = ng.split()
+        expected = ng.split() if ng else []
+        need = len(expected) if expected else len(han_chars)
         taken: list[str] = []
-        while wi < len(wu_toks) and len(taken) < len(sylls):
+        while wi < len(wu_toks) and len(taken) < need:
             if wu_toks[wi] == "\n" or wu_toks[wi] in PUNCT or wu_toks[wi] in PUNCT_MAP:
                 break
             taken.append(wu_toks[wi])
             wi += 1
-        if taken != sylls:
+        if expected and taken == expected:
+            sylls = expected
+        elif han_chars and len(taken) == len(han_chars):
+            # Resegmented words keep the sidecar pronunciation.
+            sylls = taken
+        else:
             return None
         key = " ".join(strip_tone(t) for t in sylls)
         latin_marker = tok.lower() in {
@@ -333,11 +346,11 @@ def aligned_mixed_latex(
         elif not any(HAN_RE.match(ch) for ch in tok):
             add_piece(escape_latex(tok), "latin")
         else:
-            add_piece(wu_content_latex(ng, tok, missing), "content")
+            add_piece(wu_content_latex(" ".join(sylls), tok, missing), "content")
     flush_para()
     if wi < len(wu_toks) and any(t not in PUNCT and t != "\n" for t in wu_toks[wi:]):
         return None
-    body = "\n\n".join(r"\begin{mixedwu}" + p + r"\end{mixedwu}" for p in paragraphs)
+    body = "\n\n".join(paragraphs)
     return body, missing
 
 
@@ -381,7 +394,7 @@ def wu_to_mixed_latex(text: str, function: set[str], content: dict[str, str], ma
                 current.append(" ")
         current.append(piece)
     flush_para()
-    body = "\n\n".join(r"\begin{mixedwu}" + p + r"\end{mixedwu}" for p in paragraphs)
+    body = "\n\n".join(paragraphs)
     return body, missing + unknown
 
 
@@ -443,15 +456,18 @@ class Annotator:
         options = self.chars.get(ch) or []
         return options[0] if options else None
 
-    def ruby_char(self, ch: str, reading: str | None) -> str:
-        if not reading:
-            self.missing.append(ch)
-            return escape_latex(ch)
-        glyph = lookup_siauzy(reading)
-        if not glyph:
-            self.missing.append(f"{ch}:{reading}")
-            return escape_latex(ch)
-        return r"\wuruby{" + escape_latex(ch) + "}{" + glyph + "}"
+    def ruby_word(self, han: str, readings: list[str | None]) -> str:
+        glyphs: list[str] = []
+        for ch, reading in zip(han, readings):
+            if not reading:
+                self.missing.append(ch)
+                return escape_latex(han)
+            glyph = lookup_siauzy(reading)
+            if not glyph:
+                self.missing.append(f"{ch}:{reading}")
+                return escape_latex(han)
+            glyphs.append(glyph)
+        return r"\ruby{" + escape_latex(han) + "}{" + "".join(glyphs) + "}"
 
     def annotate(self, text: str, register: str) -> str:
         compounds = self.comp_col if register == "colloquial" else self.comp_lit
@@ -467,13 +483,12 @@ class Annotator:
                     break
             if matched:
                 sylls = compounds[matched].split()
-                for ch, syl in zip(matched, sylls):
-                    out.append(self.ruby_char(ch, syl))
+                out.append(self.ruby_word(matched, sylls))
                 i += len(matched)
                 continue
             ch = text[i]
             if HAN_RE.match(ch):
-                out.append(self.ruby_char(ch, self.reading_for(ch, register)))
+                out.append(self.ruby_word(ch, [self.reading_for(ch, register)]))
                 i += 1
                 continue
             if ch.isascii() and (ch.isalpha() or ch in "'-"):
@@ -505,31 +520,390 @@ def figure_path(n: int, index: int) -> str | None:
     return f"pics/essays/{n:02d}/{matches[0].name}"
 
 
-def render_figure(n: int, block: dict, annotator: Annotator, register: str) -> str:
-    path = figure_path(n, int(block["index"]))
-    bits = []
-    if path:
+def is_visual_figure(n: int, block: dict) -> bool:
+    return (n, int(block.get("index") or 0)) in VISUAL_FIGURES
+
+
+LATEX_FIGURES = {
+    (2, 2): r"\WuAdjectiveDegreeChart",
+    (2, 3): r"\WuAdjectiveXChart",
+    (2, 4): r"\WuAdjectiveYChart",
+    (2, 5): r"\WuAdjectiveZChart",
+}
+
+
+def render_visual_figure(n: int, block: dict) -> str:
+    index = int(block.get("index") or 0)
+    latex = LATEX_FIGURES.get((n, index))
+    path = figure_path(n, index)
+    if latex:
+        bits = [
+            r"\par\noindent\begin{minipage}{\linewidth}",
+            r"\centering",
+        ]
+        if path:
+            bits.append(
+                rf"\includegraphics[width=\linewidth,height=0.32\textheight,keepaspectratio]{{{path}}}"
+            )
+            bits.append(r"\\[0.40em]")
+        bits.append(rf"\resizebox{{\linewidth}}{{!}}{{{latex}}}")
+        bits.append(r"\end{minipage}")
+        return "\n".join(bits)
+    if not path:
+        return ""
+    return "\n".join(
+        [
+            r"\begin{center}",
+            rf"\includegraphics[width=\linewidth,height=0.85\textheight,keepaspectratio]{{{path}}}",
+            r"\end{center}",
+        ]
+    )
+
+
+def figure_text(block: dict) -> str:
+    # A confirmed blank figure keeps empty `text` and must not fall back to OCR.
+    if "text" in block:
+        return (block.get("text") or "").strip()
+    return (block.get("ocr_text") or "").strip()
+
+
+def annotate_lines(text: str, annotator: Annotator, register: str) -> str:
+    lines = text.splitlines()
+    out: list[str] = []
+    for line in lines:
+        stripped = line.strip()
+        if not stripped:
+            out.append("")
+            continue
+        out.append(annotator.annotate(stripped, register))
+    return "\n\n".join(part for part in out if part is not None)
+
+
+def plain_lines(text: str) -> str:
+    parts = [escape_latex(line.strip()) for line in text.splitlines() if line.strip()]
+    return "\n\n".join(parts)
+
+
+def zh_paragraph(body: str) -> str:
+    if not body.strip():
+        return ""
+    return body.strip()
+
+
+def siauzy_or_annotate(cell: str, annotator: Annotator, register: str) -> str:
+    raw = (cell or "").strip()
+    if not raw:
+        return ""
+    glyph = lookup_siauzy(raw)
+    if glyph and re.fullmatch(r"[A-Za-z]+(?:\([A-Za-z]+\))?", raw):
+        return r"\goetsuinline{" + glyph + "}"
+    return annotator.annotate(raw, register)
+
+
+def table_needs_longtable(table: dict) -> bool:
+    headers = table.get("headers") or []
+    rows = table.get("rows") or []
+    cols = max(len(headers), max((len(r) for r in rows), default=0), 1)
+    chars = sum(len(str(c)) for row in rows for c in row)
+    return len(rows) > 12 or cols >= 6 or chars > 900
+
+
+def render_table(table: dict, cell_fn) -> str:
+    headers = [str(h) for h in (table.get("headers") or [])]
+    rows = table.get("rows") or []
+    cols = max(len(headers), max((len(r) for r in rows), default=0), 1)
+    use_long = table_needs_longtable(table)
+    if use_long:
+        width = rf"\dimexpr 0.98\linewidth/{cols}-2\tabcolsep\relax"
+        spec = " ".join([rf">{{\raggedright\arraybackslash}}p{{{width}}}"] * cols)
+        env_begin = rf"\begin{{longtable}}{{{spec}}}"
+        env_end = r"\end{longtable}"
+        open_bits = [r"\small", env_begin, r"\hline"]
+        close_bits = [r"\hline", env_end]
+    else:
+        spec = " ".join(["X"] * cols)
+        open_bits = [
+            r"\begin{center}",
+            r"\small",
+            rf"\begin{{tabularx}}{{\linewidth}}{{{spec}}}",
+            r"\hline",
+        ]
+        close_bits = [r"\hline", r"\end{tabularx}", r"\end{center}"]
+    lines = list(open_bits)
+    if headers:
+        padded = headers + [""] * (cols - len(headers))
+        lines.append(" & ".join(cell_fn(h) for h in padded) + r" \\")
+        lines.append(r"\hline")
+        if use_long:
+            lines.append(r"\endhead")
+    for row in rows:
+        cells = [str(c) for c in row] + [""] * (cols - len(row))
+        lines.append(" & ".join(cell_fn(c) for c in cells) + r" \\")
+    lines.extend(close_bits)
+    return "\n".join(lines)
+
+
+def render_figure_zh(n: int, block: dict) -> str:
+    # Visual figures embed the original screenshot. Prose and slide figures
+    # stay as recovered plain Chinese. All files remain in pics/essays.
+    if is_visual_figure(n, block):
+        return render_visual_figure(n, block)
+    text = figure_text(block)
+    layout = (block.get("layout") or "").strip() or ("scan" if n == 14 else "plain")
+    table = block.get("table")
+    bits: list[str] = []
+    if table:
+        caption = (table.get("caption") or "").strip()
+        if caption:
+            bits.append(zh_paragraph(escape_latex(caption)))
+        bits.append(render_table(table, lambda cell: escape_latex((cell or "").strip())))
+        extra = text
+        if extra and extra != caption:
+            body = plain_lines(extra) if layout != "plain" else escape_latex(extra)
+            bits.append(zh_paragraph(body))
+        return "\n".join(bit for bit in bits if bit)
+    if not text:
+        return ""
+    body = plain_lines(text) if layout in {"prose", "chart", "scan"} else escape_latex(text)
+    return zh_paragraph(body)
+
+
+def render_figure_wu(n: int, block: dict, annotator: Annotator, register: str) -> str:
+    if is_visual_figure(n, block):
+        return render_visual_figure(n, block)
+    text = figure_text(block)
+    layout = (block.get("layout") or "").strip() or ("scan" if n == 14 else "plain")
+    table = block.get("table")
+    bits: list[str] = []
+    if table:
         bits.append(
-            r"\begin{figure}[H]"
-            "\n"
-            r"\centering"
-            "\n"
-            rf"\includegraphics[width=\linewidth]{{{path}}}"
-            "\n"
-            r"\end{figure}"
+            render_table(
+                table,
+                lambda cell: siauzy_or_annotate(cell, annotator, register),
+            )
         )
-    text = (block.get("text") or block.get("ocr_text") or "").strip()
-    if text:
-        bits.append(r"\begin{srcwu}")
+        extra = text
+        caption = (table.get("caption") or "").strip()
+        if extra and extra != caption:
+            bits.append(
+                annotate_lines(extra, annotator, register)
+                if layout != "plain"
+                else annotator.annotate(extra, register)
+            )
+        caption_bits = []
+        if caption:
+            caption_bits.append(annotator.annotate(caption, register))
+        return "\n".join(caption_bits + bits)
+    if not text:
+        return ""
+    if layout in {"prose", "chart", "scan"}:
+        bits.append(annotate_lines(text, annotator, register))
+    else:
         bits.append(annotator.annotate(text, register))
-        bits.append(r"\end{srcwu}")
     return "\n".join(bits)
 
 
-def chapter_title(n: int, title: str, annotator: Annotator) -> str:
-    annotated = annotator.annotate(title, "literary")
-    toc = escape_latex(title)
-    return rf"\chapter[{toc}]{{{annotated}}}"
+def chapter_title_zh(title: str) -> str:
+    plain = escape_latex(title)
+    return rf"\chapter[{plain}]{{{plain}}}"
+
+
+def mixed_heading(title: str, annotator: Annotator, mixed: str = "") -> str:
+    if mixed.strip():
+        annotated = mixed.strip()
+    else:
+        annotated = annotator.annotate(title, "literary")
+    return "\n".join(
+        [
+            r"\clearpage",
+            r"\begingroup",
+            r"\wuessaysetup",
+            r"\noindent{\Large\bfseries " + annotated + r"\par}",
+            r"\vspace{0.8em}",
+        ]
+    )
+
+
+AUTHOR_LINE = re.compile(r"^作者\s*[：:]\s*(.+)$")
+TITLE_AUTHOR = re.compile(
+    r"(?:作者\s*[：:]\s*|/\s*)([^\s/]+)\s*$"
+    r"|–\s*([^\s–—]+)\s+\d{4}\s*$"
+)
+
+
+def normalize_heading(text: str) -> str:
+    return re.sub(r"\s+", "", (text or "").strip())
+
+
+def essay_author(source: dict) -> str:
+    for block in source.get("blocks") or []:
+        match = AUTHOR_LINE.match((block.get("text") or "").strip())
+        if match:
+            return match.group(1).strip()
+    title = (source.get("title") or "").strip()
+    match = TITLE_AUTHOR.search(title)
+    if match:
+        name = (match.group(1) or match.group(2) or "").strip()
+        if name and name != source.get("author"):
+            return name
+    return (source.get("author") or "").strip()
+
+
+def skip_opening_block(block: dict, title: str, author: str) -> bool:
+    text = (block.get("text") or "").strip()
+    if not text:
+        return False
+    if normalize_heading(text) == normalize_heading(title):
+        return True
+    match = AUTHOR_LINE.match(text)
+    if match and match.group(1).strip() == author:
+        return True
+    # Essay 13 repeats the paper title and author in English after the Chinese heading.
+    if text == "Guo Weidong" and author == "郭衛東":
+        return True
+    if text.startswith("The Silk Road (Continued)") and "南京布" in title:
+        return True
+    return False
+
+
+TEXTBOOK_WORDS = [
+    "上海", "上海語", "實用", "增補", "儂", "我倪", "伊拉", "阿拉", "地頭", "地個", "地歇",
+    "阿里", "啥人", "啥地方", "今朝", "明朝", "昨日", "辰光", "物事", "事體", "交關",
+    "勿要", "勿曾", "嘸沒", "無沒", "曉得", "有數", "那能", "幾化", "白相", "銅錢",
+    "洋錢", "德律風", "黃包車", "東洋", "東洋車", "新聞紙", "小菜", "生活", "先生",
+    "學生子", "學堂", "朋友", "弟兄", "自家", "大家", "一道", "常莊", "作興", "格咯",
+    "實蓋", "哪能", "啥辰光", "現在", "因為", "所以", "但是", "而且", "如果", "比較",
+    "王廷珏", "小林榮居", "藤村義朗", "村井倉松", "吳淞路", "大興里", "海甯路",
+    "印刷所", "發行所", "出版部", "通商口岸", "鳳毛麟角", "中國", "中日", "日本",
+    "研究", "學習", "關係", "經驗", "學者", "政治", "經濟", "發展", "彼此", "溝通",
+    "親善", "出版", "著者", "版權", "所有", "複製", "不許", "發行", "印刷", "電話",
+]
+
+
+def load_word_list(readings: dict) -> list[str]:
+    data = json.loads(LEXICON.read_text(encoding="utf-8"))
+    words = set(TEXTBOOK_WORDS)
+    words.update(data.get("content", {}).values())
+    words.update(readings.get("words") or {})
+    words.update(readings.get("compound_literary") or {})
+    words.update(readings.get("compound_colloquial") or {})
+    words.update(
+        [
+            "個", "勿", "勒", "是", "過", "撥", "搭", "末", "咾", "哉", "也", "呀",
+            "呢", "吧", "啦", "勒海", "勒拉", "勒浪", "勿要", "嘸沒", "是勿是", "勿是",
+        ]
+    )
+    for path in sorted(TRANSLATIONS.glob("*.json")):
+        trans = json.loads(path.read_text(encoding="utf-8"))
+        for block in trans.get("blocks") or []:
+            for tok in (block.get("han") or "").replace("\n", " ").split():
+                hans = "".join(ch for ch in tok if HAN_RE.match(ch))
+                if len(hans) > 1:
+                    words.add(hans)
+    try:
+        import jieba
+    except ImportError:
+        jieba = None
+    if jieba is not None:
+        jieba.initialize()
+        for word in words:
+            if len(word) > 1:
+                jieba.add_word(word, freq=10**6)
+    return sorted((w for w in words if w and len(w) > 1), key=len, reverse=True)
+
+
+def han_is_char_spaced(han: str) -> bool:
+    toks = [tok for tok in tokenize(han) if any(HAN_RE.match(ch) for ch in tok)]
+    if len(toks) < 8:
+        return False
+    singles = sum(1 for tok in toks if len([ch for ch in tok if HAN_RE.match(ch)]) == 1)
+    return singles / len(toks) >= 0.7
+
+
+def resegment_han(han: str, words: list[str]) -> str:
+    punct = set("，。？！：；、,.!?:;（）「」『』《》〈〉“”‘’—…·□【】")
+    word_set = set(words)
+    try:
+        import jieba
+    except ImportError:
+        jieba = None
+    out_lines: list[str] = []
+    for line in han.splitlines():
+        i = 0
+        tokens: list[str] = []
+        while i < len(line):
+            ch = line[i]
+            if ch.isspace():
+                i += 1
+                continue
+            if ch in punct or not HAN_RE.match(ch):
+                tokens.append(ch)
+                i += 1
+                continue
+            hit = None
+            for word in words:
+                if line.startswith(word, i):
+                    hit = word
+                    break
+            if hit:
+                tokens.append(hit)
+                i += len(hit)
+            else:
+                tokens.append(ch)
+                i += 1
+        if jieba is not None:
+            merged: list[str] = []
+            buf: list[str] = []
+
+            def flush_buf() -> None:
+                if not buf:
+                    return
+                text = "".join(buf)
+                if len(text) == 1:
+                    merged.append(text)
+                else:
+                    merged.extend(tok for tok in jieba.cut(text) if tok)
+                buf.clear()
+
+            for tok in tokens:
+                if len(tok) == 1 and HAN_RE.match(tok) and tok not in word_set:
+                    buf.append(tok)
+                else:
+                    flush_buf()
+                    merged.append(tok)
+            flush_buf()
+            tokens = merged
+        glued: list[str] = []
+        for tok in tokens:
+            if glued and tok in punct:
+                glued[-1] += tok
+            else:
+                glued.append(tok)
+        out_lines.append(" ".join(glued))
+    return "\n".join(out_lines)
+
+
+def author_line_zh(author: str) -> str:
+    if not author:
+        return ""
+    return r"\noindent 作者：" + escape_latex(author)
+
+
+def author_line_wu(author: str, annotator: Annotator) -> str:
+    if not author:
+        return ""
+    if re.fullmatch(r"[A-Za-z][A-Za-z0-9 .'-]*", author):
+        name = escape_latex(author)
+    elif all(HAN_RE.match(ch) for ch in author):
+        readings = [annotator.reading_for(ch, "literary") for ch in author]
+        name = annotator.ruby_word(author, readings)
+    else:
+        name = annotator.annotate(author, "literary")
+    label = annotator.ruby_word(
+        "作者",
+        [annotator.reading_for(ch, "literary") for ch in "作者"],
+    )
+    return r"\noindent " + label + "：" + name
 
 
 def load_translation(n: int) -> dict:
@@ -539,61 +913,142 @@ def load_translation(n: int) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def build_chapter(n: int, annotator: Annotator, function, content, max_len, readings: dict) -> tuple[str, list[str]]:
+def mixed_translation(
+    n: int,
+    block_tr: dict,
+    function,
+    content,
+    max_len,
+    readings: dict,
+    words: list[str] | None = None,
+) -> tuple[str, list[str]]:
+    wu = block_tr.get("wu") or ""
+    han = block_tr.get("han") or ""
+    if not wu.strip():
+        return "", []
+    original_han = han
+    if words and (n == 14 or han_is_char_spaced(han)):
+        han = resegment_han(han, words)
+    register = "colloquial" if n in COLLOQUIAL_ESSAYS else "literary"
+    aligned = aligned_mixed_latex(han, wu, readings, register, function) if han.strip() else None
+    if not aligned and han != original_han and original_han.strip():
+        aligned = aligned_mixed_latex(original_han, wu, readings, register, function)
+    if aligned:
+        return aligned
+    return wu_to_mixed_latex(wu, function, content, max_len)
+
+
+def build_chapter(
+    n: int, annotator: Annotator, function, content, max_len, readings: dict,
+    words: list[str] | None = None,
+) -> tuple[str, str, str, list[str]]:
     source = json.loads((SOURCE / f"{n:02d}.json").read_text(encoding="utf-8"))
     trans = load_translation(n)
     trans_blocks = {int(b["i"]): b for b in trans.get("blocks") or []}
     missing: list[str] = []
-    lines = [
-        f"% Essay {n:02d}; rebuilt by scripts/build_essays.py",
-        chapter_title(n, source["title"], annotator),
+    author = essay_author(source)
+    heading_mixed = ""
+    blocks = source.get("blocks") or []
+    if blocks and blocks[0].get("type") == "heading":
+        heading_mixed, miss = mixed_translation(
+            n, trans_blocks.get(0) or {}, function, content, max_len, readings, words
+        )
+        missing.extend(miss)
+    zh = [
+        f"% Essay {n:02d} Chinese; rebuilt by scripts/build_essays.py",
+        chapter_title_zh(source["title"]),
         "",
     ]
-    if source.get("author"):
-        lines.append(r"\noindent " + annotator.annotate(f"作者：{source['author']}", "literary"))
-        lines.append("")
+    wu = [
+        f"% Essay {n:02d} Goetsuese; rebuilt by scripts/build_essays.py",
+        mixed_heading(source["title"], annotator, heading_mixed),
+        "",
+    ]
+    title_has_author = bool(author) and author in source["title"]
+    zh_author = "" if title_has_author else author_line_zh(author)
+    wu_author = "" if title_has_author else author_line_wu(author, annotator)
+    if zh_author:
+        zh.append(zh_author)
+        zh.append("")
+    if wu_author:
+        wu.append(wu_author)
+        wu.append("")
     for i, block in enumerate(source["blocks"]):
+        if skip_opening_block(block, source["title"], author):
+            continue
         register = register_for(n, block.get("text") or "")
-        lines.append(r"\qablock{原文}{")
+        block_tr = trans_blocks.get(i) or {}
+        mixed, miss = mixed_translation(
+            n, block_tr, function, content, max_len, readings, words
+        )
+        missing.extend(miss)
         if block["type"] == "figure":
-            lines.append(render_figure(n, block, annotator, register))
+            zh_figure = render_figure_zh(n, block)
+            if zh_figure:
+                zh.append(zh_figure)
+                zh.append("")
+            if is_visual_figure(n, block):
+                wu_figure = render_visual_figure(n, block)
+                if wu_figure:
+                    wu.append(wu_figure)
+                    wu.append("")
+                if mixed:
+                    wu.append(mixed)
+                    wu.append("")
+            elif mixed:
+                wu.append(mixed)
+                wu.append("")
+            else:
+                wu_figure = render_figure_wu(n, block, annotator, register)
+                if wu_figure:
+                    wu.append(wu_figure)
+                    wu.append("")
         else:
             text = block.get("text") or ""
-            env = "srcwu"
-            lines.append(rf"\begin{{{env}}}")
-            lines.append(annotator.annotate(text, register))
-            lines.append(rf"\end{{{env}}}")
-        lines.append("}")
-        block_tr = trans_blocks.get(i) or {}
-        wu = block_tr.get("wu") or ""
-        han = block_tr.get("han") or ""
-        if wu.strip():
-            register = "colloquial" if n in COLLOQUIAL_ESSAYS else "literary"
-            aligned = aligned_mixed_latex(han, wu, readings, register, function) if han.strip() else None
-            if aligned:
-                mixed, miss = aligned
-            else:
-                mixed, miss = wu_to_mixed_latex(wu, function, content, max_len)
-            missing.extend(miss)
-            lines.append(r"\qablock{吳語}{")
-            lines.append(mixed)
-            lines.append("}")
-        lines.append("")
-    return "\n".join(lines) + "\n", missing
+            zh_body = zh_paragraph(plain_lines(text) or escape_latex(text))
+            if zh_body:
+                zh.append(zh_body)
+                zh.append("")
+            if mixed:
+                wu.append(mixed)
+                wu.append("")
+            elif text.strip():
+                wu.append(annotator.annotate(text, register))
+                wu.append("")
+    wu.append(r"\endgroup")
+    wrapper = "\n".join(
+        [
+            f"% Essay {n:02d}; rebuilt by scripts/build_essays.py",
+            f"% Chinese, then Goetsuese.",
+            rf"\input{{chapters/zh/{n:02d}.tex}}",
+            rf"\input{{chapters/wu/{n:02d}.tex}}",
+            "",
+        ]
+    )
+    return "\n".join(zh) + "\n", "\n".join(wu) + "\n", wrapper, missing
 
 
 def main() -> int:
     readings = json.loads(READINGS.read_text(encoding="utf-8"))
     annotator = Annotator(readings)
     function, content, max_len = load_lexicon()
+    words = load_word_list(readings)
     CHAPTERS.mkdir(parents=True, exist_ok=True)
+    (CHAPTERS / "zh").mkdir(parents=True, exist_ok=True)
+    (CHAPTERS / "wu").mkdir(parents=True, exist_ok=True)
     all_missing: list[str] = []
     for n in range(1, 19):
-        body, missing = build_chapter(n, annotator, function, content, max_len, readings)
-        out = CHAPTERS / f"{n:02d}.tex"
-        out.write_text(body, encoding="utf-8")
+        zh_body, wu_body, wrapper, missing = build_chapter(
+            n, annotator, function, content, max_len, readings, words
+        )
+        zh_out = CHAPTERS / "zh" / f"{n:02d}.tex"
+        wu_out = CHAPTERS / "wu" / f"{n:02d}.tex"
+        wrap_out = CHAPTERS / f"{n:02d}.tex"
+        zh_out.write_text(zh_body, encoding="utf-8")
+        wu_out.write_text(wu_body, encoding="utf-8")
+        wrap_out.write_text(wrapper, encoding="utf-8")
         all_missing.extend(f"{n:02d}:{tok}" for tok in missing)
-        print(f"wrote {out.name}")
+        print(f"wrote zh/{zh_out.name} wu/{wu_out.name} {wrap_out.name}")
     unknown = sorted({item.split(':', 1)[1] for item in all_missing})
     if annotator.missing:
         miss_chars = sorted(set(annotator.missing))

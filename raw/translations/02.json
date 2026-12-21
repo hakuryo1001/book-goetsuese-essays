@@ -13,8 +13,8 @@
     },
     {
       "i": 2,
-      "han": "吳語 播音體 基礎 語法\nBASIC\nGOETIAN\nGRAMMAR",
-      "wu": "ngu ngei pou in thi ki tsu ngei faq\nBASIC\nGOETIAN\nGRAMMAR"
+      "han": "BASIC\nGOETIAN\nGRAMMAR\n吳語 拼音\n吳語 正字法\n吳語 基礎 語法",
+      "wu": "BASIC\nGOETIAN\nGRAMMAR\nngu ngei pan in\nngu ngei cin zy faq\nngu ngei ki tsu ngei faq"
     },
     {
       "i": 3,
@@ -38,23 +38,23 @@
     },
     {
       "i": 7,
-      "han": "吳語 形容詞 程度級\n主觀感受：過度級、適度級\n強度：弱級、原型、強級、極度級\n參照物：原型、比較級、頂級\n形容詞 生動形式",
-      "wu": "ngu ngei yin yon zy jin doq kiq\nciu kuoe ke zhieu ： kou doq kiq 、 ciq doq kiq\ngian doq ： niaq kiq 、 ngioe yin 、 gian kiq 、 giq doq kiq\nsae ciau veq ： ngioe yin 、 bi kau kiq 、 tin kiq\nyin yon zy san don yin shiq"
+      "han": "吳語 形容詞 程度級\ny 主觀 感受：過度級、適度級\n形容詞 生動形式\nx 強度：弱級、原型、強級、極度級\nz 參照物：比較級、頂級",
+      "wu": "ngu ngei yin yon zy jin doq kiq\ny ciu kuoe ke zhieu ： kou doq kiq 、 ciq doq kiq\nyin yon zy san don yin shiq\nx gian doq ： niaq kiq 、 ngioe yin 、 gian kiq 、 giq doq kiq\nz sae ciau veq ： bi kau kiq 、 tin kiq"
     },
     {
       "i": 8,
-      "han": "吳語 拼音\n詞根＋吳小字（原漢字）\n強度 x\n弱級：詞根＋兮兮（後置）；有限＋詞根（前置，北吳）\n原型：單字 詞根 一般 勿 加；詞根＋相；詞根＋然\n強級：詞根＋來兮（北吳）；詞根＋霎（南吳）\n極度級：詞根＋煞兮（北吳）；詞根＋猛（南吳）\n範例：罪過兮兮／有限罪過；罪過／罪過來兮／罪過煞兮",
-      "wu": "ngu ngei pan in\nzy ken ＋ ngu siau zy （ ngioe hoe zy ）\ngian doq x\nniaq kiq ： zy ken ＋ yi yi （ gheu ciy ） ； yeu ghae ＋ zy ken （ ziae ciy ， poq ngu ）\nngioe yin ： tae zy zy ken iq boe veq ko ； zy ken ＋ sian ； zy ken ＋ nie\ngian kiq ： zy ken ＋ lai yi （ poq ngu ） ； zy ken ＋ saq （ ne ngu ）\ngiq doq kiq ： zy ken ＋ saq yi （ poq ngu ） ； zy ken ＋ man （ ne ngu ）\nvae li ： zei kou yi yi ／ yeu ghae zei kou ； zei kou ／ zei kou lai yi ／ zei kou saq yi"
+      "han": "吳語 拼音\n詞根＋吳小字（原 漢字）\n強度 x\n弱級：詞根＋shi shi（兮兮）／sy sy（兮兮）後置；yu'ngae（有限）＋詞根 前置\n原型：單字 詞根 一般 勿 加；詞根＋shian（相）；詞根＋nen（然）\n強級：詞根＋le shi（來兮）北吳；詞根＋shie（顯）南吳\n極度級：詞根＋seq shi（煞兮）北吳；詞根＋man（蠻）南吳\n範例 罪過\n弱級：罪過＋shi shi／sy sy；yu'ngae＋罪過\n原型：單字 詞根 一般 勿 加；罪過＋shian；罪過＋nen\n強級：罪過＋le shi；罪過＋shie\n極度級：罪過＋seq shi；罪過＋man",
+      "wu": "ngu ngei pan in\nzy ken ＋ ngu siau zy （ ngioe hoe zy ）\ngian doq x\nniaq kiq ： zy ken ＋shi shi （ yi yi ） ／ sy sy （ yi yi ） gheu ciy ； yu ' ngae （ yeu ghae ） ＋ zy ken ziae ciy\nngioe yin ： tae zy zy ken iq boe veq ko ； zy ken ＋shian （ sian ） ； zy ken ＋nen （ nie ）\ngian kiq ： zy ken ＋le shi （ lai yi ） poq ngu ； zy ken ＋shie （ hiae ） ne ngu\ngiq doq kiq ： zy ken ＋seq shi （ saq yi ） poq ngu ； zy ken ＋man （ mae ） ne ngu\nvae li zei kou\nniaq kiq ： zei kou ＋shi shi ／ sy sy ； yu ' ngae＋ zei kou\nngioe yin ： tae zy zy ken iq boe veq ko ； zei kou ＋shian ； zei kou ＋nen\ngian kiq ： zei kou ＋le shi ； zei kou ＋shie\ngiq doq kiq ： zei kou ＋seq shi ； zei kou ＋man"
     },
     {
       "i": 9,
-      "han": "吳語 拼音\n詞根＋吳小字（原漢字）\n主觀感受 y\n原型：單字 詞根 一般 勿 加；詞根＋相；詞根＋然\n適度級：詞根＋平乎\n過度級：詞根＋過頭\n範例：黑；黑＋充亢；黑＋過頭",
-      "wu": "ngu ngei pan in\nzy ken ＋ ngu siau zy （ ngioe hoe zy ）\nciu kuoe ke zhieu y\nngioe yin ： tae zy zy ken iq boe veq ko ； zy ken ＋ sian ； zy ken ＋ nie\nciq doq kiq ： zy ken ＋ bie wu\nkou doq kiq ： zy ken ＋ kou deu\nvae li ： heq ； heq ＋ chion khaon ； heq ＋ kou deu"
+      "han": "吳語 拼音\n詞根＋吳小字（原 漢字）\n主觀 感受 y\n原型：單字 詞根 一般 勿 加；詞根＋shian（相）；詞根＋nen（然）\n適度級：詞根＋u le（平平）\n過度級：詞根＋ku deu（過頭）\n範例 黑\n原型：黑\n適度級：黑＋u le\n過度級：黑＋ku deu",
+      "wu": "ngu ngei pan in\nzy ken ＋ ngu siau zy （ ngioe hoe zy ）\nciu kuoe ke zhieu y\nngioe yin ： tae zy zy ken iq boe veq ko ； zy ken ＋shian （ sian ） ； zy ken ＋nen （ nie ）\nciq doq kiq ： zy ken ＋u le （ bie bie ）\nkou doq kiq ： zy ken ＋ku deu （ kou deu ）\nvae li heq\nngioe yin ： heq\nciq doq kiq ： heq ＋u le\nkou doq kiq ： heq ＋ku deu"
     },
     {
       "i": 10,
-      "han": "吳語 拼音\n詞根＋吳小字（原漢字）\n參照物 z\n原型：單字 詞根 一般 勿 加；詞根＋相；詞根＋然\n比較級：詞根＋限；詞根＋些\n頂級：詞根＋弗過；詞根＋足勢盈、足輸贏、作勢盈、作輸贏（後置）；頂方＋詞根（前置）\n範例：黑；黑＋限／黑＋些；黑＋弗過／頂方＋黑",
-      "wu": "ngu ngei pan in\nzy ken ＋ ngu siau zy （ ngioe hoe zy ）\nsae ciau veq z\nngioe yin ： tae zy zy ken iq boe veq ko ； zy ken ＋ sian ； zy ken ＋ nie\nbi kau kiq ： zy ken ＋ ghae ； zy ken ＋ si\ntin kiq ： zy ken ＋ feq kou ； zy ken ＋ tsiu shi yin 、 tsiu shiu yin 、 tsoq shi yin 、 tsoq shiu yin （ gheu ciy ） ； tin faon ＋ zy ken （ ziae ciy ）\nvae li ： heq ； heq ＋ ghae ／ heq ＋ si ； heq ＋ feq kou ／ tin faon ＋ heq"
+      "han": "吳語 拼音\n詞根＋吳小字（原 漢字）\n參照物 z\n原型：單字 詞根 一般 勿 加；詞根＋shian（相）；詞根＋nen（然）\n比較級：詞根＋ngae（限）；詞根＋soq（些）\n頂級：詞根＋veq ku（弗過）；Tsoq sy yin（足勢盈、足輪盤、作勢盈、作輪盤）後置；頂兮（敢）＋詞根 前置\n範例 黑\n原型：黑\n比較級：黑＋ngae／soq\n頂級：黑＋veq ku／Tsoq sy yin；頂兮＋黑",
+      "wu": "ngu ngei pan in\nzy ken ＋ ngu siau zy （ ngioe hoe zy ）\nsae ciau veq z\nngioe yin ： tae zy zy ken iq boe veq ko ； zy ken ＋shian （ sian ） ； zy ken ＋nen （ nie ）\nbi kau kiq ： zy ken ＋ngae （ ghae ） ； zy ken ＋soq （ si ）\ntin kiq ： zy ken ＋veq ku （ feq kou ） ； Tsoq sy yin （ tsiu shi yin 、 tsiu liun boe 、 tsoq shi yin 、 tsoq liun boe ） gheu ciy ； tin yi （ ke ） ＋ zy ken ziae ciy\nvae li heq\nngioe yin ： heq\nbi kau kiq ： heq ＋ngae ／ soq\ntin kiq ： heq ＋veq ku ／ Tsoq sy yin ； tin yi ＋ heq"
     },
     {
       "i": 11,

@@ -1,0 +1,3485 @@
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.14)  22 DEC 2026 00:29
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**goetsuese-essays.tex
+(./goetsuese-essays.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/book.cls
+Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/bk10.clo
+File: bk10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count271
+\c@chapter=\count272
+\c@section=\count273
+\c@subsection=\count274
+\c@subsubsection=\count275
+\c@paragraph=\count276
+\c@subparagraph=\count277
+\c@figure=\count278
+\c@table=\count279
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count280
+\Gm@cntv=\count281
+\c@Gm@tempcnt=\count282
+\Gm@bindingoffset=\dimen149
+\Gm@wd@mp=\dimen150
+\Gm@odd@mp=\dimen151
+\Gm@even@mp=\dimen152
+\Gm@layoutwidth=\dimen153
+\Gm@layoutheight=\dimen154
+\Gm@layouthoffset=\dimen155
+\Gm@layoutvoffset=\dimen156
+\Gm@dimlist=\toks18
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks19
+\inpenc@posthook=\toks20
+
+
+Package inputenc Warning: inputenc package ignored with utf8 based engines.
+
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/ctex.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2026-01-19 L3 programming layer (loader) 
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-xetex.def
+File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
+\g__graphics_track_int=\count283
+\g__pdfannot_backend_int=\count284
+\g__pdfannot_backend_link_int=\count285
+))
+Package: ctex 2022/07/14 v2.5.10 Chinese adapter in LaTeX (CTEX)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/ctexhook.sty
+Package: ctexhook 2022/07/14 v2.5.10 Document and package hooks (CTEX)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/ctexpatch.sty
+Package: ctexpatch 2022/07/14 v2.5.10 Patching commands (CTEX)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/fix-cm.sty
+Package: fix-cm 2020/11/24 v1.1t fixes to LaTeX
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/ts1enc.def
+File: ts1enc.def 2001/06/05 v3.0e (jk/car/fm) Standard LaTeX file
+LaTeX Font Info:    Redeclaring font encoding TS1 on input line 47.
+LaTeX Encoding Info:    Redeclaring text command \capitalcedilla (encoding TS1)
+ on input line 49.
+LaTeX Encoding Info:    Redeclaring text command \capitalogonek (encoding TS1) 
+on input line 52.
+LaTeX Encoding Info:    Redeclaring text command \capitalgrave (encoding TS1) o
+n input line 55.
+LaTeX Encoding Info:    Redeclaring text command \capitalacute (encoding TS1) o
+n input line 56.
+LaTeX Encoding Info:    Redeclaring text command \capitalcircumflex (encoding T
+S1) on input line 57.
+LaTeX Encoding Info:    Redeclaring text command \capitaltilde (encoding TS1) o
+n input line 58.
+LaTeX Encoding Info:    Redeclaring text command \capitaldieresis (encoding TS1
+) on input line 59.
+LaTeX Encoding Info:    Redeclaring text command \capitalhungarumlaut (encoding
+ TS1) on input line 60.
+LaTeX Encoding Info:    Redeclaring text command \capitalring (encoding TS1) on
+ input line 61.
+LaTeX Encoding Info:    Redeclaring text command \capitalcaron (encoding TS1) o
+n input line 62.
+LaTeX Encoding Info:    Redeclaring text command \capitalbreve (encoding TS1) o
+n input line 63.
+LaTeX Encoding Info:    Redeclaring text command \capitalmacron (encoding TS1) 
+on input line 64.
+LaTeX Encoding Info:    Redeclaring text command \capitaldotaccent (encoding TS
+1) on input line 65.
+LaTeX Encoding Info:    Redeclaring text command \t (encoding TS1) on input lin
+e 66.
+LaTeX Encoding Info:    Redeclaring text command \capitaltie (encoding TS1) on 
+input line 67.
+LaTeX Encoding Info:    Redeclaring text command \newtie (encoding TS1) on inpu
+t line 68.
+LaTeX Encoding Info:    Redeclaring text command \capitalnewtie (encoding TS1) 
+on input line 69.
+LaTeX Encoding Info:    Redeclaring text symbol \textcapitalcompwordmark (encod
+ing TS1) on input line 70.
+LaTeX Encoding Info:    Redeclaring text symbol \textascendercompwordmark (enco
+ding TS1) on input line 71.
+LaTeX Encoding Info:    Redeclaring text symbol \textquotestraightbase (encodin
+g TS1) on input line 72.
+LaTeX Encoding Info:    Redeclaring text symbol \textquotestraightdblbase (enco
+ding TS1) on input line 73.
+LaTeX Encoding Info:    Redeclaring text symbol \texttwelveudash (encoding TS1)
+ on input line 74.
+LaTeX Encoding Info:    Redeclaring text symbol \textthreequartersemdash (encod
+ing TS1) on input line 75.
+LaTeX Encoding Info:    Redeclaring text symbol \textleftarrow (encoding TS1) o
+n input line 76.
+LaTeX Encoding Info:    Redeclaring text symbol \textrightarrow (encoding TS1) 
+on input line 77.
+LaTeX Encoding Info:    Redeclaring text symbol \textblank (encoding TS1) on in
+put line 78.
+LaTeX Encoding Info:    Redeclaring text symbol \textdollar (encoding TS1) on i
+nput line 79.
+LaTeX Encoding Info:    Redeclaring text symbol \textquotesingle (encoding TS1)
+ on input line 80.
+LaTeX Encoding Info:    Redeclaring text command \textasteriskcentered (encodin
+g TS1) on input line 81.
+LaTeX Encoding Info:    Redeclaring text symbol \textdblhyphen (encoding TS1) o
+n input line 92.
+LaTeX Encoding Info:    Redeclaring text symbol \textfractionsolidus (encoding 
+TS1) on input line 93.
+LaTeX Encoding Info:    Redeclaring text symbol \textzerooldstyle (encoding TS1
+) on input line 94.
+LaTeX Encoding Info:    Redeclaring text symbol \textoneoldstyle (encoding TS1)
+ on input line 95.
+LaTeX Encoding Info:    Redeclaring text symbol \texttwooldstyle (encoding TS1)
+ on input line 96.
+LaTeX Encoding Info:    Redeclaring text symbol \textthreeoldstyle (encoding TS
+1) on input line 97.
+LaTeX Encoding Info:    Redeclaring text symbol \textfouroldstyle (encoding TS1
+) on input line 98.
+LaTeX Encoding Info:    Redeclaring text symbol \textfiveoldstyle (encoding TS1
+) on input line 99.
+LaTeX Encoding Info:    Redeclaring text symbol \textsixoldstyle (encoding TS1)
+ on input line 100.
+LaTeX Encoding Info:    Redeclaring text symbol \textsevenoldstyle (encoding TS
+1) on input line 101.
+LaTeX Encoding Info:    Redeclaring text symbol \texteightoldstyle (encoding TS
+1) on input line 102.
+LaTeX Encoding Info:    Redeclaring text symbol \textnineoldstyle (encoding TS1
+) on input line 103.
+LaTeX Encoding Info:    Redeclaring text symbol \textlangle (encoding TS1) on i
+nput line 104.
+LaTeX Encoding Info:    Redeclaring text symbol \textminus (encoding TS1) on in
+put line 105.
+LaTeX Encoding Info:    Redeclaring text symbol \textrangle (encoding TS1) on i
+nput line 106.
+LaTeX Encoding Info:    Redeclaring text symbol \textmho (encoding TS1) on inpu
+t line 107.
+LaTeX Encoding Info:    Redeclaring text symbol \textbigcircle (encoding TS1) o
+n input line 108.
+LaTeX Encoding Info:    Redeclaring text command \textcircled (encoding TS1) on
+ input line 109.
+LaTeX Encoding Info:    Redeclaring text symbol \textohm (encoding TS1) on inpu
+t line 115.
+LaTeX Encoding Info:    Redeclaring text symbol \textlbrackdbl (encoding TS1) o
+n input line 116.
+LaTeX Encoding Info:    Redeclaring text symbol \textrbrackdbl (encoding TS1) o
+n input line 117.
+LaTeX Encoding Info:    Redeclaring text symbol \textuparrow (encoding TS1) on 
+input line 118.
+LaTeX Encoding Info:    Redeclaring text symbol \textdownarrow (encoding TS1) o
+n input line 119.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciigrave (encoding TS1) 
+on input line 120.
+LaTeX Encoding Info:    Redeclaring text symbol \textborn (encoding TS1) on inp
+ut line 121.
+LaTeX Encoding Info:    Redeclaring text symbol \textdivorced (encoding TS1) on
+ input line 122.
+LaTeX Encoding Info:    Redeclaring text symbol \textdied (encoding TS1) on inp
+ut line 123.
+LaTeX Encoding Info:    Redeclaring text symbol \textleaf (encoding TS1) on inp
+ut line 124.
+LaTeX Encoding Info:    Redeclaring text symbol \textmarried (encoding TS1) on 
+input line 125.
+LaTeX Encoding Info:    Redeclaring text symbol \textmusicalnote (encoding TS1)
+ on input line 126.
+LaTeX Encoding Info:    Redeclaring text symbol \texttildelow (encoding TS1) on
+ input line 127.
+LaTeX Encoding Info:    Redeclaring text symbol \textdblhyphenchar (encoding TS
+1) on input line 128.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciibreve (encoding TS1) 
+on input line 129.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciicaron (encoding TS1) 
+on input line 130.
+LaTeX Encoding Info:    Redeclaring text symbol \textacutedbl (encoding TS1) on
+ input line 131.
+LaTeX Encoding Info:    Redeclaring text symbol \textgravedbl (encoding TS1) on
+ input line 132.
+LaTeX Encoding Info:    Redeclaring text symbol \textdagger (encoding TS1) on i
+nput line 133.
+LaTeX Encoding Info:    Redeclaring text symbol \textdaggerdbl (encoding TS1) o
+n input line 134.
+LaTeX Encoding Info:    Redeclaring text symbol \textbardbl (encoding TS1) on i
+nput line 135.
+LaTeX Encoding Info:    Redeclaring text symbol \textperthousand (encoding TS1)
+ on input line 136.
+LaTeX Encoding Info:    Redeclaring text symbol \textbullet (encoding TS1) on i
+nput line 137.
+LaTeX Encoding Info:    Redeclaring text symbol \textcelsius (encoding TS1) on 
+input line 138.
+LaTeX Encoding Info:    Redeclaring text symbol \textdollaroldstyle (encoding T
+S1) on input line 139.
+LaTeX Encoding Info:    Redeclaring text symbol \textcentoldstyle (encoding TS1
+) on input line 140.
+LaTeX Encoding Info:    Redeclaring text symbol \textflorin (encoding TS1) on i
+nput line 141.
+LaTeX Encoding Info:    Redeclaring text symbol \textcolonmonetary (encoding TS
+1) on input line 142.
+LaTeX Encoding Info:    Redeclaring text symbol \textwon (encoding TS1) on inpu
+t line 143.
+LaTeX Encoding Info:    Redeclaring text symbol \textnaira (encoding TS1) on in
+put line 144.
+LaTeX Encoding Info:    Redeclaring text symbol \textguarani (encoding TS1) on 
+input line 145.
+LaTeX Encoding Info:    Redeclaring text symbol \textpeso (encoding TS1) on inp
+ut line 146.
+LaTeX Encoding Info:    Redeclaring text symbol \textlira (encoding TS1) on inp
+ut line 147.
+LaTeX Encoding Info:    Redeclaring text symbol \textrecipe (encoding TS1) on i
+nput line 148.
+LaTeX Encoding Info:    Redeclaring text symbol \textinterrobang (encoding TS1)
+ on input line 149.
+LaTeX Encoding Info:    Redeclaring text symbol \textinterrobangdown (encoding 
+TS1) on input line 150.
+LaTeX Encoding Info:    Redeclaring text symbol \textdong (encoding TS1) on inp
+ut line 151.
+LaTeX Encoding Info:    Redeclaring text symbol \texttrademark (encoding TS1) o
+n input line 152.
+LaTeX Encoding Info:    Redeclaring text symbol \textpertenthousand (encoding T
+S1) on input line 153.
+LaTeX Encoding Info:    Redeclaring text symbol \textpilcrow (encoding TS1) on 
+input line 154.
+LaTeX Encoding Info:    Redeclaring text symbol \textbaht (encoding TS1) on inp
+ut line 155.
+LaTeX Encoding Info:    Redeclaring text symbol \textnumero (encoding TS1) on i
+nput line 156.
+LaTeX Encoding Info:    Redeclaring text symbol \textdiscount (encoding TS1) on
+ input line 157.
+LaTeX Encoding Info:    Redeclaring text symbol \textestimated (encoding TS1) o
+n input line 158.
+LaTeX Encoding Info:    Redeclaring text symbol \textopenbullet (encoding TS1) 
+on input line 159.
+LaTeX Encoding Info:    Redeclaring text symbol \textservicemark (encoding TS1)
+ on input line 160.
+LaTeX Encoding Info:    Redeclaring text symbol \textlquill (encoding TS1) on i
+nput line 161.
+LaTeX Encoding Info:    Redeclaring text symbol \textrquill (encoding TS1) on i
+nput line 162.
+LaTeX Encoding Info:    Redeclaring text symbol \textcent (encoding TS1) on inp
+ut line 163.
+LaTeX Encoding Info:    Redeclaring text symbol \textsterling (encoding TS1) on
+ input line 164.
+LaTeX Encoding Info:    Redeclaring text symbol \textcurrency (encoding TS1) on
+ input line 165.
+LaTeX Encoding Info:    Redeclaring text symbol \textyen (encoding TS1) on inpu
+t line 166.
+LaTeX Encoding Info:    Redeclaring text symbol \textbrokenbar (encoding TS1) o
+n input line 167.
+LaTeX Encoding Info:    Redeclaring text symbol \textsection (encoding TS1) on 
+input line 168.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciidieresis (encoding TS
+1) on input line 169.
+LaTeX Encoding Info:    Redeclaring text symbol \textcopyright (encoding TS1) o
+n input line 170.
+LaTeX Encoding Info:    Redeclaring text symbol \textordfeminine (encoding TS1)
+ on input line 171.
+LaTeX Encoding Info:    Redeclaring text symbol \textcopyleft (encoding TS1) on
+ input line 172.
+LaTeX Encoding Info:    Redeclaring text symbol \textlnot (encoding TS1) on inp
+ut line 173.
+LaTeX Encoding Info:    Redeclaring text symbol \textcircledP (encoding TS1) on
+ input line 174.
+LaTeX Encoding Info:    Redeclaring text symbol \textregistered (encoding TS1) 
+on input line 175.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciimacron (encoding TS1)
+ on input line 176.
+LaTeX Encoding Info:    Redeclaring text symbol \textdegree (encoding TS1) on i
+nput line 177.
+LaTeX Encoding Info:    Redeclaring text symbol \textpm (encoding TS1) on input
+ line 178.
+LaTeX Encoding Info:    Redeclaring text symbol \texttwosuperior (encoding TS1)
+ on input line 179.
+LaTeX Encoding Info:    Redeclaring text symbol \textthreesuperior (encoding TS
+1) on input line 180.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciiacute (encoding TS1) 
+on input line 181.
+LaTeX Encoding Info:    Redeclaring text symbol \textmu (encoding TS1) on input
+ line 182.
+LaTeX Encoding Info:    Redeclaring text symbol \textparagraph (encoding TS1) o
+n input line 183.
+LaTeX Encoding Info:    Redeclaring text symbol \textperiodcentered (encoding T
+S1) on input line 184.
+LaTeX Encoding Info:    Redeclaring text symbol \textreferencemark (encoding TS
+1) on input line 185.
+LaTeX Encoding Info:    Redeclaring text symbol \textonesuperior (encoding TS1)
+ on input line 186.
+LaTeX Encoding Info:    Redeclaring text symbol \textordmasculine (encoding TS1
+) on input line 187.
+LaTeX Encoding Info:    Redeclaring text symbol \textsurd (encoding TS1) on inp
+ut line 188.
+LaTeX Encoding Info:    Redeclaring text symbol \textonequarter (encoding TS1) 
+on input line 189.
+LaTeX Encoding Info:    Redeclaring text symbol \textonehalf (encoding TS1) on 
+input line 190.
+LaTeX Encoding Info:    Redeclaring text symbol \textthreequarters (encoding TS
+1) on input line 191.
+LaTeX Encoding Info:    Redeclaring text symbol \texteuro (encoding TS1) on inp
+ut line 192.
+LaTeX Encoding Info:    Redeclaring text symbol \texttimes (encoding TS1) on in
+put line 193.
+LaTeX Encoding Info:    Redeclaring text symbol \textdiv (encoding TS1) on inpu
+t line 194.
+))
+\l__ctex_tmp_int=\count286
+\l__ctex_tmp_box=\box53
+\l__ctex_tmp_dim=\dimen157
+\g__ctex_section_depth_int=\count287
+\g__ctex_font_size_int=\count288
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexopts.cfg
+File: ctexopts.cfg 2022/07/14 v2.5.10 Option configuration file (CTEX)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/engine/ctex-engine-xetex.def
+File: ctex-engine-xetex.def 2022/07/14 v2.5.10 XeLaTeX adapter (CTEX)
+(/usr/local/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK.sty
+Package: xeCJK 2022/08/05 v3.9.1 Typesetting CJK scripts with XeLaTeX
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xtemplate/xtemplate.st
+y
+Package: xtemplate 2025-10-09 L3 Experimental prototype document functions
+)
+\l__xeCJK_tmp_int=\count289
+\l__xeCJK_tmp_box=\box54
+\l__xeCJK_tmp_dim=\dimen158
+\l__xeCJK_tmp_skip=\skip51
+\g__xeCJK_space_factor_int=\count290
+\l__xeCJK_begin_int=\count291
+\l__xeCJK_end_int=\count292
+\c__xeCJK_CJK_class_int=\XeTeXcharclass1
+\c__xeCJK_FullLeft_class_int=\XeTeXcharclass2
+\c__xeCJK_FullRight_class_int=\XeTeXcharclass3
+\c__xeCJK_HalfLeft_class_int=\XeTeXcharclass4
+\c__xeCJK_HalfRight_class_int=\XeTeXcharclass5
+\c__xeCJK_NormalSpace_class_int=\XeTeXcharclass6
+\c__xeCJK_CM_class_int=\XeTeXcharclass7
+\c__xeCJK_HangulJamo_class_int=\XeTeXcharclass8
+\l__xeCJK_last_skip=\skip52
+\c__xeCJK_none_node=\count293
+\g__xeCJK_node_int=\count294
+\c__xeCJK_CJK_node_dim=\dimen159
+\c__xeCJK_CJK-space_node_dim=\dimen160
+\c__xeCJK_default_node_dim=\dimen161
+\c__xeCJK_CJK-widow_node_dim=\dimen162
+\c__xeCJK_normalspace_node_dim=\dimen163
+\c__xeCJK_default-space_node_skip=\skip53
+\l__xeCJK_ccglue_skip=\skip54
+\l__xeCJK_ecglue_skip=\skip55
+\l__xeCJK_punct_kern_skip=\skip56
+\l__xeCJK_indent_box=\box55
+\l__xeCJK_last_penalty_int=\count295
+\l__xeCJK_last_bound_dim=\dimen164
+\l__xeCJK_last_kern_dim=\dimen165
+\l__xeCJK_widow_penalty_int=\count296
+
+LaTeX template Info: Declaring template type 'xeCJK/punctuation' taking 0
+(template)           argument(s) on line 2396.
+
+\l__xeCJK_fixed_punct_width_dim=\dimen166
+\l__xeCJK_mixed_punct_width_dim=\dimen167
+\l__xeCJK_middle_punct_width_dim=\dimen168
+\l__xeCJK_fixed_margin_width_dim=\dimen169
+\l__xeCJK_mixed_margin_width_dim=\dimen170
+\l__xeCJK_middle_margin_width_dim=\dimen171
+\l__xeCJK_bound_punct_width_dim=\dimen172
+\l__xeCJK_bound_margin_width_dim=\dimen173
+\l__xeCJK_margin_minimum_dim=\dimen174
+\l__xeCJK_kerning_total_width_dim=\dimen175
+\l__xeCJK_same_align_margin_dim=\dimen176
+\l__xeCJK_different_align_margin_dim=\dimen177
+\l__xeCJK_kerning_margin_width_dim=\dimen178
+\l__xeCJK_kerning_margin_minimum_dim=\dimen179
+\l__xeCJK_bound_dim=\dimen180
+\l__xeCJK_reverse_bound_dim=\dimen181
+\l__xeCJK_margin_dim=\dimen182
+\l__xeCJK_minimum_bound_dim=\dimen183
+\l__xeCJK_kerning_margin_dim=\dimen184
+\g__xeCJK_family_int=\count297
+\l__xeCJK_fam_int=\count298
+\g__xeCJK_fam_allocation_int=\count299
+\l__xeCJK_verb_case_int=\count300
+\l__xeCJK_verb_exspace_skip=\skip57
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count301
+\l__fontspec_language_int=\count302
+\l__fontspec_strnum_int=\count303
+\l__fontspec_tmp_int=\count304
+\l__fontspec_tmpa_int=\count305
+\l__fontspec_tmpb_int=\count306
+\l__fontspec_tmpc_int=\count307
+\l__fontspec_em_int=\count308
+\l__fontspec_emdef_int=\count309
+\l__fontspec_strong_int=\count310
+\l__fontspec_strongdef_int=\count311
+\l__fontspec_tmpa_dim=\dimen185
+\l__fontspec_tmpb_dim=\dimen186
+\l__fontspec_tmpc_dim=\dimen187
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(/usr/local/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK.cfg
+File: xeCJK.cfg 2022/08/05 v3.9.1 Configuration file for xeCJK package
+))
+\ccwd=\dimen188
+\l__ctex_ccglue_skip=\skip58
+)
+\l__ctex_ziju_dim=\dimen189
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber.sty
+Package: zhnumber 2022/07/14 v3.0 Typesetting numbers with Chinese glyphs
+\l__zhnum_scale_int=\count312
+\l__zhnum_tmp_int=\count313
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber-utf8.cfg
+File: zhnumber-utf8.cfg 2022/07/14 v3.0 Chinese numerals with UTF8 encoding
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/scheme/ctex-scheme-chinese.d
+ef
+File: ctex-scheme-chinese.def 2022/07/14 v2.5.10 Chinese scheme for generic (CT
+EX)
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex-name-utf8.cfg
+File: ctex-name-utf8.cfg 2022/07/14 v2.5.10 Caption with encoding UTF-8 (CTEX)
+)) (/usr/local/texlive/2026/texmf-dist/tex/latex/tools/indentfirst.sty
+Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/fontset/ctex-fontset-mac.def
+File: ctex-fontset-mac.def 2022/07/14 v2.5.10 macOS fonts definition (CTEX)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/fontset/ctex-fontset-macold.
+def
+File: ctex-fontset-macold.def 2022/07/14 v2.5.10 macOS fonts definition for Yos
+emite or earlier version (CTEX)
+
+Package fontspec Info: 
+(fontspec)             Script 'CJK' not explicitly supported within font
+(fontspec)             'STSong'. Check the typeset output, and if it is okay
+(fontspec)             then ignore this warning. Otherwise a different font
+(fontspec)             should be chosen.
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "STKaiti/B" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "STHeiti/I" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "STSong/BI" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'STSong(0)' created for font 'STSong' with
+(fontspec)             options
+(fontspec)             [Script={CJK},BoldFont={STHeiti},ItalicFont={STKaiti}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"STSong/OT:script=hani;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"STHeiti/OT:script=hani;language=dflt;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"STKaiti/OT:script=hani;language=dflt;"
+
+))) (/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex.cfg
+File: ctex.cfg 2022/07/14 v2.5.10 Configuration file (CTEX)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip59
+\f@nch@offset@elh=\skip60
+\f@nch@offset@erh=\skip61
+\f@nch@offset@olh=\skip62
+\f@nch@offset@orh=\skip63
+\f@nch@offset@elf=\skip64
+\f@nch@offset@erf=\skip65
+\f@nch@offset@olf=\skip66
+\f@nch@offset@orf=\skip67
+\f@nch@height=\skip68
+\f@nch@footalignment=\skip69
+\f@nch@widthL=\skip70
+\f@nch@widthC=\skip71
+\f@nch@widthR=\skip72
+\@temptokenb=\toks21
+)
+(./preamble/main.tex (./preamble/fonts-and-ruby.tex
+
+Package xeCJK Warning: Redefining CJKfamily `\CJKrmdefault' (STSong(0)).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "BabelStone Han/BI" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "BabelStone Han/B" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "BabelStone Han/I" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'BabelStoneHan(0)' created for font
+(fontspec)             'BabelStone Han' with options [Script={CJK}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"BabelStone
+(fontspec)             Han/OT:script=hani;language=dflt;"
+
+(../latex-jyutcitzi/load.tex (../latex-jyutcitzi/johab.tex
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Serif/BI" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Serif/B" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Serif/I" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'JyutcitziJohabSerif(0)' created for font
+(fontspec)             'Jyutcitzi Johab Serif' with options [Script =
+(fontspec)             Default,RawFeature = {+ccmp,+liga,+rlig}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Jyutcitzi Johab
+(fontspec)             Serif/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;"
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Sans/BI" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Sans/B" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab Sans/I" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'JyutcitziJohabSans(0)' created for font
+(fontspec)             'Jyutcitzi Johab Sans' with options [Script =
+(fontspec)             Default,RawFeature = {+ccmp,+liga,+rlig}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Jyutcitzi Johab
+(fontspec)             Sans/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;"
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab PMingLiU/BI"
+(fontspec)             (it probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab PMingLiU/B" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab PMingLiU/I" (it
+(fontspec)             probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'JyutcitziJohabPMingLiU(0)' created for
+(fontspec)             font 'Jyutcitzi Johab PMingLiU' with options [Script =
+(fontspec)             Default,RawFeature = {+ccmp,+liga,+rlig}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Jyutcitzi Johab
+(fontspec)             PMingLiU/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;
+"
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab BabelStone/BI"
+(fontspec)             (it probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab BabelStone/B"
+(fontspec)             (it probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Jyutcitzi Johab BabelStone/I"
+(fontspec)             (it probably doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'JyutcitziJohabBabelStone(0)' created for
+(fontspec)             font 'Jyutcitzi Johab BabelStone' with options [Script
+(fontspec)             = Default,RawFeature = {+ccmp,+liga,+rlig}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Jyutcitzi Johab
+(fontspec)             BabelStone/OT:script=DFLT;language=dflt;+ccmp,+liga,+rli
+g;"
+
+))
+
+Package xeCJK Warning: Redefining CJKfamily `\CJKsfdefault' (STXihei).
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/epigraph/epigraph.sty
+Package: epigraph 2020/01/02 v1.5e typesetting epigraphs
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/nextpage/nextpage.sty
+Package: nextpage 2009/09/03 v1.1a additional page commands
+)
+\beforeepigraphskip=\skip73
+\afterepigraphskip=\skip74
+\epigraphwidth=\skip75
+\epigraphrule=\skip76
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip77
+\enit@outerparindent=\dimen190
+\enit@toks=\toks22
+\enit@inbox=\box56
+\enit@count@id=\count314
+\enitdp@description=\count315
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip78
+
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks23
+\ex@=\dimen191
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen192
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count316
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count317
+\leftroot@=\count318
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count319
+\DOTSCASE@=\count320
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box57
+\strutbox@=\box58
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen193
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count321
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count322
+\dotsspace@=\muskip17
+\c@parentequation=\count323
+\dspbrk@lvl=\count324
+\tag@help=\toks24
+\row@=\count325
+\column@=\count326
+\maxfields@=\count327
+\andhelp@=\toks25
+\eqnshift@=\dimen194
+\alignsep@=\dimen195
+\tagshift@=\dimen196
+\tagwidth@=\dimen197
+\totwidth@=\dimen198
+\lineht@=\dimen199
+\@envbody=\toks26
+\multlinegap=\skip79
+\multlinetaggap=\skip80
+\mathdisplay@stack=\toks27
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/xetex.def
+File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen256
+\Gin@req@width=\dimen257
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen258
+\ar@mcellbox=\box59
+\extrarowheight=\dimen259
+\NC@list=\toks28
+\extratabsurround=\skip81
+\backup@length=\skip82
+\ar@cellbox=\box60
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen260
+\TX@old@table=\dimen261
+\TX@old@col=\dimen262
+\TX@target=\dimen263
+\TX@delta=\dimen264
+\TX@cols=\count328
+\TX@ftn=\toks29
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tabularray/tabularray.sty
+Package: tabularray 2025-11-27 v2025C Typeset tabulars and arrays with LaTeX3
+\g__tblr_nohyper_int=\count329
+\l__tblr_a_int=\count330
+\l__tblr_c_int=\count331
+\l__tblr_r_int=\count332
+\l__tblr_d_dim=\dimen265
+\l__tblr_h_dim=\dimen266
+\l__tblr_o_dim=\dimen267
+\l__tblr_p_dim=\dimen268
+\l__tblr_q_dim=\dimen269
+\l__tblr_r_dim=\dimen270
+\l__tblr_s_dim=\dimen271
+\l__tblr_t_dim=\dimen272
+\l__tblr_v_dim=\dimen273
+\l__tblr_w_dim=\dimen274
+\l__tblr_a_box=\box61
+\l__tblr_b_box=\box62
+\l__tblr_c_box=\box63
+\l__tblr_d_box=\box64
+\c@tblrcount=\count333
+\c@rownum=\count334
+\c@colnum=\count335
+\c@rowcount=\count336
+\c@colcount=\count337
+\abovesep=\dimen275
+\belowsep=\dimen276
+\leftsep=\dimen277
+\rightsep=\dimen278
+\gTblrLevelInt=\count338
+\g__tblr_data_row_key_count_int=\count339
+\g__tblr_data_column_key_count_int=\count340
+\g__tblr_data_cell_key_count_int=\count341
+\g__tblr_array_int=\count342
+\l__tblr_key_count_int=\count343
+\l__tblr_key_quotient_int=\count344
+\l__tblr_key_quotient_two_int=\count345
+\l__tblr_key_remainder_int=\count346
+\g__tblr_data_str_value_count_int=\count347
+\lTblrChildTotalInt=\count348
+\lTblrChildHtotalInt=\count349
+\lTblrChildVtotalInt=\count350
+\l__child_diff_h_int=\count351
+\l__child_diff_v_int=\count352
+\l__child_sign_h_int=\count353
+\l__child_sign_v_int=\count354
+\l__child_step_int=\count355
+\lTblrDefaultHruleWidthDim=\dimen279
+\lTblrDefaultVruleWidthDim=\dimen280
+\l__tblr_split_balance_int=\count356
+\l__tblr_strut_dp_dim=\dimen281
+\l__tblr_strut_ht_dim=\dimen282
+\g__tblr_cell_wd_dim=\dimen283
+\g__tblr_cell_ht_dim=\dimen284
+\g__tblr_cell_head_dim=\dimen285
+\g__tblr_cell_foot_dim=\dimen286
+\l__tblr_measured_cell_box=\box65
+\g__tblr_last_box=\box66
+\l__tblr_temp_box=\box67
+\l__tblr_column_target_dim=\dimen287
+\l__tblr_hfuzz_dim=\dimen288
+\l__tblr_caption_box=\box68
+\l__tblr_caption_left_box=\box69
+\lTblrRowHeadInt=\count357
+\lTblrRowFootInt=\count358
+\l__tblr_row_head_box=\box70
+\l__tblr_row_foot_box=\box71
+\l__tblr_row_head_foot_dim=\dimen289
+\lTblrTableWidthDim=\dimen290
+\l__tblr_table_firsthead_box=\box72
+\l__tblr_table_middlehead_box=\box73
+\l__tblr_table_lasthead_box=\box74
+\l__tblr_table_firstfoot_box=\box75
+\l__tblr_table_middlefoot_box=\box76
+\l__tblr_table_lastfoot_box=\box77
+\l__tblr_remain_height_dim=\dimen291
+\l__tblr_next_rows_dim=\dimen292
+\l__tblr_page_overfill_dim=\dimen293
+\l__tblr_long_from_int=\count359
+\l__tblr_long_to_int=\count360
+\l__tblr_curr_i_int=\count361
+\l__tblr_prev_i_int=\count362
+\lTblrTablePageInt=\count363
+\l__tblr_table_head_box=\box78
+\l__tblr_table_foot_box=\box79
+\l__tblr_table_head_foot_dim=\dimen294
+\l__tblr_table_head_body_foot_dim=\dimen295
+\l__tblr_table_box=\box80
+\lTblrRowFirstInt=\count364
+\lTblrRowLastInt=\count365
+\l__tblr_cover_box_a_dim=\dimen296
+\l__tblr_cover_box_b_dim=\dimen297
+\l__tblr_table_hlines_box=\box81
+\l__tblr_hline_box=\box82
+\l__tblr_row_box=\box83
+\l__tblr_col_o_wd_dim=\dimen298
+\l__tblr_col_b_wd_dim=\dimen299
+\l__tblr_hline_leftskip_dim=\dimen300
+\l__tblr_hline_rightskip_dim=\dimen301
+\l__tblr_row_ht_dim=\dimen302
+\l__tblr_row_dp_dim=\dimen303
+\l__tblr_row_abovesep_dim=\dimen304
+\l__tblr_row_belowsep_dim=\dimen305
+\l__tblr_row_vlines_box=\box84
+\l__tblr_vline_box=\box85
+\l__tblr_cell_box=\box86
+\l__tblr_row_upper_dim=\dimen306
+\l__tblr_row_lower_dim=\dimen307
+\l__tblr_row_vpace_dim=\dimen308
+\l__tblr_vline_aboveskip_dim=\dimen309
+\l__tblr_vline_belowskip_dim=\dimen310
+\lTblrCellRowSpanInt=\count366
+\lTblrCellColSpanInt=\count367
+\l__tblr_cell_wd_dim=\dimen311
+\l__tblr_cell_ht_dim=\dimen312
+\lTblrCellAboveBorderWidthDim=\dimen313
+\lTblrCellBelowBorderWidthDim=\dimen314
+\lTblrCellLeftBorderWidthDim=\dimen315
+\lTblrCellRightBorderWidthDim=\dimen316
+\l__tblr_diag_box=\box87
+\l__tblr_cell_inner_wd_dim=\dimen317
+\l__tblr_cell_inner_dp_dim=\dimen318
+\l__tblr_cell_hanchor_dim=\dimen319
+\l__tblr_last_cell_table_ht_dim=\dimen320
+\l__tblr_last_cell_table_dp_dim=\dimen321
+\l__tblr_last_vline_wd_dim=\dimen322
+\l__tblr_tikz_node_box=\box88
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip83
+\LTright=\skip84
+\LTpre=\skip85
+\LTpost=\skip86
+\LTchunksize=\count368
+\LTcapwidth=\dimen323
+\LT@head=\box89
+\LT@firsthead=\box90
+\LT@foot=\box91
+\LT@lastfoot=\box92
+\LT@gbox=\box93
+\LT@cols=\count369
+\LT@rows=\count370
+\c@LT@tables=\count371
+\c@LT@chunks=\count372
+\LT@p@ftn=\toks30
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count373
+\float@exts=\toks31
+\float@box=\box94
+\@float@everytoks=\toks32
+\@floatcapt=\box95
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 274.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/colortbl/colortbl.sty
+Package: colortbl 2024/10/29 v1.0k Color table columns (DPC)
+\everycr=\toks33
+\minrowclearance=\skip87
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ninecolors/ninecolors.sty
+Package: ninecolors 2022-02-13 v2022D Select colors with proper color contrast
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/cjk/texinput/ruby.sty
+Package: ruby 2021/10/16 4.8.5
+
+
+Package ctexhook Warning: Package `CJK' can not be loaded with `xeCJK'.
+
+LaTeX Info: Package 'CJK.sty' has been disabled.
+            Load request ignored on input line 31.
+\ruby@width=\dimen324
+)) (./preamble/jyutcitzi-mode.tex) (./preamble/goetsu.tex
+
+Package fontspec Info: 
+(fontspec)             Font family 'goetsu-siauzy(0)' created for font
+(fontspec)             'goetsu-siauzy' with options
+(fontspec)             [Path=fonts/,Extension=.ttf].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"[fonts/goetsu-siauzy.ttf]/OT:script=latn;language=df
+lt;"
+
+\goetsu@pua@class=\XeTeXcharclass9
+)
+(./styles/numerals.tex
+(./submodules/latex-ideographic-description-character/styles/numerals.tex))
+(./styles/idc.tex
+(./submodules/latex-ideographic-description-character/styles/idc.tex)
+(./submodules/latex-ideographic-description-character/styles/katakana-stacking.
+tex)) (./styles/qa-macros.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tocloft/tocloft.sty
+Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
+Package tocloft Info: The document has chapter divisions on input line 51.
+\cftparskip=\skip88
+\cftbeforetoctitleskip=\skip89
+\cftaftertoctitleskip=\skip90
+\cftbeforepartskip=\skip91
+\cftpartnumwidth=\skip92
+\cftpartindent=\skip93
+\cftbeforechapskip=\skip94
+\cftchapindent=\skip95
+\cftchapnumwidth=\skip96
+\cftbeforesecskip=\skip97
+\cftsecindent=\skip98
+\cftsecnumwidth=\skip99
+\cftbeforesubsecskip=\skip100
+\cftsubsecindent=\skip101
+\cftsubsecnumwidth=\skip102
+\cftbeforesubsubsecskip=\skip103
+\cftsubsubsecindent=\skip104
+\cftsubsubsecnumwidth=\skip105
+\cftbeforeparaskip=\skip106
+\cftparaindent=\skip107
+\cftparanumwidth=\skip108
+\cftbeforesubparaskip=\skip109
+\cftsubparaindent=\skip110
+\cftsubparanumwidth=\skip111
+\cftbeforeloftitleskip=\skip112
+\cftafterloftitleskip=\skip113
+\cftbeforefigskip=\skip114
+\cftfigindent=\skip115
+\cftfignumwidth=\skip116
+\c@lofdepth=\count374
+\c@lotdepth=\count375
+\cftbeforelottitleskip=\skip117
+\cftafterlottitleskip=\skip118
+\cftbeforetabskip=\skip119
+\cfttabindent=\skip120
+\cfttabnumwidth=\skip121
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/makeidx.sty
+Package: makeidx 2021/10/04 v1.0m Standard LaTeX package
+)
+\@indexfile=\write3
+\openout3 = `goetsuese-essays.idx'.
+
+
+Writing index file goetsuese-essays.idx
+(/usr/local/texlive/2026/texmf-dist/tex/latex/titlesec/titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box96
+\beforetitleunit=\skip122
+\aftertitleunit=\skip123
+\ttl@plus=\dimen325
+\ttl@minus=\dimen326
+\ttl@toksa=\toks34
+\titlewidth=\dimen327
+\titlewidthlast=\dimen328
+\titlewidthfirst=\dimen329
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count376
+\lst@gtempboxa=\box97
+\lst@token=\toks35
+\lst@length=\count377
+\lst@currlwidth=\dimen330
+\lst@column=\count378
+\lst@pos=\count379
+\lst@lostspace=\dimen331
+\lst@width=\dimen332
+\lst@newlines=\count380
+\lst@lineno=\count381
+\lst@maxwidth=\dimen333
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count382
+\lst@skipnumbers=\count383
+\lst@framebox=\box98
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+(/usr/local/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK-listings.sty
+Package: xeCJK-listings 2022/08/05 v3.9.1 xeCJK patch file for listings
+\l__xeCJK_listings_max_char_int=\count384
+\l__xeCJK_listings_flag_int=\count385
+)
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/genealogytree.sty
+Package: genealogytree 2023/03/09 version 2.3.0 genealogy trees
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xfp/xfp.sty
+Package: xfp 2025-10-09 L3 Floating point unit
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+Package: tcolorbox 2025/11/28 version 6.9.0 text color boxes
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.te
+x
+\pgfutil@everybye=\toks36
+\pgfutil@tempdima=\dimen334
+\pgfutil@tempdimb=\dimen335
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box99
+) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks37
+\pgfkeys@temptoks=\toks38
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfil
+tered.code.tex
+\pgfkeys@tmptoks=\toks39
+))
+\pgf@x=\dimen336
+\pgf@y=\dimen337
+\pgf@xa=\dimen338
+\pgf@ya=\dimen339
+\pgf@xb=\dimen340
+\pgf@yb=\dimen341
+\pgf@xc=\dimen342
+\pgf@yc=\dimen343
+\pgf@xd=\dimen344
+\pgf@yd=\dimen345
+\w@pgf@writea=\write4
+\r@pgf@reada=\read2
+\c@pgf@counta=\count386
+\c@pgf@countb=\count387
+\c@pgf@countc=\count388
+\c@pgf@countd=\count389
+\t@pgf@toka=\toks40
+\t@pgf@tokb=\toks41
+\t@pgf@tokc=\toks42
+\pgf@sys@id@count=\count390
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-xetex.def
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-xetex.de
+f
+File: pgfsys-xetex.def 2025-08-29 v3.1.11a (3.1.11a)
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-dvipdfmx
+.def
+File: pgfsys-dvipdfmx.def 2025-08-29 v3.1.11a (3.1.11a)
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-p
+df.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+)
+\pgfsys@objnum=\count391
+)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.
+code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count392
+\pgfsyssoftpath@bigbuffer@items=\count393
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.
+code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen346
+\pgfmath@count=\count394
+\pgfmath@box=\box100
+\pgfmath@toks=\toks43
+\pgfmath@stack@operand=\toks44
+\pgfmath@stack@operation=\toks45
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.
+tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigo
+nometric.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.rando
+m.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.compa
+rison.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integ
+erarithmetics.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count395
+)) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.co
+de.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen347
+\pgf@picmaxx=\dimen348
+\pgf@picminy=\dimen349
+\pgf@picmaxy=\dimen350
+\pgf@pathminx=\dimen351
+\pgf@pathmaxx=\dimen352
+\pgf@pathminy=\dimen353
+\pgf@pathmaxy=\dimen354
+\pgf@xx=\dimen355
+\pgf@xy=\dimen356
+\pgf@yx=\dimen357
+\pgf@yy=\dimen358
+\pgf@zx=\dimen359
+\pgf@zy=\dimen360
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconst
+ruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen361
+\pgf@path@lasty=\dimen362
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage
+.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen363
+\pgf@shorten@start@additional=\dimen364
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.co
+de.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box101
+\pgf@hbox=\box102
+\pgf@layerbox@main=\box103
+\pgf@picture@serial@count=\count396
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicst
+ate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen365
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransform
+ations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen366
+\pgf@pt@y=\dimen367
+\pgf@pt@temp=\dimen368
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.cod
+e.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.c
+ode.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathproce
+ssing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.co
+de.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen369
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.cod
+e.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen370
+\pgf@sys@shading@range@num=\count397
+\pgf@shadingcount=\count398
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.cod
+e.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.
+code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box104
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.co
+de.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretranspare
+ncy.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.
+code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.
+tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.cod
+e.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box105
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.
+tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen371
+\pgf@nodesepend=\dimen372
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen373
+\pgffor@skip=\dimen374
+\pgffor@stack=\toks46
+\pgffor@toks=\toks47
+))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.cod
+e.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothan
+dlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count399
+\pgfplotmarksize=\dimen375
+)
+\tikz@lastx=\dimen376
+\tikz@lasty=\dimen377
+\tikz@lastxsaved=\dimen378
+\tikz@lastysaved=\dimen379
+\tikz@lastmovetox=\dimen380
+\tikz@lastmovetoy=\dimen381
+\tikzleveldistance=\dimen382
+\tikzsiblingdistance=\dimen383
+\tikz@figbox=\box106
+\tikz@figbox@bg=\box107
+\tikz@tempbox=\box108
+\tikz@tempbox@bg=\box109
+\tikztreelevel=\count400
+\tikznumberofchildren=\count401
+\tikznumberofcurrentchild=\count402
+\tikz@fig@count=\count403
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.cod
+e.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count404
+\pgfmatrixcurrentcolumn=\count405
+\pgf@matrix@numberofcolumns=\count406
+)
+\tikz@expandcount=\count407
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks48
+\verbatim@line=\toks49
+\verbatim@in@stream=\read3
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/environ/environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count408
+)
+\tcb@titlebox=\box110
+\tcb@upperbox=\box111
+\tcb@lowerbox=\box112
+\tcb@phantombox=\box113
+\c@tcbbreakpart=\count409
+\c@tcblayer=\count410
+\c@tcolorbox@number=\count411
+\l__tcobox_tmpa_box=\box114
+\l__tcobox_tmpa_dim=\dimen384
+\tcb@temp=\box115
+\tcb@temp=\box116
+\tcb@temp=\box117
+\tcb@temp=\box118
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskins.code.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.9.0'
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzfill.image.sty
+Package: tikzfill.image 2023/08/08 v1.0.1 Image filling library for TikZ
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzfill-common.sty
+Package: tikzfill-common 2023/08/08 v1.0.1 Auxiliary code for tikzfill
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.co
+de.tex
+File: tikzlibraryfill.image.code.tex 2023/08/08 v1.0.1 Image filling library
+\l__tikzfill_img_box=\box119
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskinsjigsaw.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.9.0'
+)) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbfitting.code.tex
+Library (tcolorbox): 'tcbfitting.code.tex' version '6.9.0'
+\tcbfitdim=\dimen385
+\tcb@lowerfitdim=\dimen386
+\tcb@upperfitdim=\dimen387
+\tcb@cur@hbadness=\count412
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbexternal.code.tex
+Library (tcolorbox): 'tcbexternal.code.tex' version '6.9.0'
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbprocessing.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.9.0'
+))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.
+meta.code.tex
+File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowinset=\dimen388
+\pgfarrowlength=\dimen389
+\pgfarrowwidth=\dimen390
+\pgfarrowlinewidth=\dimen391
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibraryfit.code.tex
+File: tikzlibraryfit.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.parser.code
+.tex
+Library (genealogytree): 'gtrcore.parser.code.tex' version '2.3.0'
+\gtr@c@level=\count413
+\gtr@c@family=\count414
+\gtr@c@pid=\count415
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.processing.
+code.tex
+Library (genealogytree): 'gtrcore.processing.code.tex' version '2.3.0'
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.contour.cod
+e.tex
+Library (genealogytree): 'gtrcore.contour.code.tex' version '2.3.0'
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.node.code.t
+ex
+Library (genealogytree): 'gtrcore.node.code.tex' version '2.3.0'
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.drawing.cod
+e.tex
+Library (genealogytree): 'gtrcore.drawing.code.tex' version '2.3.0'
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.options.cod
+e.tex
+Library (genealogytree): 'gtrcore.options.code.tex' version '2.3.0'
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.symbols.cod
+e.tex
+Library (genealogytree): 'gtrcore.symbols.code.tex' version '2.3.0'
+\gtr@sym@Born@box=\box120
+\gtr@sym@Baptized@box=\box121
+\gtr@sym@Engaged@box=\box122
+\gtr@sym@Married@box=\box123
+\gtr@sym@Divorced@box=\box124
+\gtr@sym@Partnership@box=\box125
+\gtr@sym@Floruit@box=\box126
+\gtr@sym@Died@box=\box127
+\gtr@sym@Killed@box=\box128
+\gtr@sym@Buried@box=\box129
+\gtr@sym@Funeralurn@box=\box130
+\gtr@sym@Female@box=\box131
+\gtr@sym@Male@box=\box132
+\gtr@sym@Neuter@box=\box133
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrlang.english.cod
+e.tex
+Library (genealogytree): 'gtrlang.english.code.tex' version '2.3.0'
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrlib.debug.code.t
+ex
+Library (genealogytree): 'gtrlib.debug.code.tex' version '2.3.0'
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbbreakable.code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.9.0'
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pdfcol/pdfcol.sty
+Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdfcol Info: Interface disabled because of missing PDF mode of pdfTeX.
+)
+Package pdfcol Info: pdfTeX's color stacks are not available.
+\tcb@testbox=\box134
+\tcb@totalupperbox=\box135
+\tcb@totallowerbox=\box136
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrlib.templates.co
+de.tex
+Library (genealogytree): 'gtrlib.templates.code.tex' version '2.3.0'
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrlib.fanchart.cod
+e.tex
+Library (genealogytree): 'gtrlib.fanchart.code.tex' version '2.3.0'
+)) (./figures/wu-adjective-degree-chart.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/stackengine/stackengine.sty
+Package: stackengine 2021/07/22 v4.11\ Stacking text and objects in convenient 
+ways
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/listofitems/listofitems.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/listofitems/listofitems.tex
+\loi_cnt_foreach_nest=\count416
+\loi_nestcnt=\count417
+)
+Package: listofitems 2024/03/09 v1.65 Grab items in lists using user-specified 
+sep char (CT)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count418
+\calc@Bcount=\count419
+\calc@Adimen=\dimen392
+\calc@Bdimen=\dimen393
+\calc@Askip=\skip124
+\calc@Bskip=\skip125
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count420
+\calc@Cskip=\skip126
+)
+\c@@stackindex=\count421
+\@boxshift=\skip127
+\stack@tmplength=\skip128
+\temp@stkl=\skip129
+\@stackedboxwidth=\skip130
+\@addedbox=\box137
+\@anchorbox=\box138
+\@insetbox=\box139
+\se@backgroundbox=\box140
+\stackedbox=\box141
+\@centerbox=\box142
+\c@ROWcellindex@=\count422
+))
+(out/goetsuese-essays.aux)
+\openout1 = `goetsuese-essays.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: custom
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: twoside 
+* h-part:(L,W,R)=(62.59596pt, 322.3697pt, 36.13512pt)
+* v-part:(T,H,B)=(36.13512pt, 490.24088pt, 71.13188pt)
+* \paperwidth=421.10078pt
+* \paperheight=597.50787pt
+* \textwidth=322.3697pt
+* \textheight=490.24088pt
+* \oddsidemargin=-9.67403pt
+* \evensidemargin=-36.13487pt
+* \topmargin=-90.814pt
+* \headheight=12.0pt
+* \headsep=42.67912pt
+* \topskip=10.0pt
+* \footskip=42.67912pt
+* \marginparwidth=51.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 21.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 21.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 21.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 21.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 21.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 21.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 21.
+LaTeX Font Info:    Redeclaring math accent \check on input line 21.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 21.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 21.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 21.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 21.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 21.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 21.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 21.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 21.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 21.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 21.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 21.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 21.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 21.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 21.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 21.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 21.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 21.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 21.
+\c@lstlisting=\count423
+(./chapters/0-inner-cover.tex
+LaTeX Font Info:    Calculating math sizes for size <36> on input line 8.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 8.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 8.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+File: goetsu-flag-ink.pdf Graphic file (type pdf)
+<use goetsu-flag-ink.pdf>
+) [1
+
+] [2]
+[3]
+
+LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/b/n' undefined
+(Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 39.
+
+(out/goetsuese-essays.toc [4])
+\tf@toc=\write5
+\openout5 = `goetsuese-essays.toc'.
+
+ [5] (./chapters/01.tex (./chapters/zh/01.tex
+[6]
+Chapter 1.
+File: pics/essays/01/001.jpeg Graphic file (type bmp)
+<pics/essays/01/001.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [7
+
+]
+[8]
+File: pics/essays/01/002.jpeg Graphic file (type bmp)
+<pics/essays/01/002.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [9]
+Underfull \vbox (badness 1715) has occurred while \output is active []
+
+ [10]
+File: pics/essays/01/003.jpeg Graphic file (type bmp)
+<pics/essays/01/003.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [11]
+[12]
+File: pics/essays/01/004.jpeg Graphic file (type bmp)
+<pics/essays/01/004.jpeg>
+ [13]) (./chapters/wu/01.tex [14]
+
+LaTeX Font Warning: Font shape `TU/goetsu-siauzy(0)/bx/n' undefined
+(Font)              using `TU/goetsu-siauzy(0)/m/n' instead on input line 5.
+
+File: pics/essays/01/001.jpeg Graphic file (type bmp)
+<pics/essays/01/001.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [15
+
+]
+[16]
+File: pics/essays/01/002.jpeg Graphic file (type bmp)
+<pics/essays/01/002.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [17]
+Underfull \vbox (badness 1635) has occurred while \output is active []
+
+ [18]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [19]
+File: pics/essays/01/003.jpeg Graphic file (type bmp)
+<pics/essays/01/003.jpeg>
+
+[20]
+File: pics/essays/01/004.jpeg Graphic file (type bmp)
+<pics/essays/01/004.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [21]
+Underfull \vbox (badness 2486) has occurred while \output is active []
+
+ [22]))
+(./chapters/02.tex (./chapters/zh/02.tex [23]
+Chapter 2.
+File: pics/essays/02/001.jpeg Graphic file (type bmp)
+<pics/essays/02/001.jpeg>
+[24
+
+]
+File: pics/essays/02/002.jpeg Graphic file (type bmp)
+<pics/essays/02/002.jpeg>
+File: pics/essays/02/003.jpeg Graphic file (type bmp)
+<pics/essays/02/003.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [25]
+File: pics/essays/02/004.jpeg Graphic file (type bmp)
+<pics/essays/02/004.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [26]
+File: pics/essays/02/005.jpeg Graphic file (type bmp)
+<pics/essays/02/005.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [27])
+(./chapters/wu/02.tex [28]
+File: pics/essays/02/001.jpeg Graphic file (type bmp)
+<pics/essays/02/001.jpeg>
+File: pics/essays/02/002.jpeg Graphic file (type bmp)
+<pics/essays/02/002.jpeg>
+
+Underfull \vbox (badness 1881) has occurred while \output is active []
+
+ [29
+
+]
+File: pics/essays/02/003.jpeg Graphic file (type bmp)
+<pics/essays/02/003.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [30]
+File: pics/essays/02/004.jpeg Graphic file (type bmp)
+<pics/essays/02/004.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [31]
+File: pics/essays/02/005.jpeg Graphic file (type bmp)
+<pics/essays/02/005.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [32]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [33]))
+(./chapters/03.tex (./chapters/zh/03.tex [34]
+Chapter 3.
+File: pics/essays/03/001.jpeg Graphic file (type bmp)
+<pics/essays/03/001.jpeg>
+[35
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [36]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [37]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [38]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [39]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [40]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [41]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [42]
+Underfull \hbox (badness 7558) in paragraph at lines 274--275
+[]\TU/lmr/m/n/10 Q7 \TU/BabelStoneHan(0)/m/n/10 為 何 系 動 詞 以 外 的 動 詞 後 面 直 接 加 上
+  |「\TU/lmr/m/n/10 hu\TU/BabelStoneHan(0)/m/n/10 」|  即 可？|  如 何 區 分
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [43]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [44]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [45]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [46]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [47]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [48])
+(./chapters/wu/03.tex [49]
+File: pics/essays/03/001.jpeg Graphic file (type bmp)
+<pics/essays/03/001.jpeg>
+ [50
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [51]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [52]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [53]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [54]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [55]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [56]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [57]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [58]))
+(./chapters/04.tex (./chapters/zh/04.tex [59]
+Chapter 4.
+File: pics/essays/04/001.png Graphic file (type bmp)
+<pics/essays/04/001.png>
+File: pics/essays/04/002.png Graphic file (type bmp)
+<pics/essays/04/002.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [60
+
+]
+File: pics/essays/04/003.png Graphic file (type bmp)
+<pics/essays/04/003.png>
+File: pics/essays/04/004.png Graphic file (type bmp)
+<pics/essays/04/004.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [61]
+File: pics/essays/04/005.png Graphic file (type bmp)
+<pics/essays/04/005.png>
+File: pics/essays/04/006.png Graphic file (type bmp)
+<pics/essays/04/006.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [62]
+File: pics/essays/04/007.png Graphic file (type bmp)
+<pics/essays/04/007.png>
+File: pics/essays/04/008.png Graphic file (type bmp)
+<pics/essays/04/008.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [63]
+File: pics/essays/04/009.png Graphic file (type bmp)
+<pics/essays/04/009.png>
+File: pics/essays/04/010.png Graphic file (type bmp)
+<pics/essays/04/010.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [64]
+File: pics/essays/04/011.png Graphic file (type bmp)
+<pics/essays/04/011.png>
+)
+(./chapters/wu/04.tex [65]
+File: pics/essays/04/001.png Graphic file (type bmp)
+<pics/essays/04/001.png>
+File: pics/essays/04/002.png Graphic file (type bmp)
+<pics/essays/04/002.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [66
+
+]
+File: pics/essays/04/003.png Graphic file (type bmp)
+<pics/essays/04/003.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [67]
+File: pics/essays/04/004.png Graphic file (type bmp)
+<pics/essays/04/004.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [68]
+File: pics/essays/04/005.png Graphic file (type bmp)
+<pics/essays/04/005.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [69]
+File: pics/essays/04/006.png Graphic file (type bmp)
+<pics/essays/04/006.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [70]
+File: pics/essays/04/007.png Graphic file (type bmp)
+<pics/essays/04/007.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [71]
+Missing character: There is no ʂ (U+0282) in font BabelStone Han/OT:script=hani
+;language=dflt;!
+Missing character: There is no ʂ (U+0282) in font BabelStone Han/OT:script=hani
+;language=dflt;!
+Missing character: There is no ʂ (U+0282) in font BabelStone Han/OT:script=hani
+;language=dflt;!
+Missing character: There is no ʐ (U+0290) in font BabelStone Han/OT:script=hani
+;language=dflt;!
+File: pics/essays/04/008.png Graphic file (type bmp)
+<pics/essays/04/008.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [72]
+Underfull \vbox (badness 1412) has occurred while \output is active []
+
+ [73]
+File: pics/essays/04/009.png Graphic file (type bmp)
+<pics/essays/04/009.png>
+File: pics/essays/04/010.png Graphic file (type bmp)
+<pics/essays/04/010.png>
+
+[74]
+File: pics/essays/04/011.png Graphic file (type bmp)
+<pics/essays/04/011.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [75]))
+(./chapters/05.tex (./chapters/zh/05.tex [76]
+Chapter 5.
+File: pics/essays/05/001.png Graphic file (type bmp)
+<pics/essays/05/001.png>
+
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 24--25
+[] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
+ –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
+–| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –
+| –| –| –| –| –| –| –| –| –| 
+ []
+
+[77
+
+]
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 34--35
+[] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
+ –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
+–| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –
+| –| –| –| –| –| –| –| –| –| 
+ []
+
+
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 42--43
+[] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
+ –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
+–| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –
+| –| –| –| –| –| –| –| –| –| 
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [78]
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 82--83
+[] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
+ –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
+–| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –
+| –| –| –| –| –| –| –| –| –| 
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [79]
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 126--127
+[] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
+ –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
+–| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –
+| –| –| –| –| –| –| –| –| –| 
+ []
+
+
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 144--145
+[] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
+ –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
+–| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –
+| –| –| –| –| –| –| –| –| –| 
+ []
+
+
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 156--157
+[] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
+ –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
+–| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –
+| –| –| –| –| –| –| –| –| –| 
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [80]
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 172--173
+[] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
+ –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
+–| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –
+| –| –| –| –| –| –| –| –| –| 
+ []
+
+) (./chapters/wu/05.tex [81]
+File: pics/essays/05/001.png Graphic file (type bmp)
+<pics/essays/05/001.png>
+
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 30--31
+[] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
+ – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
+– – – – – – – – – – – – – – –|  
+ []
+
+[82
+
+]
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 40--41
+[] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
+ – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
+– – – – – – – – – – – – – – –|  
+ []
+
+
+Overfull \hbox (199.15373pt too wide) in paragraph at lines 48--49
+[] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
+ – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
+– – – – – – – – – – – – – –|  
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [83]
+Overfull \hbox (199.15373pt too wide) in paragraph at lines 88--89
+[] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
+ – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
+– – – – – – – – – – – – – –|  
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [84]
+Overfull \hbox (199.15373pt too wide) in paragraph at lines 132--133
+[] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
+ – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
+– – – – – – – – – – – – – –|  
+ []
+
+
+Overfull \hbox (199.15373pt too wide) in paragraph at lines 150--151
+[] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
+ – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
+– – – – – – – – – – – – – –|  
+ []
+
+
+Overfull \hbox (199.15373pt too wide) in paragraph at lines 162--163
+[] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
+ – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
+– – – – – – – – – – – – – –|  
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [85]
+Overfull \hbox (192.37639pt too wide) in paragraph at lines 178--179
+[] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
+ – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
+– – – – – – – – – – – – –|  
+ []
+
+)) (./chapters/06.tex (./chapters/zh/06.tex [86]
+Chapter 6.
+File: pics/essays/06/001.jpeg Graphic file (type bmp)
+<pics/essays/06/001.jpeg>
+[87
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [88]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [89]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [90]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [91]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [92]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [93]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [94]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [95]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [96]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [97]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [98]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [99]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [100]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [101]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [102]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [103]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [104]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [105]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [106]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [107]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [108])
+(./chapters/wu/06.tex [109]
+File: pics/essays/06/001.jpeg Graphic file (type bmp)
+<pics/essays/06/001.jpeg>
+ [110
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [111]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [112]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [113]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [114]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [115]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [116]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [117]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [118]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [119]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [120]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [121]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [122]))
+(./chapters/07.tex (./chapters/zh/07.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [123]
+[124]
+Chapter 7.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [125
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [126])
+(./chapters/wu/07.tex [127]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [128
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [129]))
+(./chapters/08.tex (./chapters/zh/08.tex [130]
+Chapter 8.
+File: pics/essays/08/001.jpeg Graphic file (type bmp)
+<pics/essays/08/001.jpeg>
+[131
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [132]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [133])
+(./chapters/wu/08.tex [134]
+File: pics/essays/08/001.jpeg Graphic file (type bmp)
+<pics/essays/08/001.jpeg>
+ [135
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [136]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [137]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [138]))
+(./chapters/09.tex (./chapters/zh/09.tex [139]
+Chapter 9.
+File: pics/essays/09/001.jpeg Graphic file (type bmp)
+<pics/essays/09/001.jpeg>
+[140
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [141])
+(./chapters/wu/09.tex [142]
+File: pics/essays/09/001.jpeg Graphic file (type bmp)
+<pics/essays/09/001.jpeg>
+ [143
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [144]))
+(./chapters/10.tex (./chapters/zh/10.tex [145]
+Chapter 10.
+File: pics/essays/10/001.jpeg Graphic file (type bmp)
+<pics/essays/10/001.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [146
+
+]
+File: pics/essays/10/002.jpeg Graphic file (type bmp)
+<pics/essays/10/002.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [147]
+Underfull \vbox (badness 1708) has occurred while \output is active []
+
+ [148]
+File: pics/essays/10/003.jpeg Graphic file (type bmp)
+<pics/essays/10/003.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [149]
+Underfull \vbox (badness 1708) has occurred while \output is active []
+
+ [150]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [151])
+(./chapters/wu/10.tex [152]
+File: pics/essays/10/001.jpeg Graphic file (type bmp)
+<pics/essays/10/001.jpeg>
+File: pics/essays/10/002.jpeg Graphic file (type bmp)
+<pics/essays/10/002.jpeg>
+
+Underfull \vbox (badness 8113) has occurred while \output is active []
+
+ [153
+
+]
+[154]
+File: pics/essays/10/003.jpeg Graphic file (type bmp)
+<pics/essays/10/003.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [155]
+[156]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [157]))
+(./chapters/11.tex (./chapters/zh/11.tex [158]
+Chapter 11.
+File: pics/essays/11/001.jpeg Graphic file (type bmp)
+<pics/essays/11/001.jpeg>
+[159
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [160]
+File: pics/essays/11/002.jpeg Graphic file (type bmp)
+<pics/essays/11/002.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [161]
+[162]
+File: pics/essays/11/003.jpeg Graphic file (type bmp)
+<pics/essays/11/003.jpeg>
+ [163]
+File: pics/essays/11/004.jpeg Graphic file (type bmp)
+<pics/essays/11/004.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [164]
+[165]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [166]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [167]
+File: pics/essays/11/007.jpeg Graphic file (type bmp)
+<pics/essays/11/007.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [168]
+[169]
+File: pics/essays/11/008.jpeg Graphic file (type bmp)
+<pics/essays/11/008.jpeg>
+File: pics/essays/11/009.jpeg Graphic file (type bmp)
+<pics/essays/11/009.jpeg>
+
+Underfull \vbox (badness 2495) has occurred while \output is active []
+
+ [170])
+(./chapters/wu/11.tex [171]
+File: pics/essays/11/001.jpeg Graphic file (type bmp)
+<pics/essays/11/001.jpeg>
+ [172
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [173]
+File: pics/essays/11/002.jpeg Graphic file (type bmp)
+<pics/essays/11/002.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [174]
+Underfull \vbox (badness 1629) has occurred while \output is active []
+
+ [175]
+File: pics/essays/11/003.jpeg Graphic file (type bmp)
+<pics/essays/11/003.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [176]
+[177]
+File: pics/essays/11/004.jpeg Graphic file (type bmp)
+<pics/essays/11/004.jpeg>
+ [178]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [179]
+File: pics/essays/11/007.jpeg Graphic file (type bmp)
+<pics/essays/11/007.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [180]
+Underfull \vbox (badness 1354) has occurred while \output is active []
+
+ [181]
+File: pics/essays/11/008.jpeg Graphic file (type bmp)
+<pics/essays/11/008.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [182]
+File: pics/essays/11/009.jpeg Graphic file (type bmp)
+<pics/essays/11/009.jpeg>
+
+[183])) (./chapters/12.tex (./chapters/zh/12.tex [184]
+Chapter 12.
+File: pics/essays/12/001.jpeg Graphic file (type bmp)
+<pics/essays/12/001.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [185
+
+]
+File: pics/essays/12/002.jpeg Graphic file (type bmp)
+<pics/essays/12/002.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [186]
+File: pics/essays/12/003.jpeg Graphic file (type bmp)
+<pics/essays/12/003.jpeg>
+File: pics/essays/12/004.jpeg Graphic file (type bmp)
+<pics/essays/12/004.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [187]
+File: pics/essays/12/005.jpeg Graphic file (type bmp)
+<pics/essays/12/005.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [188]
+File: pics/essays/12/006.jpeg Graphic file (type bmp)
+<pics/essays/12/006.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [189]
+File: pics/essays/12/007.jpeg Graphic file (type bmp)
+<pics/essays/12/007.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [190]
+File: pics/essays/12/008.jpeg Graphic file (type bmp)
+<pics/essays/12/008.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [191]
+File: pics/essays/12/009.jpeg Graphic file (type bmp)
+<pics/essays/12/009.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [192]
+File: pics/essays/12/010.jpeg Graphic file (type bmp)
+<pics/essays/12/010.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [193]
+File: pics/essays/12/011.jpeg Graphic file (type bmp)
+<pics/essays/12/011.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [194]
+File: pics/essays/12/012.jpeg Graphic file (type bmp)
+<pics/essays/12/012.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [195]
+File: pics/essays/12/013.jpeg Graphic file (type bmp)
+<pics/essays/12/013.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [196]
+File: pics/essays/12/014.jpeg Graphic file (type bmp)
+<pics/essays/12/014.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [197])
+(./chapters/wu/12.tex [198]
+File: pics/essays/12/001.jpeg Graphic file (type bmp)
+<pics/essays/12/001.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [199
+
+]
+File: pics/essays/12/002.jpeg Graphic file (type bmp)
+<pics/essays/12/002.jpeg>
+
+Underfull \vbox (badness 1509) has occurred while \output is active []
+
+ [200]
+Missing character: There is no ʌ (U+028C) in font [lmroman10-regular]:mapping=t
+ex-text;!
+Missing character: There is no ɔ (U+0254) in font [lmroman10-regular]:mapping=t
+ex-text;!
+File: pics/essays/12/003.jpeg Graphic file (type bmp)
+<pics/essays/12/003.jpeg>
+[201]
+File: pics/essays/12/004.jpeg Graphic file (type bmp)
+<pics/essays/12/004.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [202]
+Underfull \vbox (badness 1622) has occurred while \output is active []
+
+ [203]
+File: pics/essays/12/005.jpeg Graphic file (type bmp)
+<pics/essays/12/005.jpeg>
+File: pics/essays/12/006.jpeg Graphic file (type bmp)
+<pics/essays/12/006.jpeg>
+
+[204]
+Underfull \vbox (badness 1655) has occurred while \output is active []
+
+ [205]
+File: pics/essays/12/007.jpeg Graphic file (type bmp)
+<pics/essays/12/007.jpeg>
+
+[206]
+File: pics/essays/12/008.jpeg Graphic file (type bmp)
+<pics/essays/12/008.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [207]
+Missing character: There is no ◇ (U+25C7) in font [lmroman10-regular]:mapping=t
+ex-text;!
+Missing character: There is no ◆ (U+25C6) in font [lmroman10-regular]:mapping=t
+ex-text;!
+Missing character: There is no ◇ (U+25C7) in font [lmroman10-regular]:mapping=t
+ex-text;!
+
+Underfull \vbox (badness 1616) has occurred while \output is active []
+
+ [208]
+File: pics/essays/12/009.jpeg Graphic file (type bmp)
+<pics/essays/12/009.jpeg>
+
+Underfull \vbox (badness 1112) has occurred while \output is active []
+
+ [209]
+File: pics/essays/12/010.jpeg Graphic file (type bmp)
+<pics/essays/12/010.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [210]
+Underfull \vbox (badness 1655) has occurred while \output is active []
+
+ [211]
+File: pics/essays/12/011.jpeg Graphic file (type bmp)
+<pics/essays/12/011.jpeg>
+
+[212]
+File: pics/essays/12/012.jpeg Graphic file (type bmp)
+<pics/essays/12/012.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [213]
+Underfull \vbox (badness 1661) has occurred while \output is active []
+
+ [214]
+File: pics/essays/12/013.jpeg Graphic file (type bmp)
+<pics/essays/12/013.jpeg>
+
+Missing character: There is no ◇ (U+25C7) in font [lmroman10-regular]:mapping=t
+ex-text;!
+Missing character: There is no ◆ (U+25C6) in font [lmroman10-regular]:mapping=t
+ex-text;!
+Missing character: There is no ◇ (U+25C7) in font [lmroman10-regular]:mapping=t
+ex-text;!
+[215]
+File: pics/essays/12/014.jpeg Graphic file (type bmp)
+<pics/essays/12/014.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [216]))
+(./chapters/13.tex (./chapters/zh/13.tex [217]
+Chapter 13.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [218
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [219]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [220]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [221]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [222]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [223]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [224]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [225]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [226]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [227]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [228]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [229]
+File: pics/essays/13/001.jpeg Graphic file (type bmp)
+<pics/essays/13/001.jpeg>
+
+[230]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [231]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [232]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [233]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [234]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [235]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [236]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [237]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [238]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [239]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [240])
+(./chapters/wu/13.tex [241]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [242
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [243]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [244]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [245]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [246]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [247]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [248]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [249]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [250]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [251]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [252]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [253]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [254]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [255]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [256]
+File: pics/essays/13/001.jpeg Graphic file (type bmp)
+<pics/essays/13/001.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [257]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [258]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [259]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [260]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [261]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [262]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [263]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [264]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [265]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [266]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [267]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [268]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [269]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [270]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [271]))
+(./chapters/14.tex (./chapters/zh/14.tex [272]
+Chapter 14.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [273
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [274]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [275]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [276]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [277]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [278]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [279]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [280]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [281]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [282]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [283]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [284]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [285]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [286]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [287]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [288]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [289]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [290]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [291]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [292]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [293]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [294]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [295]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [296]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [297]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [298]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [299]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [300]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [301]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [302]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [303]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [304]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [305]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [306]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [307]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [308]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [309]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [310]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [311]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [312]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [313]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [314]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [315]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [316]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [317]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [318]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [319]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [320]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [321]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [322]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [323]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [324]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [325]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [326]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [327]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [328]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [329]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [330]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [331]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [332]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [333]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [334]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [335]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [336]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [337]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [338]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [339]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [340]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [341]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [342]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [343]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [344]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [345]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [346]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [347]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [348]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [349]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [350]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [351]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [352]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [353]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [354]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [355]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [356]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [357]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [358]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [359])
+(./chapters/wu/14.tex [360]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [361
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [362]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [363]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [364]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [365]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [366]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [367]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [368]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [369]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [370]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [371]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [372]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [373]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [374]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [375]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [376]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [377]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [378]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [379]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [380]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [381]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [382]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [383]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [384]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [385]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [386]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [387]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [388]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [389]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [390]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [391]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [392]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [393]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [394]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [395]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [396]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [397]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [398]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [399]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [400]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [401]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [402]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [403]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [404]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [405]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [406]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [407]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [408]))
+(./chapters/15.tex (./chapters/zh/15.tex [409]
+Chapter 15.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [410
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [411]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [412]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [413])
+(./chapters/wu/15.tex [414]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [415
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [416]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [417]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [418]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [419]))
+(./chapters/16.tex (./chapters/zh/16.tex [420]
+Chapter 16.
+File: pics/essays/16/001.jpeg Graphic file (type bmp)
+<pics/essays/16/001.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [421
+
+]
+File: pics/essays/16/002.jpeg Graphic file (type bmp)
+<pics/essays/16/002.jpeg>
+
+[422]
+File: pics/essays/16/003.jpeg Graphic file (type bmp)
+<pics/essays/16/003.jpeg>
+
+Underfull \vbox (badness 1708) has occurred while \output is active []
+
+ [423]
+[424]
+File: pics/essays/16/004.jpeg Graphic file (type bmp)
+<pics/essays/16/004.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [425]
+File: pics/essays/16/005.jpeg Graphic file (type bmp)
+<pics/essays/16/005.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [426]
+[427]
+File: pics/essays/16/006.jpeg Graphic file (type bmp)
+<pics/essays/16/006.jpeg>
+) (./chapters/wu/16.tex [428]
+File: pics/essays/16/001.jpeg Graphic file (type bmp)
+<pics/essays/16/001.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [429
+
+]
+Underfull \vbox (badness 2884) has occurred while \output is active []
+
+ [430]
+File: pics/essays/16/002.jpeg Graphic file (type bmp)
+<pics/essays/16/002.jpeg>
+
+[431]
+File: pics/essays/16/003.jpeg Graphic file (type bmp)
+<pics/essays/16/003.jpeg>
+ [432]
+File: pics/essays/16/004.jpeg Graphic file (type bmp)
+<pics/essays/16/004.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [433]
+File: pics/essays/16/005.jpeg Graphic file (type bmp)
+<pics/essays/16/005.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [434]
+Underfull \vbox (badness 1655) has occurred while \output is active []
+
+ [435]
+File: pics/essays/16/006.jpeg Graphic file (type bmp)
+<pics/essays/16/006.jpeg>
+))
+(./chapters/17.tex (./chapters/zh/17.tex [436]
+Chapter 17.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [437
+
+])
+(./chapters/wu/17.tex [438]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [439
+
+]))
+(./chapters/18.tex (./chapters/zh/18.tex [440]
+Chapter 18.
+File: pics/essays/18/001.jpeg Graphic file (type bmp)
+<pics/essays/18/001.jpeg>
+[441
+
+]) (./chapters/wu/18.tex [442]
+File: pics/essays/18/001.jpeg Graphic file (type bmp)
+<pics/essays/18/001.jpeg>
+ [443
+
+]))
+No file goetsuese-essays.ind.
+[444] [445] [446] [447] (out/goetsuese-essays.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2022/08/05>
+ ***********
+
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 34406 strings out of 468168
+ 881196 string characters out of 5432815
+ 1872257 words of memory out of 5000000
+ 62330 multiletter control sequences out of 15000+600000
+ 644682 words of font info for 164 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 121i,17n,125p,12232b,935s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on out/goetsuese-essays.pdf (447 pages).

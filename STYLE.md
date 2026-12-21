@@ -1,16 +1,23 @@
 # 吳語文集 STYLE
 
+Language rules live in [`submodules/goetsuese-siauzy-skills`](submodules/goetsuese-siauzy-skills). Read that pack’s `SKILL.md` first, then apply this file. Local conventions win on glossary, mixed-script layout, proof formulae, and essay voice.
+
 Locality and register: **吳語播音體** written Wu, matching the analects mixed-script treatment. Academic essay voice. Not Shanghai street colloquial, and not Standard Written Chinese with Wu words swapped in.
 
 ## Script layers
 
 1. Compose the language first as 播音體 Wu.
 2. Spell citation ngven (`q` for entering tone; no surface sandhi).
-3. Render mixed script:
-   - function words in Siauzy (`\wupart`)
-   - content words in hanzi with Siauzy furigana (`\wuruby`)
+3. Render mixed script as ordinary paragraphs. Font selection lives in the preamble (`\goetsuPUAOn`); chapter files do not wrap paragraphs in `mixedwu` or `srcwu`:
+   - function words as raw Siauzy
+   - content words as hanzi with Siauzy furigana over the whole word: `\ruby{遠雷弗響}{…}`
+   - Siauzy base with Han ruby: `\ruby{}{弗是}`
    - spaces between words
-4. Source 原文 keeps original wording. Every kanji gets Siauzy ruby. Latin, numbers, kana, and IPA stay as written.
+   - each Wu chapter starts with `\wuessaysetup` for leading and ragged-right
+   - `\wuruby`, `\wupart`, `mixedwu`, `srcwu`, and `srczh` remain only as unused compatibility aliases
+4. Source 原文 keeps original wording as plain Chinese paragraphs, with no Siauzy ruby. Latin, numbers, kana, and IPA stay as written.
+5. Each displayed chapter is the full Chinese essay, then the full Goetsuese essay. Chinese lives in `chapters/zh/`; Goetsuese lives in `chapters/wu/`; `chapters/NN.tex` inputs both.
+6. The chapter title and author appear once at the opening. Do not repeat the title as the first body paragraph, and do not add a second Medium byline when the essay already names its author.
 
 ## Readings
 
@@ -36,17 +43,21 @@ Pronouns in 播音體 mixed script stay as content words with ruby unless the lo
 - Keep shared technical terms.
 - Look up content words before coining.
 - Quoted Old Yue in essay 16 is annotated as kanji with Goetsuese readings; do not invent Old Yue pronunciations.
-- Essay 14 is already Wu: annotate with Shanghai/播音體 readings; the 吳語 block is a 播音體 mixed-script rendering of that Wu.
+- Essay 14 is already Wu: the Chinese half keeps the source wording without Siauzy; the Goetsuese half is a 播音體 mixed-script rendering of that Wu.
+
+## Figures
+
+Visual figures — charts, tables, photos, posters, and illustrated pages — are embedded from `pics/essays/` in both the Chinese half and the Goetsuese half. Essay 02 figures 002–005, the adjective-degree grammar charts, keep the original image and add a white-ground TikZ redraw on the same page, in both halves. Prose and slide screenshots stay as recovered plain Chinese in the Chinese half, and as mixed-script rendering in the Goetsuese half. All 321 files remain in `pics/essays/` for reference. Cover art and the inner-cover flag stay.
 
 ## Build
 
 ```shell
 python3 scripts/fetch_images.py
 python3 scripts/ocr_essays.py
-python3 scripts/merge_ocr.py
+python3 scripts/apply_figure_text.py
 python3 scripts/build_readings.py
 python3 scripts/han_to_ngven.py
 python3 scripts/build_essays.py
-xelatex -output-directory=out goetuese-essays.tex
-xelatex -output-directory=out goetuese-essays.tex
+xelatex -output-directory=out goetsuese-essays.tex
+xelatex -output-directory=out goetsuese-essays.tex
 ```

@@ -38,18 +38,18 @@
     },
     {
       "i": 7,
-      "han": "小字 音素表。聲母、介母、韻母、聲調。韻尾 是 獨立 音節 標記，鼻化 韻 標記 就 是 兒化。其他 嘸沒 歸納 個 鼻化音 搭 促化音，可以 用 小字 加 韻尾 兩 個 字節 個 形式 來 表示。拼寫 規則：聲母、介母、韻母。",
-      "wu": "siau zy in su piau 。 shin meu 、 ka meu 、 yun meu 、 shin cieu 。 yun vi zy doq liq in tsiaq piau ki ， biq huo yun piau ki zieu zy ngi huo 。 gi ta m meq kiu neq gheq biq huo in taeq tsoq huo in ， khou yi yon siau zy ko yun vi lian gheq zy tsiaq gheq yin shiq lai piau gi 。 pan sia kiu tseq ： shin meu 、 ka meu 、 yun meu 。"
+      "han": "小字 音素表\n類／音／例字\n韻尾 是 獨立 音節 標記，鼻化 韻 標記 就 是 兒化 標記。其他 嘸沒 歸納 個 鼻化音 搭 促化音，可以 用 小字＋韻尾 兩 個 字節 個 形式 來 表音。\n拼寫 規則：聲母／介母／韻母",
+      "wu": "siau zy in su piau\nli ／ in ／ li zy\nyun vi zy doq liq in tsiaq piau ki ， biq huo yun piau ki zieu zy ngi huo piau ki 。 gi ta m meq kiu neq gheq biq huo in taeq tsoq huo in ， khou yi yon siau zy ＋ yun vi lian gheq zy tsiaq gheq yin shiq lai piau in 。\npan sia kiu tseq ： shin meu ／ ka meu ／ yun meu"
     },
     {
       "i": 8,
-      "han": "拼寫 規則。清濁 看 聲母，入聲 看 韻母。書寫 規則：一般 入文 混寫 個 辰光，因為 連讀 變調 個 關係，可以 勿 標 聲調。作為 注音 符號 個 辰光，就 可以 標 出 具體 個 單字 調。音譯 整句 外文（比方 英文）可以 採用 隔寫法，一般 搭 漢文 混寫 就 勿 須 採用 隔寫法。混寫 個 辰光，一般 實詞 盡量 用 普通 漢字 表意，詞綴 搭 虛詞 盡量 用 小字 記音。「x」 搭 「o」 是 獨立 字節，但是 勿 是 獨立 音節 標記。主要 用 勒 紹興 搭 其他 南吳 地區 當中 出現 aeq、ieq、aen、oen 等 一般 地區 勿 常見 個 入聲 韻 搭 鼻化 韻 個 辰光，另外 勒 音譯 外來語 個 辰光 可能 也 會 用 到 第 兩 種 標記。還有 「心」 勒 行文 當中 是 兒化 標記，搭 前 字 形成 鼻化 合音。",
-      "wu": "pan sia kiu tseq 。 tsin dzoq khoe shin meu ， niq shin khoe yun meu 。 sy sia kiu tseq ： iq boe niq ven wen sia gheq zhin kuaon ， in yu lie deu pie cieu gheq kuae ki ， khou yi veq piau shin cieu 。 tsoq yu ciu in vu ghau gheq zhin kuaon ， zieu khou yi piau tsheq giu thi gheq tae zy cieu 。 in yiq cin giu nga ven （ bi faon in ven ） khou yi tsai yon kaq sia faq ， iq boe taeq hoe ven wen sia zieu veq siu tsai yon kaq sia faq 。 wen sia gheq zhin kuaon ， iq boe zhiq zy tsin lian yon phu thon hoe zy piau i ， zy cioq taeq hei zy tsin lian yon siau zy ki in 。 「 x 」 taeq 「 o 」 zy doq liq zy tsiaq ， dae zy veq zy doq liq in tsiaq piau ki 。 ciu iau yon leq zhiau hin taeq gi ta ne ngu di eu taon cion tsheq yae aeq 、 ieq 、 aen 、 oen tai iq boe di eu veq zhian kiae gheq niq shin yun taeq biq huo yun gheq zhin kuaon ， lin nga leq in yiq nga lai ngei gheq zhin kuaon khou nai a wei yon tau di lian cion piau ki 。 wae yeu 「 sin 」 leq ghan ven taon cion zy ngi huo piau ki ， taeq ziae zy yin zhin biq huo gheq in 。"
+      "han": "拼寫 規則\n聲母 為 y\n介音 無\n韻母 為 —\n聲調 勿 標 為 平聲（聲調 只 作 注音 用）\n清濁 看 聲母，入聲 看 韻母\n此地 是 下 一 個 字節 個 位置，第個 辰光 嘸沒 附加 個 鼻化 韻 搭 入聲 韻\n書寫 規則\n一般 入文 混寫 個 辰光，因為 連讀 變調 個 關係，可以 勿 標 聲調。作為 注音 符號 個 辰光，就 可以 標 出 具體 個 單字 調。\n音譯 整句 外文（比方 英文）可以 採用 隔寫法，一般 搭 漢文 混寫 就 勿 須 採用 隔寫法。混寫 個 辰光，一般 實詞 盡量 用 普通 漢字 表意，詞綴 搭 虛詞 盡量 用 小字 記音。\n「ʌ」搭「ɔ」是 獨立 字節，但是 勿 是 獨立 音節 標記。主要 用 勒 紹興 搭 其他 南吳 地區 當中 出現 aeq、ieq、aen、oen 等 一般 地區 勿 常見 個 入聲 韻 搭 鼻化 韻 個 辰光，另外 勒 音譯 外來語 個 辰光 可能 也 會 用 到 第 兩 種 標記。還有「ㄦ」勒 行文 當中 是 兒化 標記，搭 前 字 形成 鼻化 合音。",
+      "wu": "pan sia kiu tseq\nshin meu yu y\nka in vu\nyun meu yu —\nshin cieu veq piau yu bie shin （ shin cieu ci tsoq ciu in yon ）\ntsin dzoq khoe shin meu ， niq shin khoe yun meu\ntsy di zy gho iq gheq zy tsiaq gheq yu ciy ， di kou zhin kuaon m meq vu ko gheq biq huo yun taeq niq shin yun\nsy sia kiu tseq\niq boe niq ven wen sia gheq zhin kuaon ， in yu lie deu pie cieu gheq kuae ki ， khou yi veq piau shin cieu 。 tsoq yu ciu in vu ghau gheq zhin kuaon ， zieu khou yi piau tsheq giu thi gheq tae zy cieu 。\nin yiq cin giu nga ven （ bi faon in ven ） khou yi tsai yon kaq sia faq ， iq boe taeq hoe ven wen sia zieu veq siu tsai yon kaq sia faq 。 wen sia gheq zhin kuaon ， iq boe zhiq zy tsin lian yon phu thon hoe zy piau i ， zy cioq taeq hei zy tsin lian yon siau zy ki in 。\n「 ʌ 」 taeq 「 ɔ 」 zy doq liq zy tsiaq ， dae zy veq zy doq liq in tsiaq piau ki 。 ciu iau yon leq zhiau hin taeq gi ta ne ngu di eu taon cion tsheq yae aeq 、 ieq 、 aen 、 oen tai iq boe di eu veq zhian kiae gheq niq shin yun taeq biq huo yun gheq zhin kuaon ， lin nga leq in yiq nga lai ngei gheq zhin kuaon khou nai a wei yon tau di lian cion piau ki 。 wae yeu 「 ㄦ 」 leq ghan ven taon cion zy ngi huo piau ki ， taeq ziae zy yin zhin biq huo gheq in 。"
     },
     {
       "i": 9,
-      "han": "歡迎 學習 吳語 小字",
-      "wu": "huoe ngin ghoq ziq ngu ngei siau zy"
+      "han": "歡迎 學習 吳語 小字\nhuoe nyin ghoq ziq ngu ngei siau zy",
+      "wu": "huoe ngin ghoq ziq ngu ngei siau zy\nhuoe nyin ghoq ziq ngu ngei siau zy"
     },
     {
       "i": 10,
@@ -58,13 +58,13 @@
     },
     {
       "i": 11,
-      "han": "流沙畫\n（從 過去 個 歲月 裏向 像 水 實蓋 流 來 個 是）\n（伊條 叫 時間 個 長河）\n（伊 無論 哪能 也 勿 會 為 儂 停留 片刻）\n（勒 心裏 設想 過 個 未來）\n（像 船 一樣 只 可以 擱淺 勒 河岸）\n（時間 流逝 個 伊個 場化）\n（嘸沒 剩 下 一 滴 水）\n（不過 剩 我 自家 一 個 人 勒 等待）\n（勒 第個 單色 個 世界）\n（春夏秋冬）\n（隨 風 起，落 個 是）\n（記憶 個 碎片 伊個 沙礫）\n（用 伊拉 做 成 一 副 流沙畫 tseq）\n（春夏秋冬）\n（日日）\n（像 石頭 一樣 立 勒）\n（勿知勿覺 當中 反覆 看 沙畫 個 我）\n（心 像 滲進 沙殼，覺得 痛 tseq）\n（倒流 勿 來 個 時間）\n（虛幻 反覆 個 記憶）\n（勒 伊拉 擦肩而過 個 世界 裏向）\n（還 嘸沒 講 過 一句 再見）\n（想 留牢 時間）\n（不過 只 留牢 記憶 tseq）\n（用 記憶 個 碎片 伊個 沙礫）\n（做 成 一 副 流沙畫 tseq）\n（春夏秋冬）\n（日夜 輪回）\n（俯 勒 勿停 落 個 沙）\n（一點一點 描繪 出 沙漠）\n（既然 忘記 勿 脫 伊個 記憶）\n（勒 白天 個 光明 當中）\n（也 勒 夜頭 個 黑暗 裏向）",
-      "wu": "lieu so waq\n（ tson kou khei gheq siu ngioq li hian zian shiu zhiq gheq lieu lai gheq zy ）\n（ i diau kiau zhiy kae gheq jian ghou ）\n（ i vu len na nai a veq wei yu non din lieu phiae kheq ）\n（ leq sin li shieq sian ku gheq vi lai ）\n（ zian zhioe iq yan ci khou yi koq tsie leq ghou ngoe ）\n（ zhiy kae lieu zhi gheq i kou jian huo ）\n（ m meq zhin gho iq tiq shiu ）\n（ feq kou zhin ngu zy ko iq gheq nin leq tai dai ）\n（ leq di kou tae seq gheq shi ka ）\n（ tshen gho tsieu ton ）\n（ ziu fon khi ， loq gheq zy ）\n（ ki iq gheq sei phiae i kou so liq ）\n（ yon i laq tsu zhin iq feu lieu so waq tseq ）\n（ tshen gho tsieu ton ）\n（ niq niq ）\n（ zian zaq deu iq yan liq leq ）\n（ veq ci veq kau taon cion fae feu khoe so waq gheq ngu ）\n（ sin zian sen tsin so khoq ， kau teq thon tseq ）\n（ tau lieu veq lai gheq zhiy kae ）\n（ hei wae fae feu gheq ki iq ）\n（ leq i laq tsaq kiae ni kou gheq shi ka li hian ）\n（ wae m meq kaon ku iq giu tsai kiae ）\n（ sian lieu lau zhiy kae ）\n（ feq kou ci lieu lau ki iq tseq ）\n（ yon ki iq gheq sei phiae i kou so liq ）\n（ tsu zhin iq feu lieu so waq tseq ）\n（ tshen gho tsieu ton ）\n（ niq ya liun wei ）\n（ fu leq veq din loq gheq so ）\n（ iq tiae iq tiae mau wei tsheq so moq ）\n（ ki nie maon ki veq dei i kou ki iq ）\n（ leq baq thiae gheq kuaon min taon cion ）\n（ a leq ya deu gheq heq e li hian ）"
+      "han": "流沙畫\n從 往時天 個 歲月 裏向 像 水 實蓋 流 來 個 是\n伊埭 叫名 辰光 個 河海\n伊埭 辰光 無論 哪能 也 勿 會 停 勒 一歇\n勒 心裏 還 設想 去 好 個 乃來\n像 船 實蓋 只 得 打灘\n辰光 流脫 個 所在\n是 叫名 記場 個 沙漠\n水 一滴 也 嘸沒 停 勒\n擱 勒 得 我 候 自家 勒 等\n勒 第個 一碼色 個 世界 當中\n春分 夏 秋 冬 晏 過\n嘸沒 得 變化\n風 吹 起 落 個 是\n記場 個 屑粒 過 河沙\n流沙畫 做 得 一幅\n春分 夏 秋 冬 晏 過\n日逐 尋 重複\n像 石頭 實蓋 立 起 好\n無衣無數 看并看之 個 我\n嵌 得 沙 個 心 當中 覺得 痛\n回轉 來 勿 來 個 辰光 啊\n夢空顛倒 個 記場 啊\n勒 交身光 個 世界 當中\n弗曾 話 過 一句 再會\n想 留牢 辰光\n便 留 勒 得 記\n記場 個 屑粒 過 河沙\n流沙畫 做 得 一幅\n春分 夏 秋 冬 晏 過\n晨昏 輪轉 勒\n坎 哩 勒 等 個 沙\n弗曾 少脫 弗曾 多 起 勒\n屑屑粒粒 沙漠 乃 畫 出 勒\n之 記 忘記 勿 來 末 是\n就是 實蓋 記牢 落 去\n勒 日裏 個 亮 頭 哩\n也 勒 夜裏 個 暗 頭 哩",
+      "wu": "lieu so waq\ntson yaon zhiy thiae gheq siu ngioq li hian zian shiu zhiq gheq lieu lai gheq zy\ni dai kiau min zhin kuaon gheq ghou hai\ni dai zhin kuaon vu len na nai a veq wei din leq iq hieq\nleq sin li wae shieq sian khei hau gheq nai lai\nzian zhioe zhiq gheq ci teq tan hoe\nzhin kuaon lieu dei gheq su zai\nzy kiau min ki jian gheq so moq\nshiu iq tiq a m meq din leq\nkoq leq teq ngu gheu zy ko leq tai\nleq di kou iq mo seq gheq shi ka taon cion\ntshen fen gho tsieu ton ae ku\nm meq teq pie huo\nfon tshy khi loq gheq zy\nki jian gheq siaq liq ku ghou so\nlieu so waq tsu teq iq foq\ntshen fen gho tsieu ton ae ku\nniq jioq zin jion foq\nzian zaq deu zhiq gheq liq khi hau\nvu i vu soq khoe pin khoe ciy gheq ngu\nkhae teq so gheq sin taon cion kau teq thon\nwei cioe lai veq lai gheq zhin kuaon ou\nmon khon thiae tau gheq ki jian ou\nleq kau shin kuaon gheq shi ka taon cion\nfeq tsen wo ku iq giu tsai wei\nsian lieu lau zhin kuaon\nbie lieu leq teq ki\nki jian gheq siaq liq ku ghou so\nlieu so waq tsu teq iq foq\ntshen fen gho tsieu ton ae ku\nzhin huen liun cioe leq\nkhe li leq tai gheq so\nfeq tsen shiau dei feq tsen tou khi leq\nsiaq siaq liq liq so moq nai waq tsheq leq\nciy ki maon ki veq lai meq zy\nzieu zy zhiq gheq ki lau loq khei\nleq niq li gheq lian deu li\na leq ya li gheq e deu li"
     },
     {
       "i": 12,
-      "han": "詞彙\n讀音\n釋義\n流沙畫\nleu so gho\n沙漏 工藝畫，每 趟 翻轉 全 可以 生出 新 畫面 個 沙畫\n往時天\nwaon zy ka\n過去、往昔\n河海\nghu he\n大河\n打灘\ntan the\n擱淺\n記場\nci zan\n整個 記憶，記憶 存儲 個 場化 搭 狀態\n一碼色\nih mo seh\n單色\n日逐\nnih tsoh\n日日\n無云無數\nm ka m su\n迷迷糊糊，意識 勿 清晰\n看看\nkhe tse khe tah\n反覆 看\n夢空顛倒\nmon khon tih tau\n虛幻 反覆\n交身光\nkau sen khu\n迎面 擦身而過\n坎\nkhe\n落",
-      "wu": "zy yu\ndeu in\nshiq ngi\nlieu so waq\nleu so gho\nso leu kon ngi waq ， mei tsan fae cioe zioe khou yi san tsheq sin waq mie gheq so waq\nyaon zhiy thiae\nwaon zy ka\nkou khei 、 yaon siq\nghou hai\nghu he\nda ghou\ntan hoe\ntan the\nkoq tsie\nki jian\nci zan\ncin kou ki iq ， ki iq zen dzy gheq jian huo taeq zaon thai\niq mo seq\nih mo seh\ntae seq\nniq jioq\nnih tsoh\nniq niq\nvu yun vu soq\nm ka m su\nmi mi wu wu ， i ciy veq tsin siq\nkhoe khoe\nkhe tse khe tah\nfae feu khoe\nmon khon thiae tau\nmon khon tih tau\nhei wae fae feu\nkau shin kuaon\nkau sen khu\nngin mie tsaq shin ni kou\nkhe\nkhe\nloq"
+      "han": "詞彙\n讀音\n釋義\n流沙畫\nleu so gho\n沙漏 工藝畫，每 趟 翻轉 儕 可以 生出 新 畫面 個 沙畫\n往時天\nwaon zy ka\n過去、從前\n河海\nghu he\n大河\n打灘\ntan the\n擱淺\n記場\nci zan\n整個 記憶，記憶 存儲 個 場化 搭 狀態\n一碼色\nih mo seh\n單色\n日逐\nnih tsoh\n日日\n無衣無數\nm ka m su\n迷迷糊糊，意識 勿 清楚\n看并看之\nkhe tse khe tah\n反覆 看\n夢空顛倒\nmon khon tih tau\n虛幻 反覆\n交身光\nkau sen khu\n迎面 擦身 而過\n坎\nkhe\n落",
+      "wu": "zy yu\ndeu in\nshiq ngi\nlieu so waq\nleu so gho\nso leu kon ngi waq ， mei tsan fae cioe za khou yi san tsheq sin waq mie gheq so waq\nyaon zhiy thiae\nwaon zy ka\nkou khei 、 tson ziae\nghou hai\nghu he\nda ghou\ntan hoe\ntan the\nkoq tsie\nki jian\nci zan\ncin kou ki iq ， ki iq zen dzy gheq jian huo taeq zaon thai\niq mo seq\nih mo seh\ntae seq\nniq jioq\nnih tsoh\nniq niq\nvu i vu soq\nm ka m su\nmi mi wu wu ， i ciy veq tsin tsu\nkhoe pin khoe ciy\nkhe tse khe tah\nfae feu khoe\nmon khon thiae tau\nmon khon tih tau\nhei wae fae feu\nkau shin kuaon\nkau sen khu\nngin mie tsaq shin ni kou\nkhe\nkhe\nloq"
     },
     {
       "i": 13,
@@ -73,48 +73,48 @@
     },
     {
       "i": 14,
-      "han": "結蛛 個 絲",
-      "wu": "kiaq ciu gheq sy"
+      "han": "結蛛弐絲\n一日，釋迦菩薩 自家 要 去 極樂世界 個 蓮花池 白相。池 裏向 個 蓮花 開 得 雪雪白，聞 得 著 水香。辰光 正好，極樂世界 一片 空早光景。\n歇 一歇，菩薩 勒 池旁 停登，望 水面 高頭 鋪開 個 蓮花葉，野眼 看 一記，奇逢 看見 十八層地獄 著底。",
+      "wu": "kiaq ciu ni sy\niq niq ， shiq kia bei saq zy ko iau khei giq loq shi ka gheq liae huo dou baq sian 。 dou li hian gheq liae huo khai teq sioq sioq baq ， ven teq ciaq shiu hian 。 zhin kuaon cin hau ， giq loq shi ka iq phiae khon tsau kuaon kin 。\nhieq iq hieq ， bei saq leq dou baon din ten ， maon shiu mie kau deu fu khai gheq liae huo shieq ， ya ngae khoe iq ki ， gi von khoe kiae zhiq paq zen di ngioq ciaq ti 。"
     },
     {
       "i": 15,
-      "han": "有 一日，釋迦菩薩 勒 極樂世界 個 蓮花池 旁邊 走。池 裏向 個 蓮花 儕 開 得 雪白，香氣 一陣 一陣 散 開來。菩薩 勒 池 邊 停 下來，從 蓮葉 縫裏 望 下去，正巧 看見 底下 第十八層 地獄。",
-      "wu": "yeu iq niq ， shiq kia bei saq leq giq loq shi ka gheq liae huo dou baon piae tseu 。 dou li hian gheq liae huo za khai teq sioq baq ， hian hi iq jin iq jin sae khai lai 。 bei saq leq dou piae din gho lai ， tson liae shieq von li maon gho khei ， cin khau khoe kiae ti gho di zhiq paq zen di ngioq 。"
+      "han": "層 個 底。水晶 碧波光清 個 水面 印出 三惡道 個 冥河、刀山劍樹 個 光影。\n乃 勒，一個 叫「犍陀多」個 男郎家 勒 第十八層地獄，要 勒 外頭 看 罪人 一道 受罪 個 形景，菩薩 眼目前 洇開出。犍陀多 是 一個 殺人放火、項項 做 個 賊，好事體 伊 只 做 過 一樁。話 是 一卯，犍陀多 勒 一片 大樹蓬 裏向 走，齊巧 路旁 一隻 結蛛 爬。伊 腳 爬起，想 踏殺 隻 結蛛 個 辰光 霎驀 想：「結蛛 雖小，也 是 一條命，特為 踏殺，總歸 是 罪過。」末之 犍陀多 嘸沒 踏，饒 隻 結蛛 一條命。",
+      "wu": "zen gheq ti 。 shiu tsin piq pou kuaon tsin gheq shiu mie in tsheq sae oq dau gheq min ghou 、 tau sae kie zhiu gheq kuaon in 。\nnai leq ， iq kou kiau 「 gie dou tou 」 gheq ne laon ko leq di zhiq paq zen di ngioq ， iau leq nga deu khoe zei nin iq dau zhieu zei gheq yin kin ， bei saq ngae moq ziae in khai tsheq 。 gie dou tou zy iq kou sa nin faon hou 、 ghaon ghaon tsu gheq zeq ， hau tsy thi i ci tsu ku iq tsaon 。 wo zy iq mau ， gie dou tou leq iq phiae da zhiu bon li hian tseu ， tsa khau lu baon iq ciaq kiaq ciu bo 。 i kiaq bo khi ， sian theq sa ciaq kiaq ciu gheq zhin kuaon saq maq sian ： 「 kiaq ciu siu siau ， a zy iq diau min ， deq yu theq sa ， tson kiu zy zei kou 。 」 moq ciy gie dou tou m meq theq ， niau ciaq kiaq ciu iq diau min 。"
     },
     {
       "i": 16,
-      "han": "地獄 裏向 有 血池、針山，罪人 一道 受罪。當中 有 個 叫 犍陀多 個 強盜。伊 雖然 做 過 交關 壞事，不過 有 一樁 好事：有 一趟 伊 看見 一隻 結蛛，本來 想 踏殺，後來 想 想 一條 命 也 是 命，就 饒 伊 tseq。",
-      "wu": "di ngioq li hian yeu hioq dou 、 cin sae ， zei nin iq dau zhieu zei 。 taon cion yeu gheq kiau gie dou tou gheq gian dau 。 i siu nie tsu ku kau kuae kua tsy ， feq kou yeu iq tsaon hau tsy ： yeu iq tsan i khoe kiae iq ciaq kiaq ciu ， pen lai sian theq sa ， gheu lai sian sian iq diau min a zy min ， zieu niau i tseq 。"
+      "han": "菩薩 看見 地獄 個 樣子，記起 犍陀多 曾經 嘸沒 殺生 個 椿 事體。椿 事體 雖小，菩薩 為 補報 伊 個 良心，打帳 救 伊 出。正好 翡翠 綠 個 蓮花葉 高頭 一隻 結蛛 勒 結網。結蛛 個 絡網銀絲，菩薩 輕輕 掐 一橛，開根 絡網銀絲 穿過 玉白 個 蓮花，直 朝 地獄 頂深 縋 落。\n◇◆◇\n地獄 頂頂下 個 血池 裏向，犍陀多 余來余去 沉落，搭 罪人 一道 受罪。地獄 裏向 暗昧，有常時 覺得 暗 裏向 蕩蕩動，是 駭人倒怪 個 刀山劍樹。耳朵 豎起 聽聽看，像",
+      "wu": "bei saq khoe kiae di ngioq gheq yan tsy ， ki khi gie dou tou tsen kin m meq sa san gheq tshen tsy thi 。 tshen tsy thi siu siau ， bei saq yu pu pau i gheq lian sin ， tan cian kieu i tsheq 。 cin hau vi tsiu loq gheq liae huo shieq kau deu iq ciaq kiaq ciu leq kiaq maon 。 kiaq ciu gheq loq maon ngin sy ， bei saq khin khin khaq iq gioq ， khai ken loq maon ngin sy chioe kou ngioq baq gheq liae huo ， jiq ciau di ngioq tin shin jiu loq 。\n◇◆◇\ndi ngioq tin tin gho gheq hioq dou li hian ， gie dou tou yi lai yi khei jin loq ， taeq zei nin iq dau zhieu zei 。 di ngioq li hian e mei ， yeu zhian zhiy kau teq e li hian daon daon don ， zy gha nin tau kua gheq tau sae kie zhiu 。 ni tou zhiu khi thin thin khoe ， zian"
     },
     {
       "i": 17,
-      "han": "菩薩 記 起 第樁 好事，想 救 犍陀多 出 地獄。伊 看見 極樂世界 個 結蛛 勒 蓮葉 上 結網，就 拿 一根 亮晶晶 個 銀絲，從 蓮葉 縫裏 縋 到 地獄 底裏。",
-      "wu": "bei saq ki khi di tsaon hau tsy ， sian kieu gie dou tou tsheq di ngioq 。 i khoe kiae giq loq shi ka gheq kiaq ciu leq liae shieq zhian kiaq maon ， zieu no iq ken lian tsin tsin gheq ngin sy ， tson liae shieq von li jiu tau di ngioq ti li 。"
+      "han": "像 一壙 墳墩 實蓋 辟寂。有常時 靜角落 聽得著 罪人 歎死氣 個 聲音。墜落 個 人 各式各樣 冥法 個 苦 儕 吃遍，哀痛 哭 一聲 個 氣力 也 嘸沒。賊 犍陀多 終究 登 勒 血池 裏向 血水 咽記咽記，像 一隻 死快 個 青殼 實蓋 離命。\n懵 個 犍陀多 頭 仰起，朝 暗墨 個 天頂心 望，看見 一根 絡網銀絲 縋 落。黝黝 微細 一根 絲 亮記隱記，像 怕 人 看見 實蓋，古 伸到 犍陀多 頭高。犍陀多 看見 根 絡網銀絲，手 拍，有心 想。",
+      "wu": "zian iq khuaon ven ten zhiq gheq biq ziq 。 yeu zhian zhiy zin koq loq thin teq ciaq zei nin thae sy hi gheq shin in 。 jiu loq gheq nin koq shiq koq yan min faq gheq khu za kiq piae ， ai thon khoq iq shin gheq hi liq a m meq 。 zeq gie dou tou cion kieu ten leq hioq dou li hian hioq shiu iae ki iae ki ， zian iq ciaq sy khua gheq tsin khoq zhiq gheq li min 。\nmon gheq gie dou tou deu ngian khi ， ciau e meq gheq thiae tin sin maon ， khoe kiae iq ken loq maon ngin sy jiu loq 。 i i vi si iq ken sy lian ki in ki ， zian phaq nin khoe kiae zhiq gheq ， ku shin tau gie dou tou deu kau 。 gie dou tou khoe kiae ken loq maon ngin sy ， shieu phaq ， yeu sin sian 。"
     },
     {
       "i": 18,
-      "han": "犍陀多 勒 血池 裏向 浮浮沉沉，忽然 看見 頭頂 縋 落 一根 細絲。伊 歡喜 得 拍 手，認定 第根 絲 可以 帶 伊 爬 出 地獄。",
-      "wu": "gie dou tou leq hioq dou li hian veu veu jin jin ， hueq nie khoe kiae deu tin jiu loq iq ken si sy 。 i huoe hi teq phaq shieu ， nin din di ken sy khou yi ta i bo tsheq di ngioq 。"
+      "han": "倘使 根 絲 把牢 爬上，灘 苦海 逃得出，運道 好 進 極樂世界，乃朝後 好 免 再 登 針山、血池 吃苦。\n實蓋 想 勒，根 絲 犍陀多 把緊，半死命 朝 天頂心 爬上。犍陀多 本生 原是 賊，老早 種 生活 爬 得 順當。\n不過 地獄 離 極樂 遠開 千萬里，犍陀多 再 心焦 躁，逃出 地獄 也 勿 是 省力 個 事體。爬 一晌，犍陀多 就 軟腳蟹 精思缺力，一旁旁 蹬 勿 動。急急 伊 便 停登 先 歇歇力。",
+      "wu": "thaon sy ken sy po lau bo zhian ， hoe khu hai dau teq tsheq ， yun dau hau tsin giq loq shi ka ， nai ciau gheu hau mie tsai ten cin sae 、 hioq dou kiq khu 。\nzhiq gheq sian leq ， ken sy gie dou tou po kin ， poe sy min ciau thiae tin sin bo zhian 。 gie dou tou pen san ngioe zy zeq ， lau tsau cion san kuoq bo teq zhiun taon 。\nfeq kou di ngioq li giq loq yoe khai tsiae mae li ， gie dou tou tsai sin tsiau tsau ， dau tsheq di ngioq a veq zy san liq gheq tsy thi 。 bo iq shian ， gie dou tou zieu nioe kiaq gha tsin sy khioq liq ， iq baon baon den veq don 。 kiq kiq i bie din ten siae hieq hieq liq 。"
     },
     {
       "i": 19,
-      "han": "犍陀多 本來 是 強盜，爬 樹 爬 慣 tseq，就 雙手 抓住 絲，拼命 朝 上 爬。地獄 離 極樂 遠 得 交關，爬 一歇 就 吃力，伊 停 下來 歇氣。",
-      "wu": "gie dou tou pen lai zy gian dau ， bo zhiu bo kuae tseq ， zieu saon shieu tsau ciu sy ， pan min ciau zhian bo 。 di ngioq li giq loq yoe teq kau kuae ， bo iq hieq zieu kiq liq ， i din gho lai hieq hi 。"
+      "han": "懸空沈蕩 個 絡網銀絲 把緊，朝 下頭 看。\n白白力力 難為 自家 個 氣力，頭卯 自家 墜 勒 血池，烏漆 裏向 看 得 見 寒毛 針山，腳板 遠開。照 種 爬法，地獄 逃出 作興 也 嘸沒。犍陀多 兩隻手 繞 絡網銀絲，幾年 嘸沒 笑 個 伊 笑 勒：「天開眼！天開眼！」\n不過 伊 朝 下 看 一記 絡網銀絲 個 末梢，罪人 眾過，螞蟻 實蓋 跟 勒 自家 身後 爬上。看見 種 光景，犍陀多 驚怕，兩眼 呆木 支支，長遠 一晌。開開 細 一根 絲網絲，自家 一家 份量 也 弗",
+      "wu": "yoe khon jin daon gheq loq maon ngin sy po kin ， ciau gho deu khoe 。\nbaq baq liq liq nae yu zy ko gheq hi liq ， deu mau zy ko jiu leq hioq dou ， u tsiq li hian khoe teq kiae ghoe mau cin sae ， kiaq pae yoe khai 。 ciau cion bo faq ， di ngioq dau tsheq tsoq hin a m meq 。 gie dou tou lian ciaq shieu niau loq maon ngin sy ， gi niae m meq siau gheq i siau leq ： 「 thiae khai ngae ！ thiae khai ngae ！ 」\nfeq kou i ciau gho khoe iq ki loq maon ngin sy gheq moq sau ， zei nin cion kou ， mo ngi zhiq gheq ken leq zy ko shin gheu bo zhian 。 khoe kiae cion kuaon kin ， gie dou tou kin phaq ， lian ngae ngai moq ci ci ， jian yoe iq shian 。 khai khai si iq ken sy maon sy ， zy ko iq ko pin lian a feq"
     },
     {
       "i": 20,
-      "han": "伊 朝 下頭 一望，嚇 得 叫 起來：血池 裏向 個 罪人 儕 跟 勒 伊 後頭，像 螞蟻 實蓋 一串 一串 爬 上來。絲 細 得 交關，哪能 吃 得 消 實蓋 多 人？",
-      "wu": "i ciau gho deu iq maon ， haq teq kiau khi lai ： hioq dou li hian gheq zei nin za ken leq i gheu deu ， zian mo ngi zhiq gheq iq chioe iq chioe bo zhian lai 。 sy si teq kau kuae ， na nai kiq teq siau zhiq gheq tou nin ？"
+      "han": "定衡 牢，多人 撑 勿 牢？萬一 斷，要 另 尋 一記，地獄 損劣轉，枉空 磨神思 爬到。實蓋 是，渾 開！号 想 個 辰光，罪人 個 黑 墨 血池 爬出，吾儕 把 根 隱隱亮亮 個 絡網銀絲，密密棚棚 發懵，排一排二 爬上。\n乃再 設法 擺平 伊，根 絡網銀絲 早晏 會 斷，自家 另另 跌劣轉 地獄。乃 勒，犍陀多 受 吾 喊：「幫 罪人 聽！根 絲網絲，是 何人 話 好 爬上？」号！「前之 句 說話 話出，後之 頭卯 好 根 絲網絲",
+      "wu": "din ghan lau ， tou nin tsan veq lau ？ mae iq doe ， iau lin zin iq ki ， di ngioq sen lieq cioe ， iaon khon mou zhin sy bo tau 。 zhiq gheq zy ， wen khai ！ ghau sian gheq zhin kuaon ， zei nin gheq heq meq hioq dou bo tsheq ， ngo za po ken in in lian lian gheq loq maon ngin sy ， miq miq ban ban faq mon ， ba iq ba ni bo zhian 。\nnai tsai shieq faq pa bie i ， ken loq maon ngin sy tsau ae wei doe ， zy ko lin lin diaq lieq cioe di ngioq 。 nai leq ， gie dou tou zhieu ngo ghae ： 「 paon zei nin thin ！ ken sy maon sy ， zy ghou nin wo hau bo zhian ？ 」 ghau ！ 「 ziae ciy giu shioq wo wo tsheq ， gheu ciy deu mau hau ken sy maon sy"
     },
     {
       "i": 21,
-      "han": "犍陀多 嚇 慌 tseq，就 朝 下頭 喊：第根 絲 是 我 個，儕 下去！話 還 勿曾 講 完，絲 就 勒 伊 手邊 斷 脫。犍陀多 跌 回 地獄。",
-      "wu": "gie dou tou haq huaon tseq ， zieu ciau gho deu ghae ： di ken sy zy ngu gheq ， za gho khei ！ wo wae veq tsen kaon woe ， sy zieu leq i shieu piae doe dei 。 gie dou tou diaq wei di ngioq 。"
+      "han": "「記 犍陀多 手把 個 所在 斷。乃 是 犍陀多 撑 勒，旋螺陀命 吾 打轉，一來 伊 就 另另另記 落 暗昧。\n乃 勒，便 根 絡網銀絲 依先 隱隱亮亮，半長弗長，弗見星弗見月 個 天頂心 拖劣。\n◇◆◇\n釋迦菩薩 池劣 立 勒，椿 事體 前前後後 看清爽。末之 犍陀多 眼睛一霎 就 石，吾 墜 地獄 血池。辰光，菩薩 面孔 露出 難過 個 面風，超 犍陀多。犍陀多 一心 想 自家 苦海 逃出，一些些 慈悲心腸 也 嘸沒，地獄 慣劣轉。",
+      "wu": "「 ki gie dou tou shieu po gheq su zai doe 。 nai zy gie dou tou tsan leq ， zioe lou dou min ngo tan cioe ， iq lai i zieu lin lin lin ki loq e mei 。\nnai leq ， bie ken loq maon ngin sy i siae in in lian lian ， poe jian feq jian ， feq kiae sin feq kiae ngioq gheq thiae tin sin thou lieq 。\n◇◆◇\nshiq kia bei saq dou lieq liq leq ， tshen tsy thi ziae ziae gheu gheu khoe tsin saon 。 moq ciy gie dou tou ngae tsin iq saq zieu zaq ， ngo jiu di ngioq hioq dou 。 zhin kuaon ， bei saq mie khon lu tsheq nae kou gheq mie fon ， chiau gie dou tou 。 gie dou tou iq sin sian zy ko khu hai dau tsheq ， iq si si zy pi sin jian a m meq ， di ngioq kuae lieq cioe 。"
     },
     {
       "i": 22,
-      "han": "極樂世界 個 蓮花池 仍舊 平平靜靜。釋迦菩薩 看見 犍陀多 只 顧 自家，臉上 露出 難過 個 神氣，仍舊 勒 池 邊 走 伊 個 路。池 裏向 個 蓮花 仍舊 開 得 雪白。",
-      "wu": "giq loq shi ka gheq liae huo dou nin gieu bie bie zin zin 。 shiq kia bei saq khoe kiae gie dou tou ci ku zy ko ， kie zhian lu tsheq nae kou gheq zhin hi ， nin gieu leq dou piae tseu i gheq lu 。 dou li hian gheq liae huo nin gieu khai teq sioq baq 。"
+      "han": "就是 伊 門份 個 報應。菩薩 看 勒，犍陀多 做品 推板過。\n不過，極樂 蓮池 裏向 個 蓮花 吾 會 搭 種 事體。白 個 蓮花 菩薩 腳旁畔 開 勒，輕輕 一記，聞 著 水香。辰光，極樂世界 日晝光景。",
+      "wu": "zieu zy i men pin gheq pau in 。 bei saq khoe leq ， gie dou tou tsu phin the pae kou 。\nfeq kou ， giq loq liae dou li hian gheq liae huo ngo wei taeq cion tsy thi 。 baq gheq liae huo bei saq kiaq baon boe khai leq ， khin khin iq ki ， ven ciaq shiu hian 。 zhin kuaon ， giq loq shi ka niq cieu kuaon kin 。"
     }
   ]
 }
