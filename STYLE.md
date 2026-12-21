@@ -17,7 +17,7 @@ Locality and register: **吳語播音體** written Wu, matching the analects mix
    - `\wuruby`, `\wupart`, `mixedwu`, `srcwu`, and `srczh` remain only as unused compatibility aliases
 4. Source 原文 keeps original wording as plain Chinese paragraphs, with no Siauzy ruby. Latin, numbers, kana, and IPA stay as written.
 5. Each displayed chapter is the full Chinese essay, then the full Goetsuese essay. Chinese lives in `chapters/zh/`; Goetsuese lives in `chapters/wu/`; `chapters/NN.tex` inputs both.
-6. The chapter title and author appear once at the opening. Do not repeat the title as the first body paragraph, and do not add a second Medium byline when the essay already names its author.
+6. The chapter title and author name appear once at the opening. Print the author name alone, with no `作者：` label. Do not repeat the title as the first body paragraph, and do not add a second Medium byline when the essay already names its author.
 
 ## Readings
 
@@ -47,7 +47,7 @@ Pronouns in 播音體 mixed script stay as content words with ruby unless the lo
 
 ## Figures
 
-Visual figures — charts, tables, photos, posters, and illustrated pages — are embedded from `pics/essays/` in both the Chinese half and the Goetsuese half. Essay 02 figures 002–005, the adjective-degree grammar charts, keep the original image and add a white-ground TikZ redraw on the same page, in both halves. Prose and slide screenshots stay as recovered plain Chinese in the Chinese half, and as mixed-script rendering in the Goetsuese half. All 321 files remain in `pics/essays/` for reference. Cover art and the inner-cover flag stay.
+Visual figures — charts, tables, photos, posters, and illustrated pages — are embedded from `pics/essays/` in both the Chinese half and the Goetsuese half. A caption that belongs to a figure is set with that figure, under the image or above it when the line introduces the following image, so it does not stand as a separate body paragraph. In the Goetsuese half, recovered text from a visual figure is set with that figure: short recovered lines as a caption under the image, and longer recovered transcriptions as a figure note immediately after the image. Translated poems recovered from visual figures are kept in the 詩歌翻譯 appendix after essay 18, with the original wording in the first half and the 播音體 rendering in the second half; they are omitted from the essay chapter that shows the image. A durable copy lives in `raw/poems/index.json`. Essay 02 figures 002–005, the adjective-degree grammar charts, keep the original image and add a white-ground TikZ redraw on the same page, in both halves. Prose and slide screenshots stay as recovered plain Chinese in the Chinese half, and as mixed-script rendering in the Goetsuese half. All 321 files remain in `pics/essays/` for reference. Cover art and the inner-cover flag stay.
 
 ## Build
 

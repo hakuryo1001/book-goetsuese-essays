@@ -1,0 +1,17 @@
+{
+  "poems": [
+    {
+      "essay": 1,
+      "figure": 2,
+      "block": 7,
+      "slug": "01-002-o-fortuna",
+      "title": "O Fortuna",
+      "source_label": "第一篇圖002，《布蘭詩歌》輪盤頁",
+      "source_label_han": "第一篇 圖 002，《布蘭詩歌》輪盤頁。播音體 翻譯。",
+      "source_label_wu": "di iq phie du 002 , 《 pu lae shiy kou 》 liun boe yaq . pou in thi fae yiq .",
+      "source": "Regno\nRegnabo\nRegnavi\nSum sine regno\nBIBLIOTHECA REGIA MONACENSIS\nFORTUNA IMPERATRIX MUNDI\nO Fortuna velut luna statu variabilis,\nsemper crescis aut decrescis;\nvita detestabilis nunc obdurat et tunc curat\nludo mentis aciem, egestatem, potestatem\ndissolvit ut glaciem.\nSors immanis et inanis, rota tu volubilis,\nstatus malus, vana salus semper dissolubilis,\nobumbrata et velata michi quoque niteris;\nnunc per ludum dorsum nudum fero tui sceleris.\nSors salutis et virtutis michi nunc contraria,\nest affectus et defectus semper in angaria.\nHac in hora sine mora cordis pulsum tangite;\nquod per sortem sternit fortem, mecum omnes plangite!",
+      "han": "我 統治。\n我 將要 統治。\n我 統治 過。\n我 嘸沒 王位。\n慕尼黑 王家 圖書館\n命運 是 世界 個 女皇\n命運 啊，像 月亮 實蓋 變化 無常，\n總 是 勒 增長 或者 減退；\n可憎 個 人生 一時 冷酷、一時 照料，\n拿 心智 個 鋒芒、貧困 搭 權勢\n像 冰 實蓋 消融。\n命運 巨大 又 空虛，儂 個 輪盤 轉 勿 停，\n惡劣 個 境況、虛妄 個 安康 總 會 消散，\n遮暗 又 蒙面，儂 也 向 我 逼近；\n如今 因為 遊戲，我 赤 倒 背脊 承受 儂 個 罪惡。\n安康 搭 德行 個 命運 現在 搭 我 作對，\n情感 搭 缺失 總 勒 苦役 當中。\n就 勒 搿個 辰光，勿要 耽擱，撥 心弦 撥動；\n命運 推倒 強者，儕 搭 我 一道 悲嘆！",
+      "wu": "ngu thon jiy 。\nngu tsian iau thon jiy 。\nngu thon jiy ku 。\nngu m meq yaon yu 。\nmu ni heq yaon ko du sy kuoe\nmin yun zy shi ka gheq ni waon\nmin yun ou ， zian ngioq lian zhiq gheq pie huo vu zhian ，\ntson zy leq tsen jian weq cia ghae thei ；\nkhou tsen gheq nin san iq zhiy lan khoq 、 iq zhiy ciau liau ，\nno sin ci gheq fon maon 、 bin khuen taeq gioe shi\nzian pin zhiq gheq siau yon 。\nmin yun gei da yeu khon hei ， non gheq liun boe cioe veq din ，\noq lieq gheq kin hiaon 、 hei maon gheq oe khaon tson wei siau sae ，\ncia e yeu mon mie ， non a hian ngu piq gin ；\nni kin in yu yeu hi ， ngu chiq tau bei tsiq zhin zhieu non gheq zei oq 。\noe khaon taeq teq ghan gheq min yun yae zai taeq ngu tsoq tei ，\nzin ke taeq khioq shiq tson leq khu yoq taon cion 。\nzieu leq gheq kou zhin kuaon ， veq iau te koq ， peq sin yae poq don ；\nmin yun the tau gian cia ， za taeq ngu iq dau pi thae ！"
+    }
+  ]
+}
