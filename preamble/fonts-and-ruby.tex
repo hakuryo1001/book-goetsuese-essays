@@ -5,6 +5,26 @@
 % -----------------------------------------------------------------------------
 
 \setCJKmainfont{BabelStone Han}
+% Circled numbers, IPA, and a few symbols fall through to the Latin font otherwise.
+\xeCJKDeclareCharClass{CJK}{
+  "00B7,
+  "02B0,
+  "0235,
+  "0255,
+  "0266,
+  "0282,
+  "0290,
+  "0291,
+  "0294,
+  "2033,
+  "21E8,
+  "2205,
+  "22EF,
+  "2460 -> "2473,
+  "25A1,
+  "25B3,
+  "25CE
+}
 
 % Jyutcitzi Johab faces.
 \IfFileExists{../latex-jyutcitzi/load.tex}{%

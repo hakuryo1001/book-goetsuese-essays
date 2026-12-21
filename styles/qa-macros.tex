@@ -1,12 +1,48 @@
-% Peing Q&A: one numbered chapter per question–answer pair.
-% Generated body uses \qaanswer after \chapter{question}.
+% Essay language blocks: 原文 and 吳語.
 
-\newcommand{\qaanswer}[1]{%
+\newcommand{\qalanglabel}[1]{%
+  \par\vspace{0.9em}%
+  \noindent{\bfseries #1}\par\vspace{0.4em}%
+}
+
+\newcommand{\qablock}[2]{%
   \begingroup
   \setlength{\parindent}{0pt}%
-  \setlength{\parskip}{0.6em}%
-  \noindent{\bfseries 成鳩王夫}\par\vspace{0.5em}%
-  #1%
+  \setlength{\parskip}{0.55em}%
+  \qalanglabel{#1}%
+  #2%
   \endgroup
-  \clearpage
+}
+
+\makeatletter
+\newcommand{\mixedrestore}{\jcz@restore}
+\makeatother
+
+% Mixed-script ruby: hanzi base, phonetic annotation.
+\newcommand{\wuruby}[2]{%
+  \origRuby{#1}{{\goetsufont\fontsize{6.4}{7.2}\selectfont #2}}%
+}
+\newcommand{\wupart}[1]{\goetsuinline{#1}}
+\newenvironment{mixedwu}{%
+  \begingroup
+  \jczOff
+  \linespread{1.28}\selectfont
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.35em}%
+  \raggedright
+}{%
+  \par
+  \mixedrestore
+  \endgroup
+}
+\newenvironment{srcwu}{%
+  \begingroup
+  \jczOff
+  \linespread{1.35}\selectfont
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.45em}%
+}{%
+  \par
+  \mixedrestore
+  \endgroup
 }

@@ -1,0 +1,445 @@
+{
+  "n": 5,
+  "blocks": [
+    {
+      "i": 0,
+      "han": "吳語 播音體 基礎 語法",
+      "wu": "ngu ngei pou in thi ki tsu ngei faq"
+    },
+    {
+      "i": 1,
+      "han": "BASIC\nGOETIAN\nGRAMMAR",
+      "wu": "BASIC\nGOETIAN\nGRAMMAR"
+    },
+    {
+      "i": 2,
+      "han": "事態 助詞",
+      "wu": "tsy thai zu zy"
+    },
+    {
+      "i": 3,
+      "han": "變化 已然 ： tseq",
+      "wu": "pie huo yi nie ： tseq"
+    },
+    {
+      "i": 4,
+      "han": "變化 未然 ： li",
+      "wu": "pie huo vi nie ： li"
+    },
+    {
+      "i": 5,
+      "han": "即然 ： tsy",
+      "wu": "tsiq nie ： tsy"
+    },
+    {
+      "i": 6,
+      "han": "預然 ： eli",
+      "wu": "yi nie ： eli"
+    },
+    {
+      "i": 7,
+      "han": "將然 ： tseq li",
+      "wu": "tsian nie ： tseq li"
+    },
+    {
+      "i": 8,
+      "han": "才然 ： zeq li",
+      "wu": "zai nie ： zeq li"
+    },
+    {
+      "i": 9,
+      "han": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –",
+      "wu": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "i": 10,
+      "han": "時態 助詞",
+      "wu": "zhiy thai zu zy"
+    },
+    {
+      "i": 11,
+      "han": "一般 現在時 ： eq 或者 勿 加",
+      "wu": "iq boe yae zai zhiy ： eq weq cia veq ko"
+    },
+    {
+      "i": 12,
+      "han": "強調 現在時 ： leq thaq 、 iq thaq （ 用 個 辰光 依 前置 詞性 決定 ）",
+      "wu": "gian cieu yae zai zhiy ： leq thaq 、 iq thaq （ yon gheq zhin kuaon i ziae ciy zy sin hioq din ）"
+    },
+    {
+      "i": 13,
+      "han": "過去時 ： leq hu 、 iq hu （ 用 個 辰光 依 前置 詞性 決定 ）",
+      "wu": "kou khei zhiy ： leq hu 、 iq hu （ yon gheq zhin kuaon i ziae ciy zy sin hioq din ）"
+    },
+    {
+      "i": 14,
+      "han": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –",
+      "wu": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "i": 15,
+      "han": "體態 助詞",
+      "wu": "thi thai zu zy"
+    },
+    {
+      "i": 16,
+      "han": "持續體 ： chi （ 行為 或者 狀態 開始 以後 持續 到 某 個 辰光 ）",
+      "wu": "jiy zoq thi ： chi （ ghan yu weq cia zaon thai khai shiy yi gheu jiy zoq tau meu gheq zhin kuaon ）"
+    },
+    {
+      "i": 17,
+      "han": "經歷體 ： sheq （ 行為 或者 狀態 開始 以後 嘸沒 持續 到 某 個 辰光 ）",
+      "wu": "kin liq thi ： sheq （ ghan yu weq cia zaon thai khai shiy yi gheu m meq jiy zoq tau meu gheq zhin kuaon ）"
+    },
+    {
+      "i": 18,
+      "han": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –",
+      "wu": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "i": 19,
+      "han": "事態 ＋ 時態 個 組合 ＝ 完成體 （ 用 個 辰光 勿 消 考慮 前置 詞性 ）",
+      "wu": "tsy thai ＋ zhiy thai gheq tsu gheq ＝ woe zhin thi （ yon gheq zhin kuaon veq siau khau li ziae ciy zy sin ）"
+    },
+    {
+      "i": 20,
+      "han": "現在時 完成體 變化 已然態 ： leq thaq tseq",
+      "wu": "yae zai zhiy woe zhin thi pie huo yi nie thai ： leq thaq tseq"
+    },
+    {
+      "i": 21,
+      "han": "現在時 完成體 變化 未然態 ： leq thaq li",
+      "wu": "yae zai zhiy woe zhin thi pie huo vi nie thai ： leq thaq li"
+    },
+    {
+      "i": 22,
+      "han": "現在時 完成體 預然態 ： leq thaq eli",
+      "wu": "yae zai zhiy woe zhin thi yi nie thai ： leq thaq eli"
+    },
+    {
+      "i": 23,
+      "han": "現在時 完成體 將然態 ： leq thaq tseq li",
+      "wu": "yae zai zhiy woe zhin thi tsian nie thai ： leq thaq tseq li"
+    },
+    {
+      "i": 24,
+      "han": "現在時 完成體 才然態 ： leq thaq zeq li",
+      "wu": "yae zai zhiy woe zhin thi zai nie thai ： leq thaq zeq li"
+    },
+    {
+      "i": 25,
+      "han": "過去時 完成體 變化 已然態 ： leq hu tseq",
+      "wu": "kou khei zhiy woe zhin thi pie huo yi nie thai ： leq hu tseq"
+    },
+    {
+      "i": 26,
+      "han": "過去時 完成體 變化 未然態 ： leq hu li",
+      "wu": "kou khei zhiy woe zhin thi pie huo vi nie thai ： leq hu li"
+    },
+    {
+      "i": 27,
+      "han": "過去時 完成體 預然態 ： leq hu eli",
+      "wu": "kou khei zhiy woe zhin thi yi nie thai ： leq hu eli"
+    },
+    {
+      "i": 28,
+      "han": "過去時 完成體 將然態 ： leq hu tseq li",
+      "wu": "kou khei zhiy woe zhin thi tsian nie thai ： leq hu tseq li"
+    },
+    {
+      "i": 29,
+      "han": "過去時 完成體 才然態 ： leq hu zeq li",
+      "wu": "kou khei zhiy woe zhin thi zai nie thai ： leq hu zeq li"
+    },
+    {
+      "i": 30,
+      "han": "體態 ＋ 時態 個 組合",
+      "wu": "thi thai ＋ zhiy thai gheq tsu gheq"
+    },
+    {
+      "i": 31,
+      "han": "現在時 持續體 ： chi leq thaq （ 行為 或者 狀態 開始 以後 持續 到 現在 ）",
+      "wu": "yae zai zhiy jiy zoq thi ： chi leq thaq （ ghan yu weq cia zaon thai khai shiy yi gheu jiy zoq tau yae zai ）"
+    },
+    {
+      "i": 32,
+      "han": "過去時 持續體 ： chi leq hu （ 行為 或者 狀態 開始 以後 持續 到 過去 某 個 辰光 ）",
+      "wu": "kou khei zhiy jiy zoq thi ： chi leq hu （ ghan yu weq cia zaon thai khai shiy yi gheu jiy zoq tau kou khei meu gheq zhin kuaon ）"
+    },
+    {
+      "i": 33,
+      "han": "現在時 經歷體 ： sheq leq thaq （ 行為 或者 狀態 開始 以後 嘸沒 持續 到 現在 ）",
+      "wu": "yae zai zhiy kin liq thi ： sheq leq thaq （ ghan yu weq cia zaon thai khai shiy yi gheu m meq jiy zoq tau yae zai ）"
+    },
+    {
+      "i": 34,
+      "han": "過去時 經歷體 ： sheq leq hu （ 行為 或者 狀態 開始 以後 嘸沒 持續 到 過去 某 個 辰光 ）",
+      "wu": "kou khei zhiy kin liq thi ： sheq leq hu （ ghan yu weq cia zaon thai khai shiy yi gheu m meq jiy zoq tau kou khei meu gheq zhin kuaon ）"
+    },
+    {
+      "i": 35,
+      "han": "重行體 ： ku （ 行為 或者 狀態 重新 發生 ， 帶 修正 個 含義 ）",
+      "wu": "jion ghan thi ： ku （ ghan yu weq cia zaon thai jion sin faq san ， ta sieu cin gheq ghe ngi ）"
+    },
+    {
+      "i": 36,
+      "han": "再行體 ： thie （ 行為 或者 狀態 追加 發生 ）",
+      "wu": "tsai ghan thi ： thie （ ghan yu weq cia zaon thai ciu ko faq san ）"
+    },
+    {
+      "i": 37,
+      "han": "試行體 ： khe （ 行為 或者 狀態 嘗試 發生 ， 帶 試探 個 含義 ）",
+      "wu": "shiy ghan thi ： khe （ ghan yu weq cia zaon thai zhian shiy faq san ， ta shiy the gheq ghe ngi ）"
+    },
+    {
+      "i": 38,
+      "han": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –",
+      "wu": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "i": 39,
+      "han": "體態 ＋ 時態 ＋ 事態 （ 三態 疊加 ）",
+      "wu": "thi thai ＋ zhiy thai ＋ tsy thai （ sae thai diaq ko ）"
+    },
+    {
+      "i": 40,
+      "han": "現在時 持續體 變化 已然態 ： chi leq thaq tseq",
+      "wu": "yae zai zhiy jiy zoq thi pie huo yi nie thai ： chi leq thaq tseq"
+    },
+    {
+      "i": 41,
+      "han": "現在時 持續體 變化 未然態 ： chi leq thaq li",
+      "wu": "yae zai zhiy jiy zoq thi pie huo vi nie thai ： chi leq thaq li"
+    },
+    {
+      "i": 42,
+      "han": "現在時 持續體 預然態 ： chi leq thaq eli",
+      "wu": "yae zai zhiy jiy zoq thi yi nie thai ： chi leq thaq eli"
+    },
+    {
+      "i": 43,
+      "han": "現在時 持續體 將然態 ： chi leq thaq tseq li",
+      "wu": "yae zai zhiy jiy zoq thi tsian nie thai ： chi leq thaq tseq li"
+    },
+    {
+      "i": 44,
+      "han": "現在時 持續體 才然態 ： chi leq thaq zeq li",
+      "wu": "yae zai zhiy jiy zoq thi zai nie thai ： chi leq thaq zeq li"
+    },
+    {
+      "i": 45,
+      "han": "過去時 持續體 已然態 ： chi leq hu tseq",
+      "wu": "kou khei zhiy jiy zoq thi yi nie thai ： chi leq hu tseq"
+    },
+    {
+      "i": 46,
+      "han": "過去時 持續體 未然態 ： chi leq hu li",
+      "wu": "kou khei zhiy jiy zoq thi vi nie thai ： chi leq hu li"
+    },
+    {
+      "i": 47,
+      "han": "過去時 持續體 預然態 ： chi leq hu eli",
+      "wu": "kou khei zhiy jiy zoq thi yi nie thai ： chi leq hu eli"
+    },
+    {
+      "i": 48,
+      "han": "過去時 持續體 將然態 ： chi leq hu tseq li",
+      "wu": "kou khei zhiy jiy zoq thi tsian nie thai ： chi leq hu tseq li"
+    },
+    {
+      "i": 49,
+      "han": "過去時 持續體 才然態 ： chi leq hu zeq li",
+      "wu": "kou khei zhiy jiy zoq thi zai nie thai ： chi leq hu zeq li"
+    },
+    {
+      "i": 50,
+      "han": "現在時 經歷體 已然態 ： sheq leq thaq tseq",
+      "wu": "yae zai zhiy kin liq thi yi nie thai ： sheq leq thaq tseq"
+    },
+    {
+      "i": 51,
+      "han": "現在時 經歷體 未然態 ： sheq leq thaq li",
+      "wu": "yae zai zhiy kin liq thi vi nie thai ： sheq leq thaq li"
+    },
+    {
+      "i": 52,
+      "han": "現在時 經歷體 預然態 ： sheq leq thaq eli",
+      "wu": "yae zai zhiy kin liq thi yi nie thai ： sheq leq thaq eli"
+    },
+    {
+      "i": 53,
+      "han": "現在時 經歷體 將然態 ： sheq leq thaq tseq li",
+      "wu": "yae zai zhiy kin liq thi tsian nie thai ： sheq leq thaq tseq li"
+    },
+    {
+      "i": 54,
+      "han": "現在時 經歷體 才然態 ： sheq leq thaq zeq li",
+      "wu": "yae zai zhiy kin liq thi zai nie thai ： sheq leq thaq zeq li"
+    },
+    {
+      "i": 55,
+      "han": "過去時 經歷體 已然態 ： sheq leq hu tseq",
+      "wu": "kou khei zhiy kin liq thi yi nie thai ： sheq leq hu tseq"
+    },
+    {
+      "i": 56,
+      "han": "過去時 經歷體 未然態 ： sheq leq hu li",
+      "wu": "kou khei zhiy kin liq thi vi nie thai ： sheq leq hu li"
+    },
+    {
+      "i": 57,
+      "han": "過去時 經歷體 預然態 ： sheq leq hu eli",
+      "wu": "kou khei zhiy kin liq thi yi nie thai ： sheq leq hu eli"
+    },
+    {
+      "i": 58,
+      "han": "過去時 經歷體 將然態 ： sheq leq hu tseq li",
+      "wu": "kou khei zhiy kin liq thi tsian nie thai ： sheq leq hu tseq li"
+    },
+    {
+      "i": 59,
+      "han": "過去時 經歷體 才然態 ： sheq leq hu zeq li",
+      "wu": "kou khei zhiy kin liq thi zai nie thai ： sheq leq hu zeq li"
+    },
+    {
+      "i": 60,
+      "han": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –",
+      "wu": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "i": 61,
+      "han": "時態 助詞 搭 實詞 搭配 個 應用",
+      "wu": "zhiy thai zu zy taeq zhiq zy thaq phei gheq in yon"
+    },
+    {
+      "i": 62,
+      "han": "名詞 ：",
+      "wu": "min zy ："
+    },
+    {
+      "i": 63,
+      "han": "名詞 ＋ iq thaq （ 現在 個 身份 或者 性質 ， * 特指 言者 現在 感知 得 到 個 身份 或者 性質 ）",
+      "wu": "min zy ＋ iq thaq （ yae zai gheq shin pin weq cia sin ciq ， * deq ciy ngie cia yae zai ke ci teq tau gheq shin pin weq cia sin ciq ）"
+    },
+    {
+      "i": 64,
+      "han": "名詞 ＋ iq hu （ 過去 個 身份 或者 性質 ， * 特指 言者 過去 感知 到 個 身份 或者 性質 ）",
+      "wu": "min zy ＋ iq hu （ kou khei gheq shin pin weq cia sin ciq ， * deq ciy ngie cia kou khei ke ci tau gheq shin pin weq cia sin ciq ）"
+    },
+    {
+      "i": 65,
+      "han": "動賓 短語 ：",
+      "wu": "don pin toe ngei ："
+    },
+    {
+      "i": 66,
+      "han": "動賓 短語 ＋ iq thaq （ 現在 個 行為 ， * 特指 言者 現在 感知 得 到 個 行為 ）",
+      "wu": "don pin toe ngei ＋ iq thaq （ yae zai gheq ghan yu ， * deq ciy ngie cia yae zai ke ci teq tau gheq ghan yu ）"
+    },
+    {
+      "i": 67,
+      "han": "動賓 短語 ＋ iq hu （ 過去 個 行為 ， * 特指 言者 過去 感知 到 個 行為 ）",
+      "wu": "don pin toe ngei ＋ iq hu （ kou khei gheq ghan yu ， * deq ciy ngie cia kou khei ke ci tau gheq ghan yu ）"
+    },
+    {
+      "i": 68,
+      "han": "名詞 搭 動賓 短語 歸 為 一類",
+      "wu": "min zy taeq don pin toe ngei kiu yu iq li"
+    },
+    {
+      "i": 69,
+      "han": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –",
+      "wu": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "i": 70,
+      "han": "動詞 ：",
+      "wu": "don zy ："
+    },
+    {
+      "i": 71,
+      "han": "動詞 ＋ hu （ 過去 發生 過 個 動作 ）",
+      "wu": "don zy ＋ hu （ kou khei faq san ku gheq don tsoq ）"
+    },
+    {
+      "i": 72,
+      "han": "動趨 短語 （ 動詞 ＋ 趨態 動詞 ＋ 趨態 助詞 ， 一般 是 le （ 來 ） 、 khi （ 去 ） 結尾 ， 比方 搬歸 le 、 走過 khi ） ：",
+      "wu": "don tsiu toe ngei （ don zy ＋ tsiu thai don zy ＋ tsiu thai zu zy ， iq boe zy le （ lai ） 、 khi （ khei ） kiaq vi ， bi faon poe kiu le 、 tseu kou khi ） ："
+    },
+    {
+      "i": 73,
+      "han": "動趨 短語 ＋ hu （ 過去 發生 過 個 動作 ）",
+      "wu": "don tsiu toe ngei ＋ hu （ kou khei faq san ku gheq don tsoq ）"
+    },
+    {
+      "i": 74,
+      "han": "動詞 搭 動趨 短語 歸 為 一類",
+      "wu": "don zy taeq don tsiu toe ngei kiu yu iq li"
+    },
+    {
+      "i": 75,
+      "han": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –",
+      "wu": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "i": 76,
+      "han": "形容詞 ：",
+      "wu": "yin yon zy ："
+    },
+    {
+      "i": 77,
+      "han": "形容詞 ＋ leq thaq （ 現在 個 狀態 ， * 特指 言者 現在 感知 得 到 個 狀態 ）",
+      "wu": "yin yon zy ＋ leq thaq （ yae zai gheq zaon thai ， * deq ciy ngie cia yae zai ke ci teq tau gheq zaon thai ）"
+    },
+    {
+      "i": 78,
+      "han": "形容詞 ＋ leq hu （ 過去 個 狀態 ， * 特指 言者 現在 感知 勿 到 個 狀態 ）",
+      "wu": "yin yon zy ＋ leq hu （ kou khei gheq zaon thai ， * deq ciy ngie cia yae zai ke ci veq tau gheq zaon thai ）"
+    },
+    {
+      "i": 79,
+      "han": "動補 短語 ：",
+      "wu": "don pu toe ngei ："
+    },
+    {
+      "i": 80,
+      "han": "動補 短語 ＋ leq thaq （ 現在 個 狀態 ， * 特指 言者 現在 感知 得 到 個 狀態 ）",
+      "wu": "don pu toe ngei ＋ leq thaq （ yae zai gheq zaon thai ， * deq ciy ngie cia yae zai ke ci teq tau gheq zaon thai ）"
+    },
+    {
+      "i": 81,
+      "han": "動補 短語 ＋ leq hu （ 過去 個 狀態 ， * 特指 言者 現在 感知 勿 到 個 狀態 ）",
+      "wu": "don pu toe ngei ＋ leq hu （ kou khei gheq zaon thai ， * deq ciy ngie cia yae zai ke ci veq tau gheq zaon thai ）"
+    },
+    {
+      "i": 82,
+      "han": "形容詞 搭 動補 短語 歸 為 一類",
+      "wu": "yin yon zy taeq don pu toe ngei kiu yu iq li"
+    },
+    {
+      "i": 83,
+      "han": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –",
+      "wu": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "i": 84,
+      "han": "以下 三 種 體 一般 勿 加 事態 搭 時態 ， 多 用 勒 祈使",
+      "wu": "yi gho sae cion thi iq boe veq ko tsy thai taeq zhiy thai ， tou yon leq gi sy"
+    },
+    {
+      "i": 85,
+      "han": "重行體 ： ku （ 過 ）",
+      "wu": "jion ghan thi ： ku （ ku ）"
+    },
+    {
+      "i": 86,
+      "han": "試行體 ： koe （ 看 ）",
+      "wu": "shiy ghan thi ： koe （ khoe ）"
+    },
+    {
+      "i": 87,
+      "han": "再行體 ： thie （ 添 ） 或者 tshe （ 湊 ）",
+      "wu": "tsai ghan thi ： thie （ thiae ） weq cia tshe （ tseu ）"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 % -----------------------------------------------------------------------------
-% Goetsu sioji (月絶書) PUA glyphs — goetsusioji.ttf
+% Goetsu Siauzy (吳小字) PUA glyphs — fonts/goets-siauzy.ttf
 % Load after preamble/fonts-and-ruby.tex and preamble/jyutcitzi-mode.tex.
 %
 % PUA code points share Unicode space with Jyutcitzi.  Do not call \jczOff here:
@@ -16,33 +16,36 @@
 \goetsu@definedfalse
 
 \newcommand\goetsu@define{%
-  \newfontfamily{\goetsufont}{goetsusioji}[Path=\goetsu@path, Extension=.ttf]%
-  \newCJKfontfamily{\goetsuCJK}{goetsusioji}[Path=\goetsu@path, Extension=.ttf]%
+  \newfontfamily{\goetsufont}{\goetsu@file}[Path=\goetsu@path, Extension=.ttf]%
+  \newCJKfontfamily{\goetsuCJK}{\goetsu@file}[Path=\goetsu@path, Extension=.ttf]%
   \goetsu@definedtrue
 }
 
-% Real goetsusioji.ttf is ~13 MB (internal name: Source Han Serif CN).
-% A ~24 MB file named goetsusioji.ttf but containing Jyutcitzi is the wrong copy.
-
-\IfFileExists{../fonts/goetsusioji.ttf}{%
-  \def\goetsu@path{../fonts/}%
-  \goetsu@define
-}{%
-  \IfFileExists{fonts/goetsusioji.ttf}{%
-    \def\goetsu@path{fonts/}%
-    \goetsu@define
-  }{%
-    \IfFileExists{../../fonts/goetsusioji.ttf}{%
-      \def\goetsu@path{../../fonts/}%
+\newcommand\goetsu@try[2]{%
+  \ifgoetsu@defined\else
+    \IfFileExists{#1#2.ttf}{%
+      \def\goetsu@path{#1}%
+      \def\goetsu@file{#2}%
       \goetsu@define
-    }{%
-      \PackageWarningNoLine{goetsu}{%
-        goetsusioji.ttf not found (tried ../fonts/, fonts/, ../../fonts/);%
-        goetsu environment will pass text through unchanged%
-      }%
-    }%
-  }%
+    }{}%
+  \fi
 }
+
+% Prefer the book copy named goets-siauzy.ttf. Fall back to goetsusioji.ttf.
+\goetsu@try{fonts/}{goets-siauzy}
+\goetsu@try{../fonts/}{goets-siauzy}
+\goetsu@try{../../fonts/}{goets-siauzy}
+\goetsu@try{../../../fonts/}{goets-siauzy}
+\goetsu@try{fonts/}{goetsusioji}
+\goetsu@try{../fonts/}{goetsusioji}
+\goetsu@try{../../fonts/}{goetsusioji}
+
+\ifgoetsu@defined\else
+  \PackageWarningNoLine{goetsu}{%
+    goets-siauzy.ttf not found (tried fonts/, ../fonts/, ../../fonts/);%
+    goetsu environment will pass text through unchanged%
+  }%
+\fi
 
 \newcommand{\goetsu@typeset}[1]{%
   \begingroup

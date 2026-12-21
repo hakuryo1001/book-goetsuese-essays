@@ -32,3 +32,9 @@
 }
 % Cover: ruby readings in Jyutcitzi so PUA displays
 \renewcommand{\ruby}[2]{\origRuby{#1}{\jcz{\rubyfont #2}}}
+% Goetsu Siauzy: nested cover compiles look in ../fonts/ and ../../fonts/.
+\IfFileExists{../preamble/goetsu.tex}{%
+  \input{../preamble/goetsu.tex}%
+}{%
+  \input{preamble/goetsu.tex}%
+}

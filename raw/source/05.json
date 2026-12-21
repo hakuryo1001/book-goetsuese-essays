@@ -1,0 +1,365 @@
+{
+  "n": 5,
+  "id": "34b2e4651402",
+  "title": "吳語播音體基礎語法",
+  "author": "PUTARA",
+  "url": "https://medium.com/@Pudara/%E5%90%B3%E8%AA%9E%E6%92%AD%E9%9F%B3%E9%AB%94%E5%9F%BA%E7%A4%8E%E8%AA%9E%E6%B3%95-34b2e4651402",
+  "published_at": "2018-12-16T11:16:58.663000+00:00",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "吳語播音體基礎語法"
+    },
+    {
+      "type": "figure",
+      "index": 1,
+      "src": "https://cdn-images-1.medium.com/max/1400/1*Wm3kji3_utbcO3-LucxJQA@2x.png",
+      "alt": "",
+      "ocr_text": "BASIC\nGOETIAN\nGRAMMAR"
+    },
+    {
+      "type": "para",
+      "text": "事態助詞"
+    },
+    {
+      "type": "para",
+      "text": "變化已然：tseq"
+    },
+    {
+      "type": "para",
+      "text": "變化未然：li"
+    },
+    {
+      "type": "para",
+      "text": "即然：tsy"
+    },
+    {
+      "type": "para",
+      "text": "預然：eli"
+    },
+    {
+      "type": "para",
+      "text": "將然：tseqli"
+    },
+    {
+      "type": "para",
+      "text": "才然：zeqli"
+    },
+    {
+      "type": "para",
+      "text": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "type": "para",
+      "text": "時態助詞"
+    },
+    {
+      "type": "para",
+      "text": "一般現在時：eq或不加"
+    },
+    {
+      "type": "para",
+      "text": "強調現在時：leqthaq、iqthaq(使用時依前置詞性決定)"
+    },
+    {
+      "type": "para",
+      "text": "過去時：leqhu、iqhu(使用時依前置詞性決定)"
+    },
+    {
+      "type": "para",
+      "text": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "type": "para",
+      "text": "體態助詞"
+    },
+    {
+      "type": "para",
+      "text": "持續體：chi(行爲或狀態開始後持續到某一時刻)"
+    },
+    {
+      "type": "para",
+      "text": "經曆體：sheq(行爲或狀態開始後沒有持續到某一刻)"
+    },
+    {
+      "type": "para",
+      "text": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "type": "para",
+      "text": "事態+時態的組合=完成體(使用時無須考慮前置詞性)"
+    },
+    {
+      "type": "para",
+      "text": "現在時完成體變化已然態：leqthaqtseq"
+    },
+    {
+      "type": "para",
+      "text": "現在時完成體變化未然態：leqthaqli"
+    },
+    {
+      "type": "para",
+      "text": "現在時完成體預然態：leqthaqeli"
+    },
+    {
+      "type": "para",
+      "text": "現在時完成體將然態：leqthaqtseqli"
+    },
+    {
+      "type": "para",
+      "text": "現在時完成體才然態：leqthaqzeqli"
+    },
+    {
+      "type": "para",
+      "text": "過去時完成體變化已然態：leqhutseq"
+    },
+    {
+      "type": "para",
+      "text": "過去時完成體變化未然態：leqhuli"
+    },
+    {
+      "type": "para",
+      "text": "過去時完成體預然態：leqhueli"
+    },
+    {
+      "type": "para",
+      "text": "過去時完成體將然態：leqhutseqli"
+    },
+    {
+      "type": "para",
+      "text": "過去時完成體才然態：leqhuzeqli"
+    },
+    {
+      "type": "para",
+      "text": "體態+時態的組合"
+    },
+    {
+      "type": "para",
+      "text": "現在時持續體：chileqthaq(行爲或狀態開始後持續到現在)"
+    },
+    {
+      "type": "para",
+      "text": "過去時持續體：chileqhu(行爲或狀態開始後持續到過去某一時刻)"
+    },
+    {
+      "type": "para",
+      "text": "現在時經曆體：sheqleqthaq(行爲或狀態開始後沒有持續到現在)"
+    },
+    {
+      "type": "para",
+      "text": "過去時經曆體：sheqleqhu(行爲或狀態開始後沒有持續到過去某一刻)"
+    },
+    {
+      "type": "para",
+      "text": "重行體：ku(行爲或狀態重新發生，帶有修正的含義)"
+    },
+    {
+      "type": "para",
+      "text": "再行體：thie(行爲或狀態追加發生)"
+    },
+    {
+      "type": "para",
+      "text": "試行體：khe(行爲或狀態嘗試著發生，帶有試探的含義)"
+    },
+    {
+      "type": "para",
+      "text": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "type": "para",
+      "text": "體態+時態+事態(三態疊加)"
+    },
+    {
+      "type": "para",
+      "text": "現在時持續體變化已然態：chileqthaqtseq"
+    },
+    {
+      "type": "para",
+      "text": "現在時持續體變化未然態：chileqthaqli"
+    },
+    {
+      "type": "para",
+      "text": "現在時持續體預然態：chileqthaqeli"
+    },
+    {
+      "type": "para",
+      "text": "現在時持續體將然態：chileqthaqtseqli"
+    },
+    {
+      "type": "para",
+      "text": "現在時持續體才然態：chileqthaqzeqli"
+    },
+    {
+      "type": "para",
+      "text": "過去時持續體已然態：chileqhutseq"
+    },
+    {
+      "type": "para",
+      "text": "過去時持續體未然態：chileqhuli"
+    },
+    {
+      "type": "para",
+      "text": "過去時持續體預然態：chileqhueli"
+    },
+    {
+      "type": "para",
+      "text": "過去時持續體將然態：chileqhutseqli"
+    },
+    {
+      "type": "para",
+      "text": "過去時持續體才然態：chileqhuzeqli"
+    },
+    {
+      "type": "para",
+      "text": "現在時經曆體已然態：sheqleqthaqtseq"
+    },
+    {
+      "type": "para",
+      "text": "現在時經曆體未然態：sheqleqthaqli"
+    },
+    {
+      "type": "para",
+      "text": "現在時經曆體預然態：sheqleqthaqeli"
+    },
+    {
+      "type": "para",
+      "text": "現在時經曆體將然態：sheqleqthaqtseqli"
+    },
+    {
+      "type": "para",
+      "text": "現在時經曆體才然態：sheqleqthaqzeqli"
+    },
+    {
+      "type": "para",
+      "text": "過去時經曆體已然態：sheqleqhutseq"
+    },
+    {
+      "type": "para",
+      "text": "過去時經曆體未然態：sheqleqhuli"
+    },
+    {
+      "type": "para",
+      "text": "過去時經曆體預然態：sheqleqhueli"
+    },
+    {
+      "type": "para",
+      "text": "過去時經曆體將然態：sheqleqhutseqli"
+    },
+    {
+      "type": "para",
+      "text": "過去時經曆體才然態：sheqleqhuzeqli"
+    },
+    {
+      "type": "para",
+      "text": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "type": "para",
+      "text": "時態助詞與實詞搭配的應用"
+    },
+    {
+      "type": "para",
+      "text": "名詞："
+    },
+    {
+      "type": "para",
+      "text": "名詞+ iqthaq(現在的身份或性質，*特指言者現在可以感知的身份或性質)"
+    },
+    {
+      "type": "para",
+      "text": "名詞+iqhu(過去的身份或性質， *特指言者過去感知到的身份或性質)"
+    },
+    {
+      "type": "para",
+      "text": "動賓短語："
+    },
+    {
+      "type": "para",
+      "text": "動賓短語+iqthaq(現在的行爲，* 特指言者現在可以感知的行爲)"
+    },
+    {
+      "type": "para",
+      "text": "動賓短語+iqhu(過去的行爲，* 特指言者過去感知到的行爲)"
+    },
+    {
+      "type": "para",
+      "text": "名詞與動賓短語歸爲一類"
+    },
+    {
+      "type": "para",
+      "text": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "type": "para",
+      "text": "動詞："
+    },
+    {
+      "type": "para",
+      "text": "動詞+hu(過去發生過的動作)"
+    },
+    {
+      "type": "para",
+      "text": "動趨短語(動詞+趨態動詞+趨態助詞，一般爲le(來)、khi(去)結尾，例如：搬歸le、走過khi)："
+    },
+    {
+      "type": "para",
+      "text": "動趨短語+hu(過去發生過的動作)"
+    },
+    {
+      "type": "para",
+      "text": "動詞與動趨短語歸爲一類"
+    },
+    {
+      "type": "para",
+      "text": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "type": "para",
+      "text": "形容詞："
+    },
+    {
+      "type": "para",
+      "text": "形容詞+leqthaq(現在的狀態，*特指言者現在可以感知的狀態)"
+    },
+    {
+      "type": "para",
+      "text": "形容詞+leqhu(過去的狀態，*特指言者現在無法感知的狀態)"
+    },
+    {
+      "type": "para",
+      "text": "動補短語："
+    },
+    {
+      "type": "para",
+      "text": "動補短語+leqthaq (現在的狀態，*特指言者現在可以感知的狀態)"
+    },
+    {
+      "type": "para",
+      "text": "動補短語+leqhu(過去的狀態，*特指言者現在無法感知的狀態)"
+    },
+    {
+      "type": "para",
+      "text": "形容詞與動補短語歸爲一類"
+    },
+    {
+      "type": "para",
+      "text": "– – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –"
+    },
+    {
+      "type": "para",
+      "text": "以下三種體一般不加事態和時態，多用于祈使"
+    },
+    {
+      "type": "para",
+      "text": "重行體：ku(過)"
+    },
+    {
+      "type": "para",
+      "text": "試行體：koe(看)"
+    },
+    {
+      "type": "para",
+      "text": "再行體：thie(添)或tshe(湊)"
+    }
+  ]
+}

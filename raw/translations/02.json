@@ -1,0 +1,65 @@
+{
+  "n": 2,
+  "blocks": [
+    {
+      "i": 0,
+      "han": "吳語 個 形容詞 程度級",
+      "wu": "ngu ngei gheq yin yon zy jin doq kiq"
+    },
+    {
+      "i": 1,
+      "han": "原生 吳語 有 類似 印歐語 實蓋 豐富 個 程度級 體系。梳理 北部 吳語區（低地 吳語＋濱海 吳語）搭 南部 吳語區（高地 吳語＋徽語＋甌語）個 形容詞 表現形式 以後，吳語 個 形容詞 程度級 可以 分成 以下 9 種。",
+      "wu": "ngioe san ngu ngei yeu li zy in eu ngei zhiq gheq fon feu gheq jin doq kiq thi yi 。 su li poq beu ngu ngei eu （ ti di ngu ngei ＋ pin hai ngu ngei ） taeq ne beu ngu ngei eu （ kau di ngu ngei ＋ hiu ngei ＋ eu ngei ） gheq yin yon zy piau yae yin shiq yi gheu ， ngu ngei gheq yin yon zy jin doq kiq khou yi fen zhin yi gho 9 cion 。"
+    },
+    {
+      "i": 2,
+      "han": "吳語 播音體 基礎 語法\nBASIC\nGOETIAN\nGRAMMAR",
+      "wu": "ngu ngei pou in thi ki tsu ngei faq\nBASIC\nGOETIAN\nGRAMMAR"
+    },
+    {
+      "i": 3,
+      "han": "以 強度 為 標準 有（x）：弱級、原型、強級、極度級",
+      "wu": "yi gian doq yu piau cioq yeu （ x ） ： niaq kiq 、 ngioe yin 、 gian kiq 、 giq doq kiq"
+    },
+    {
+      "i": 4,
+      "han": "以 對 程度 個 主觀 感受（通常 詞根 是 單字）為 標準 有（y）：原型、適度級、過度級",
+      "wu": "yi tei jin doq gheq ciu kuoe ke zhieu （ thon zhian zy ken zy tae zy ） yu piau cioq yeu （ y ） ： ngioe yin 、 ciq doq kiq 、 kou doq kiq"
+    },
+    {
+      "i": 5,
+      "han": "以 參照物 為 標準 有（z）：原型、比較級、頂級",
+      "wu": "yi sae ciau veq yu piau cioq yeu （ z ） ： ngioe yin 、 bi kau kiq 、 tin kiq"
+    },
+    {
+      "i": 6,
+      "han": "勒 第個 之外，還 有 交關 勿 特定、勿 規則 個 形容詞 生動形式（∞），通常 是 以 狀態 描述、比喻、起興、擬聲 等 形式 詞綴，粘附 勒 形容詞 詞根（一般 單字詞 為 原型）上頭，讓 形容詞 勒 做 修辭 個 辰光 變得 更 活潑 生動。",
+      "wu": "leq di kou ciy nga ， wae yeu kau kuae veq deq din 、 veq kiu tseq gheq yin yon zy san don yin shiq （ ∞ ） ， thon zhian zy yi zaon thai mau zhioq 、 bi yu 、 khi hin 、 ngi shin tai yin shiq zy cioq ， nie vu leq yin yon zy zy ken （ iq boe tae zy zy yu ngioe yin ） zhian deu ， nian yin yon zy leq tsu sieu zy gheq zhin kuaon pie teq kan kuoq phoq san don 。"
+    },
+    {
+      "i": 7,
+      "han": "吳語 形容詞 程度級\n主觀感受：過度級、適度級\n強度：弱級、原型、強級、極度級\n參照物：原型、比較級、頂級\n形容詞 生動形式",
+      "wu": "ngu ngei yin yon zy jin doq kiq\nciu kuoe ke zhieu ： kou doq kiq 、 ciq doq kiq\ngian doq ： niaq kiq 、 ngioe yin 、 gian kiq 、 giq doq kiq\nsae ciau veq ： ngioe yin 、 bi kau kiq 、 tin kiq\nyin yon zy san don yin shiq"
+    },
+    {
+      "i": 8,
+      "han": "吳語 拼音\n詞根＋吳小字（原漢字）\n強度 x\n弱級：詞根＋兮兮（後置）；有限＋詞根（前置，北吳）\n原型：單字 詞根 一般 勿 加；詞根＋相；詞根＋然\n強級：詞根＋來兮（北吳）；詞根＋霎（南吳）\n極度級：詞根＋煞兮（北吳）；詞根＋猛（南吳）\n範例：罪過兮兮／有限罪過；罪過／罪過來兮／罪過煞兮",
+      "wu": "ngu ngei pan in\nzy ken ＋ ngu siau zy （ ngioe hoe zy ）\ngian doq x\nniaq kiq ： zy ken ＋ yi yi （ gheu ciy ） ； yeu ghae ＋ zy ken （ ziae ciy ， poq ngu ）\nngioe yin ： tae zy zy ken iq boe veq ko ； zy ken ＋ sian ； zy ken ＋ nie\ngian kiq ： zy ken ＋ lai yi （ poq ngu ） ； zy ken ＋ saq （ ne ngu ）\ngiq doq kiq ： zy ken ＋ saq yi （ poq ngu ） ； zy ken ＋ man （ ne ngu ）\nvae li ： zei kou yi yi ／ yeu ghae zei kou ； zei kou ／ zei kou lai yi ／ zei kou saq yi"
+    },
+    {
+      "i": 9,
+      "han": "吳語 拼音\n詞根＋吳小字（原漢字）\n主觀感受 y\n原型：單字 詞根 一般 勿 加；詞根＋相；詞根＋然\n適度級：詞根＋平乎\n過度級：詞根＋過頭\n範例：黑；黑＋充亢；黑＋過頭",
+      "wu": "ngu ngei pan in\nzy ken ＋ ngu siau zy （ ngioe hoe zy ）\nciu kuoe ke zhieu y\nngioe yin ： tae zy zy ken iq boe veq ko ； zy ken ＋ sian ； zy ken ＋ nie\nciq doq kiq ： zy ken ＋ bie wu\nkou doq kiq ： zy ken ＋ kou deu\nvae li ： heq ； heq ＋ chion khaon ； heq ＋ kou deu"
+    },
+    {
+      "i": 10,
+      "han": "吳語 拼音\n詞根＋吳小字（原漢字）\n參照物 z\n原型：單字 詞根 一般 勿 加；詞根＋相；詞根＋然\n比較級：詞根＋限；詞根＋些\n頂級：詞根＋弗過；詞根＋足勢盈、足輸贏、作勢盈、作輸贏（後置）；頂方＋詞根（前置）\n範例：黑；黑＋限／黑＋些；黑＋弗過／頂方＋黑",
+      "wu": "ngu ngei pan in\nzy ken ＋ ngu siau zy （ ngioe hoe zy ）\nsae ciau veq z\nngioe yin ： tae zy zy ken iq boe veq ko ； zy ken ＋ sian ； zy ken ＋ nie\nbi kau kiq ： zy ken ＋ ghae ； zy ken ＋ si\ntin kiq ： zy ken ＋ feq kou ； zy ken ＋ tsiu shi yin 、 tsiu shiu yin 、 tsoq shi yin 、 tsoq shiu yin （ gheu ciy ） ； tin faon ＋ zy ken （ ziae ciy ）\nvae li ： heq ； heq ＋ ghae ／ heq ＋ si ； heq ＋ feq kou ／ tin faon ＋ heq"
+    },
+    {
+      "i": 11,
+      "han": "吳語 個 形容詞 程度級 也 出現 勒 其他 漢語族 語言 裏向；勒 普通話 個 書面語 裏向 嘸沒 以 體系 個 形式 出現，但是 交關 情況 下頭 以 割裂 個 單獨 詞彙 出現 勒 書面語 裏向，也 充分 說明 漢語 普通話 是 一門 構建 勿 完善、還 有 充分 體系 整理 空間 個 語言。",
+      "wu": "ngu ngei gheq yin yon zy jin doq kiq a tsheq yae leq gi ta hoe ngei zoq ngei ngie li hian ； leq phu thon wo gheq sy mie ngei li hian m meq yi thi yi gheq yin shiq tsheq yae ， dae zy kau kuae zin hiaon gho deu yi koq lieq gheq tae doq zy yu tsheq yae leq sy mie ngei li hian ， a chion fen shioq min hoe ngei phu thon wo zy iq men keu kie veq woe zhie 、 wae yeu chion fen thi yi cin li khon kae gheq ngei ngie 。"
+    }
+  ]
+}
