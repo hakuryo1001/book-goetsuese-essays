@@ -1,18 +1,19 @@
 \contentsline {chapter}{\numberline {1}德語書面語言建構簡史}{7}{}%
-\contentsline {chapter}{\numberline {2}吳語的形容詞程度級}{24}{}%
-\contentsline {chapter}{\numberline {3}吳語的時態範疇}{35}{}%
-\contentsline {chapter}{\numberline {4}吳小字字符表\&吳語播音體拼寫規則}{60}{}%
-\contentsline {chapter}{\numberline {5}吳語播音體基礎語法}{77}{}%
-\contentsline {chapter}{\numberline {6}吳語語法體系的探察① – —事態助詞}{87}{}%
-\contentsline {chapter}{\numberline {7}吳越的運氣}{125}{}%
-\contentsline {chapter}{\numberline {8}吳語的沿革與脈絡}{131}{}%
-\contentsline {chapter}{\numberline {9}文白異讀對漢字圈諸語言構建的影響}{140}{}%
-\contentsline {chapter}{\numberline {10}從吳越採集的創世神話之一 – 《天和地合》}{146}{}%
-\contentsline {chapter}{\numberline {11}吳語書面語建構的方向}{159}{}%
-\contentsline {chapter}{\numberline {12}【吳語小字方案】作者：saiilliw}{185}{}%
-\contentsline {chapter}{\numberline {13}【絲綢之路續篇: 「南京布」的外銷】/郭衛東}{218}{}%
-\contentsline {chapter}{\numberline {14}增補實用上海語 – 王廷珏 1925}{273}{}%
-\contentsline {chapter}{\numberline {15}東亞的蘇格蘭啟蒙 – 吳越雙模式}{410}{}%
-\contentsline {chapter}{\numberline {16}於越戰歌【維甲】}{421}{}%
-\contentsline {chapter}{\numberline {17}吳越基層的信仰共同體}{437}{}%
-\contentsline {chapter}{\numberline {18}吳語高階化的必要性}{441}{}%
+\contentsline {chapter}{\numberline {2}吳語的形容詞程度級}{19}{}%
+\contentsline {chapter}{\numberline {3}吳語的時態範疇}{30}{}%
+\contentsline {chapter}{\numberline {4}吳小字字符表\&吳語播音體拼寫規則}{55}{}%
+\contentsline {chapter}{\numberline {5}吳語播音體基礎語法}{71}{}%
+\contentsline {chapter}{\numberline {6}吳語語法體系的探察① – —事態助詞}{81}{}%
+\contentsline {chapter}{\numberline {7}吳越的運氣}{119}{}%
+\contentsline {chapter}{\numberline {8}吳語的沿革與脈絡}{125}{}%
+\contentsline {chapter}{\numberline {9}文白異讀對漢字圈諸語言構建的影響}{134}{}%
+\contentsline {chapter}{\numberline {10}從吳越採集的創世神話之一 – 《天和地合》}{140}{}%
+\contentsline {chapter}{\numberline {11}吳語書面語建構的方向}{152}{}%
+\contentsline {chapter}{\numberline {12}【吳語小字方案】saiilliw}{176}{}%
+\contentsline {chapter}{\numberline {13}【絲綢之路續篇: 「南京布」的外銷】/郭衛東}{204}{}%
+\contentsline {chapter}{\numberline {14}增補實用上海語 – 王廷珏 1925}{261}{}%
+\contentsline {chapter}{\numberline {15}東亞的蘇格蘭啟蒙 – 吳越雙模式}{398}{}%
+\contentsline {chapter}{\numberline {16}於越戰歌【維甲】}{409}{}%
+\contentsline {chapter}{\numberline {17}吳越基層的信仰共同體}{424}{}%
+\contentsline {chapter}{\numberline {18}吳語高階化的必要性}{428}{}%
+\contentsline {chapter}{\numberline {19}詩歌翻譯}{432}{}%

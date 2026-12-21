@@ -79,6 +79,19 @@ BOYINTI_FUNCTION = [
 ]
 
 
+def _keep_dot(raw: str, i: int) -> bool:
+    """Keep '.' inside decimals and Latin initials."""
+    if raw[i] != "." or i == 0:
+        return False
+    prev = raw[i - 1]
+    nxt = raw[i + 1] if i + 1 < len(raw) else ""
+    if prev.isdigit() and nxt.isdigit():
+        return True
+    if prev.isascii() and prev.isalpha() and (nxt == "" or nxt == "." or (nxt.isascii() and nxt.isalpha())):
+        return True
+    return False
+
+
 def tokenize(text: str) -> list[str]:
     tokens: list[str] = []
     for raw in text.replace("\n", " \n ").split():
@@ -86,7 +99,10 @@ def tokenize(text: str) -> list[str]:
             tokens.append("\n")
             continue
         buf = ""
-        for ch in raw:
+        for i, ch in enumerate(raw):
+            if ch == "." and _keep_dot(raw, i):
+                buf += ch
+                continue
             if ch in PUNCT:
                 if buf:
                     tokens.append(buf)

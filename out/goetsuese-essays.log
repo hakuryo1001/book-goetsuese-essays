@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.14)  22 DEC 2026 00:29
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.14)  22 DEC 2026 01:30
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1750,8 +1750,8 @@ LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/b/n' undefined
  [5] (./chapters/01.tex (./chapters/zh/01.tex
 [6]
 Chapter 1.
-File: pics/essays/01/001.jpeg Graphic file (type bmp)
-<pics/essays/01/001.jpeg>
+File: pics/essays/01/002.jpeg Graphic file (type bmp)
+<pics/essays/01/002.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
@@ -1759,25 +1759,19 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 ]
 [8]
-File: pics/essays/01/002.jpeg Graphic file (type bmp)
-<pics/essays/01/002.jpeg>
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [9]
-Underfull \vbox (badness 1715) has occurred while \output is active []
-
- [10]
 File: pics/essays/01/003.jpeg Graphic file (type bmp)
 <pics/essays/01/003.jpeg>
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Underfull \vbox (badness 5288) has occurred while \output is active []
 
- [11]
-[12]
+ [9]
 File: pics/essays/01/004.jpeg Graphic file (type bmp)
 <pics/essays/01/004.jpeg>
- [13]) (./chapters/wu/01.tex [14]
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [10])
+(./chapters/wu/01.tex [11]
 
 LaTeX Font Warning: Font shape `TU/goetsu-siauzy(0)/bx/n' undefined
 (Font)              using `TU/goetsu-siauzy(0)/m/n' instead on input line 5.
@@ -1787,44 +1781,64 @@ File: pics/essays/01/001.jpeg Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [15
+ [12
 
 ]
-[16]
+[13]
 File: pics/essays/01/002.jpeg Graphic file (type bmp)
 <pics/essays/01/002.jpeg>
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [17]
-Underfull \vbox (badness 1635) has occurred while \output is active []
-
- [18]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [19]
+ [14]
 File: pics/essays/01/003.jpeg Graphic file (type bmp)
 <pics/essays/01/003.jpeg>
 
-[20]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [15]
+[16]
 File: pics/essays/01/004.jpeg Graphic file (type bmp)
 <pics/essays/01/004.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [21]
-Underfull \vbox (badness 2486) has occurred while \output is active []
-
- [22]))
-(./chapters/02.tex (./chapters/zh/02.tex [23]
+ [17]))
+(./chapters/02.tex (./chapters/zh/02.tex [18]
 Chapter 2.
 File: pics/essays/02/001.jpeg Graphic file (type bmp)
 <pics/essays/02/001.jpeg>
-[24
+[19
 
 ]
 File: pics/essays/02/002.jpeg Graphic file (type bmp)
 <pics/essays/02/002.jpeg>
+File: pics/essays/02/003.jpeg Graphic file (type bmp)
+<pics/essays/02/003.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [20]
+File: pics/essays/02/004.jpeg Graphic file (type bmp)
+<pics/essays/02/004.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [21]
+File: pics/essays/02/005.jpeg Graphic file (type bmp)
+<pics/essays/02/005.jpeg>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [22])
+(./chapters/wu/02.tex [23]
+File: pics/essays/02/001.jpeg Graphic file (type bmp)
+<pics/essays/02/001.jpeg>
+File: pics/essays/02/002.jpeg Graphic file (type bmp)
+<pics/essays/02/002.jpeg>
+
+Underfull \vbox (badness 1755) has occurred while \output is active []
+
+ [24
+
+]
 File: pics/essays/02/003.jpeg Graphic file (type bmp)
 <pics/essays/02/003.jpeg>
 
@@ -1842,52 +1856,44 @@ File: pics/essays/02/005.jpeg Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [27])
-(./chapters/wu/02.tex [28]
-File: pics/essays/02/001.jpeg Graphic file (type bmp)
-<pics/essays/02/001.jpeg>
-File: pics/essays/02/002.jpeg Graphic file (type bmp)
-<pics/essays/02/002.jpeg>
-
-Underfull \vbox (badness 1881) has occurred while \output is active []
-
- [29
-
-]
-File: pics/essays/02/003.jpeg Graphic file (type bmp)
-<pics/essays/02/003.jpeg>
-
+ [27]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [30]
-File: pics/essays/02/004.jpeg Graphic file (type bmp)
-<pics/essays/02/004.jpeg>
+ [28]))
+(./chapters/03.tex (./chapters/zh/03.tex [29]
+Chapter 3.
+File: pics/essays/03/001.jpeg Graphic file (type bmp)
+<pics/essays/03/001.jpeg>
+[30
 
+]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [31]
-File: pics/essays/02/005.jpeg Graphic file (type bmp)
-<pics/essays/02/005.jpeg>
-
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [32]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [33]))
-(./chapters/03.tex (./chapters/zh/03.tex [34]
-Chapter 3.
-File: pics/essays/03/001.jpeg Graphic file (type bmp)
-<pics/essays/03/001.jpeg>
-[35
+ [33]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-]
+ [34]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [35]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [36]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [37]
+Underfull \hbox (badness 7558) in paragraph at lines 274--275
+[]\TU/lmr/m/n/10 Q7 \TU/BabelStoneHan(0)/m/n/10 為 何 系 動 詞 以 外 的 動 詞 後 面 直 接 加 上
+  |「\TU/lmr/m/n/10 hu\TU/BabelStoneHan(0)/m/n/10 」|  即 可？|  如 何 區 分
+ []
+
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [38]
@@ -1903,21 +1909,15 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [42]
-Underfull \hbox (badness 7558) in paragraph at lines 274--275
-[]\TU/lmr/m/n/10 Q7 \TU/BabelStoneHan(0)/m/n/10 為 何 系 動 詞 以 外 的 動 詞 後 面 直 接 加 上
-  |「\TU/lmr/m/n/10 hu\TU/BabelStoneHan(0)/m/n/10 」|  即 可？|  如 何 區 分
- []
-
-
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [43]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [43])
+(./chapters/wu/03.tex [44]
+File: pics/essays/03/001.jpeg Graphic file (type bmp)
+<pics/essays/03/001.jpeg>
+ [45
 
- [44]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [45]
+]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [46]
@@ -1926,13 +1926,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [47]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [48])
-(./chapters/wu/03.tex [49]
-File: pics/essays/03/001.jpeg Graphic file (type bmp)
-<pics/essays/03/001.jpeg>
- [50
+ [48]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-]
+ [49]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [50]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [51]
@@ -1941,23 +1941,8 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [52]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [53]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [54]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [55]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [56]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [57]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [58]))
-(./chapters/04.tex (./chapters/zh/04.tex [59]
+ [53]))
+(./chapters/04.tex (./chapters/zh/04.tex [54]
 Chapter 4.
 File: pics/essays/04/001.png Graphic file (type bmp)
 <pics/essays/04/001.png>
@@ -1966,7 +1951,7 @@ File: pics/essays/04/002.png Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [60
+ [55
 
 ]
 File: pics/essays/04/003.png Graphic file (type bmp)
@@ -1976,7 +1961,7 @@ File: pics/essays/04/004.png Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [61]
+ [56]
 File: pics/essays/04/005.png Graphic file (type bmp)
 <pics/essays/04/005.png>
 File: pics/essays/04/006.png Graphic file (type bmp)
@@ -1984,7 +1969,7 @@ File: pics/essays/04/006.png Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [62]
+ [57]
 File: pics/essays/04/007.png Graphic file (type bmp)
 <pics/essays/04/007.png>
 File: pics/essays/04/008.png Graphic file (type bmp)
@@ -1992,7 +1977,7 @@ File: pics/essays/04/008.png Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [63]
+ [58]
 File: pics/essays/04/009.png Graphic file (type bmp)
 <pics/essays/04/009.png>
 File: pics/essays/04/010.png Graphic file (type bmp)
@@ -2000,11 +1985,11 @@ File: pics/essays/04/010.png Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [64]
+ [59]
 File: pics/essays/04/011.png Graphic file (type bmp)
 <pics/essays/04/011.png>
 )
-(./chapters/wu/04.tex [65]
+(./chapters/wu/04.tex [60]
 File: pics/essays/04/001.png Graphic file (type bmp)
 <pics/essays/04/001.png>
 File: pics/essays/04/002.png Graphic file (type bmp)
@@ -2012,39 +1997,27 @@ File: pics/essays/04/002.png Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [66
+ [61
 
 ]
 File: pics/essays/04/003.png Graphic file (type bmp)
 <pics/essays/04/003.png>
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [67]
+[62]
 File: pics/essays/04/004.png Graphic file (type bmp)
 <pics/essays/04/004.png>
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [68]
+ [63]
 File: pics/essays/04/005.png Graphic file (type bmp)
 <pics/essays/04/005.png>
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [69]
+ [64]
 File: pics/essays/04/006.png Graphic file (type bmp)
 <pics/essays/04/006.png>
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [70]
 File: pics/essays/04/007.png Graphic file (type bmp)
 <pics/essays/04/007.png>
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Underfull \vbox (badness 1661) has occurred while \output is active []
 
- [71]
+ [65]
 Missing character: There is no ʂ (U+0282) in font BabelStone Han/OT:script=hani
 ;language=dflt;!
 Missing character: There is no ʂ (U+0282) in font BabelStone Han/OT:script=hani
@@ -2058,23 +2031,23 @@ File: pics/essays/04/008.png Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [72]
-Underfull \vbox (badness 1412) has occurred while \output is active []
-
- [73]
+ [66]
+[67]
 File: pics/essays/04/009.png Graphic file (type bmp)
 <pics/essays/04/009.png>
 File: pics/essays/04/010.png Graphic file (type bmp)
 <pics/essays/04/010.png>
 
-[74]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [68]
 File: pics/essays/04/011.png Graphic file (type bmp)
 <pics/essays/04/011.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [75]))
-(./chapters/05.tex (./chapters/zh/05.tex [76]
+ [69]))
+(./chapters/05.tex (./chapters/zh/05.tex [70]
 Chapter 5.
 File: pics/essays/05/001.png Graphic file (type bmp)
 <pics/essays/05/001.png>
@@ -2086,7 +2059,7 @@ Overfull \hbox (205.93108pt too wide) in paragraph at lines 24--25
 | –| –| –| –| –| –| –| –| –| 
  []
 
-[77
+[71
 
 ]
 Overfull \hbox (205.93108pt too wide) in paragraph at lines 34--35
@@ -2107,7 +2080,7 @@ Overfull \hbox (205.93108pt too wide) in paragraph at lines 42--43
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [78]
+ [72]
 Overfull \hbox (205.93108pt too wide) in paragraph at lines 82--83
 [] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
  –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
@@ -2118,7 +2091,7 @@ Overfull \hbox (205.93108pt too wide) in paragraph at lines 82--83
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [79]
+ [73]
 Overfull \hbox (205.93108pt too wide) in paragraph at lines 126--127
 [] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
  –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
@@ -2145,7 +2118,7 @@ Overfull \hbox (205.93108pt too wide) in paragraph at lines 156--157
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [80]
+ [74]
 Overfull \hbox (205.93108pt too wide) in paragraph at lines 172--173
 [] |\TU/BabelStoneHan(0)/m/n/10 –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –|
  –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| –| 
@@ -2153,27 +2126,27 @@ Overfull \hbox (205.93108pt too wide) in paragraph at lines 172--173
 | –| –| –| –| –| –| –| –| –| 
  []
 
-) (./chapters/wu/05.tex [81]
+) (./chapters/wu/05.tex [75]
 File: pics/essays/05/001.png Graphic file (type bmp)
 <pics/essays/05/001.png>
 
-Overfull \hbox (205.93108pt too wide) in paragraph at lines 30--31
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 36--37
 [] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
  – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
 – – – – – – – – – – – – – – –|  
  []
 
-[82
+[76
 
 ]
-Overfull \hbox (205.93108pt too wide) in paragraph at lines 40--41
+Overfull \hbox (205.93108pt too wide) in paragraph at lines 46--47
 [] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
  – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
 – – – – – – – – – – – – – – –|  
  []
 
 
-Overfull \hbox (199.15373pt too wide) in paragraph at lines 48--49
+Overfull \hbox (199.15373pt too wide) in paragraph at lines 54--55
 [] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
  – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
 – – – – – – – – – – – – – –|  
@@ -2182,8 +2155,8 @@ Overfull \hbox (199.15373pt too wide) in paragraph at lines 48--49
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [83]
-Overfull \hbox (199.15373pt too wide) in paragraph at lines 88--89
+ [77]
+Overfull \hbox (199.15373pt too wide) in paragraph at lines 94--95
 [] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
  – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
 – – – – – – – – – – – – – –|  
@@ -2192,22 +2165,22 @@ Overfull \hbox (199.15373pt too wide) in paragraph at lines 88--89
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [84]
-Overfull \hbox (199.15373pt too wide) in paragraph at lines 132--133
+ [78]
+Overfull \hbox (199.15373pt too wide) in paragraph at lines 138--139
 [] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
  – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
 – – – – – – – – – – – – – –|  
  []
 
 
-Overfull \hbox (199.15373pt too wide) in paragraph at lines 150--151
+Overfull \hbox (199.15373pt too wide) in paragraph at lines 156--157
 [] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
  – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
 – – – – – – – – – – – – – –|  
  []
 
 
-Overfull \hbox (199.15373pt too wide) in paragraph at lines 162--163
+Overfull \hbox (199.15373pt too wide) in paragraph at lines 168--169
 [] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
  – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
 – – – – – – – – – – – – – –|  
@@ -2216,20 +2189,38 @@ Overfull \hbox (199.15373pt too wide) in paragraph at lines 162--163
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [85]
-Overfull \hbox (192.37639pt too wide) in paragraph at lines 178--179
+ [79]
+Overfull \hbox (192.37639pt too wide) in paragraph at lines 184--185
 [] |\TU/BabelStoneHan(0)/m/n/10 – – – – – – – – – – – – – – – – – – – – – – – –
  – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – 
 – – – – – – – – – – – – –|  
  []
 
-)) (./chapters/06.tex (./chapters/zh/06.tex [86]
+)) (./chapters/06.tex (./chapters/zh/06.tex [80]
 Chapter 6.
 File: pics/essays/06/001.jpeg Graphic file (type bmp)
 <pics/essays/06/001.jpeg>
-[87
+[81
 
 ]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [82]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [83]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [84]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [85]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [86]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [87]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [88]
@@ -2274,13 +2265,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [101]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [102]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [102])
+(./chapters/wu/06.tex [103]
+File: pics/essays/06/001.jpeg Graphic file (type bmp)
+<pics/essays/06/001.jpeg>
+ [104
 
- [103]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [104]
+]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [105]
@@ -2292,13 +2283,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [107]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [108])
-(./chapters/wu/06.tex [109]
-File: pics/essays/06/001.jpeg Graphic file (type bmp)
-<pics/essays/06/001.jpeg>
- [110
+ [108]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-]
+ [109]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [110]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [111]
@@ -2319,101 +2310,82 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [116]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [117]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [118]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [119]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [120]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [121]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [122]))
-(./chapters/07.tex (./chapters/zh/07.tex
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [123]
-[124]
+ [117]))
+(./chapters/07.tex (./chapters/zh/07.tex [118]
 Chapter 7.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [125
+ [119
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [126])
-(./chapters/wu/07.tex [127]
+ [120])
+(./chapters/wu/07.tex [121]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [128
+ [122
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [129]))
-(./chapters/08.tex (./chapters/zh/08.tex [130]
+ [123]))
+(./chapters/08.tex (./chapters/zh/08.tex [124]
 Chapter 8.
 File: pics/essays/08/001.jpeg Graphic file (type bmp)
 <pics/essays/08/001.jpeg>
-[131
+[125
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [132]
+ [126]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [133])
-(./chapters/wu/08.tex [134]
+ [127])
+(./chapters/wu/08.tex [128]
 File: pics/essays/08/001.jpeg Graphic file (type bmp)
 <pics/essays/08/001.jpeg>
- [135
+ [129
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [136]
+ [130]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [137]
+ [131]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [138]))
-(./chapters/09.tex (./chapters/zh/09.tex [139]
+ [132]))
+(./chapters/09.tex (./chapters/zh/09.tex [133]
 Chapter 9.
 File: pics/essays/09/001.jpeg Graphic file (type bmp)
 <pics/essays/09/001.jpeg>
-[140
+[134
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [141])
-(./chapters/wu/09.tex [142]
+ [135])
+(./chapters/wu/09.tex [136]
 File: pics/essays/09/001.jpeg Graphic file (type bmp)
 <pics/essays/09/001.jpeg>
- [143
+ [137
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [144]))
-(./chapters/10.tex (./chapters/zh/10.tex [145]
+ [138]))
+(./chapters/10.tex (./chapters/zh/10.tex [139]
 Chapter 10.
 File: pics/essays/10/001.jpeg Graphic file (type bmp)
 <pics/essays/10/001.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [146
+ [140
 
 ]
 File: pics/essays/10/002.jpeg Graphic file (type bmp)
@@ -2421,84 +2393,80 @@ File: pics/essays/10/002.jpeg Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [147]
+ [141]
 Underfull \vbox (badness 1708) has occurred while \output is active []
 
- [148]
+ [142]
 File: pics/essays/10/003.jpeg Graphic file (type bmp)
 <pics/essays/10/003.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [149]
+ [143]
 Underfull \vbox (badness 1708) has occurred while \output is active []
 
- [150]
+ [144]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [151])
-(./chapters/wu/10.tex [152]
+ [145])
+(./chapters/wu/10.tex [146]
 File: pics/essays/10/001.jpeg Graphic file (type bmp)
 <pics/essays/10/001.jpeg>
 File: pics/essays/10/002.jpeg Graphic file (type bmp)
 <pics/essays/10/002.jpeg>
 
-Underfull \vbox (badness 8113) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [153
+ [147
 
 ]
-[154]
+[148]
 File: pics/essays/10/003.jpeg Graphic file (type bmp)
 <pics/essays/10/003.jpeg>
-
+ [149])) (./chapters/11.tex (./chapters/zh/11.tex
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [155]
-[156]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [157]))
-(./chapters/11.tex (./chapters/zh/11.tex [158]
+ [150]
+[151]
 Chapter 11.
 File: pics/essays/11/001.jpeg Graphic file (type bmp)
 <pics/essays/11/001.jpeg>
-[159
+[152
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [160]
+ [153]
 File: pics/essays/11/002.jpeg Graphic file (type bmp)
 <pics/essays/11/002.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [161]
-[162]
+ [154]
+[155]
 File: pics/essays/11/003.jpeg Graphic file (type bmp)
 <pics/essays/11/003.jpeg>
- [163]
+ [156]
 File: pics/essays/11/004.jpeg Graphic file (type bmp)
 <pics/essays/11/004.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [164]
-[165]
+ [157]
+[158]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [166]
+ [159]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [167]
+ [160]
 File: pics/essays/11/007.jpeg Graphic file (type bmp)
 <pics/essays/11/007.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [168]
-[169]
+ [161]
+[162]
 File: pics/essays/11/008.jpeg Graphic file (type bmp)
 <pics/essays/11/008.jpeg>
 File: pics/essays/11/009.jpeg Graphic file (type bmp)
@@ -2506,64 +2474,54 @@ File: pics/essays/11/009.jpeg Graphic file (type bmp)
 
 Underfull \vbox (badness 2495) has occurred while \output is active []
 
- [170])
-(./chapters/wu/11.tex [171]
+ [163])
+(./chapters/wu/11.tex [164]
 File: pics/essays/11/001.jpeg Graphic file (type bmp)
 <pics/essays/11/001.jpeg>
- [172
+ [165
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [173]
+ [166]
 File: pics/essays/11/002.jpeg Graphic file (type bmp)
 <pics/essays/11/002.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [174]
-Underfull \vbox (badness 1629) has occurred while \output is active []
-
- [175]
+ [167]
+[168]
 File: pics/essays/11/003.jpeg Graphic file (type bmp)
 <pics/essays/11/003.jpeg>
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [176]
-[177]
+ [169]
 File: pics/essays/11/004.jpeg Graphic file (type bmp)
 <pics/essays/11/004.jpeg>
- [178]
+ [170]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [179]
+ [171]
 File: pics/essays/11/007.jpeg Graphic file (type bmp)
 <pics/essays/11/007.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [180]
-Underfull \vbox (badness 1354) has occurred while \output is active []
+ [172]
+Underfull \vbox (badness 1983) has occurred while \output is active []
 
- [181]
+ [173]
 File: pics/essays/11/008.jpeg Graphic file (type bmp)
 <pics/essays/11/008.jpeg>
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [182]
 File: pics/essays/11/009.jpeg Graphic file (type bmp)
 <pics/essays/11/009.jpeg>
 
-[183])) (./chapters/12.tex (./chapters/zh/12.tex [184]
+[174])) (./chapters/12.tex (./chapters/zh/12.tex [175]
 Chapter 12.
 File: pics/essays/12/001.jpeg Graphic file (type bmp)
 <pics/essays/12/001.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [185
+ [176
 
 ]
 File: pics/essays/12/002.jpeg Graphic file (type bmp)
@@ -2571,7 +2529,7 @@ File: pics/essays/12/002.jpeg Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [186]
+ [177]
 File: pics/essays/12/003.jpeg Graphic file (type bmp)
 <pics/essays/12/003.jpeg>
 File: pics/essays/12/004.jpeg Graphic file (type bmp)
@@ -2579,179 +2537,217 @@ File: pics/essays/12/004.jpeg Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [187]
+ [178]
 File: pics/essays/12/005.jpeg Graphic file (type bmp)
 <pics/essays/12/005.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [188]
+ [179]
 File: pics/essays/12/006.jpeg Graphic file (type bmp)
 <pics/essays/12/006.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [189]
+ [180]
 File: pics/essays/12/007.jpeg Graphic file (type bmp)
 <pics/essays/12/007.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [190]
+ [181]
 File: pics/essays/12/008.jpeg Graphic file (type bmp)
 <pics/essays/12/008.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [191]
+ [182]
 File: pics/essays/12/009.jpeg Graphic file (type bmp)
 <pics/essays/12/009.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [192]
+ [183]
 File: pics/essays/12/010.jpeg Graphic file (type bmp)
 <pics/essays/12/010.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [193]
+ [184]
 File: pics/essays/12/011.jpeg Graphic file (type bmp)
 <pics/essays/12/011.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [194]
+ [185]
 File: pics/essays/12/012.jpeg Graphic file (type bmp)
 <pics/essays/12/012.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [195]
+ [186]
 File: pics/essays/12/013.jpeg Graphic file (type bmp)
 <pics/essays/12/013.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [196]
+ [187]
 File: pics/essays/12/014.jpeg Graphic file (type bmp)
 <pics/essays/12/014.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [197])
-(./chapters/wu/12.tex [198]
+ [188])
+(./chapters/wu/12.tex [189]
 File: pics/essays/12/001.jpeg Graphic file (type bmp)
 <pics/essays/12/001.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [199
+ [190
 
 ]
 File: pics/essays/12/002.jpeg Graphic file (type bmp)
 <pics/essays/12/002.jpeg>
 
-Underfull \vbox (badness 1509) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [200]
-Missing character: There is no ʌ (U+028C) in font [lmroman10-regular]:mapping=t
-ex-text;!
-Missing character: There is no ɔ (U+0254) in font [lmroman10-regular]:mapping=t
-ex-text;!
+ [191]
+Missing character: There is no ʌ (U+028C) in font [lmroman9-regular]:mapping=te
+x-text;!
+Missing character: There is no ɔ (U+0254) in font [lmroman9-regular]:mapping=te
+x-text;!
 File: pics/essays/12/003.jpeg Graphic file (type bmp)
 <pics/essays/12/003.jpeg>
-[201]
-File: pics/essays/12/004.jpeg Graphic file (type bmp)
-<pics/essays/12/004.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [202]
-Underfull \vbox (badness 1622) has occurred while \output is active []
+ [192]
+File: pics/essays/12/004.jpeg Graphic file (type bmp)
+<pics/essays/12/004.jpeg>
 
- [203]
+[193]
 File: pics/essays/12/005.jpeg Graphic file (type bmp)
 <pics/essays/12/005.jpeg>
 File: pics/essays/12/006.jpeg Graphic file (type bmp)
 <pics/essays/12/006.jpeg>
 
-[204]
-Underfull \vbox (badness 1655) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [205]
+ [194]
 File: pics/essays/12/007.jpeg Graphic file (type bmp)
 <pics/essays/12/007.jpeg>
 
-[206]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [195]
 File: pics/essays/12/008.jpeg Graphic file (type bmp)
 <pics/essays/12/008.jpeg>
 
+Missing character: There is no ◇ (U+25C7) in font [lmroman9-regular]:mapping=te
+x-text;!
+Missing character: There is no ◆ (U+25C6) in font [lmroman9-regular]:mapping=te
+x-text;!
+Missing character: There is no ◇ (U+25C7) in font [lmroman9-regular]:mapping=te
+x-text;!
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [207]
-Missing character: There is no ◇ (U+25C7) in font [lmroman10-regular]:mapping=t
-ex-text;!
-Missing character: There is no ◆ (U+25C6) in font [lmroman10-regular]:mapping=t
-ex-text;!
-Missing character: There is no ◇ (U+25C7) in font [lmroman10-regular]:mapping=t
-ex-text;!
-
-Underfull \vbox (badness 1616) has occurred while \output is active []
-
- [208]
+ [196]
 File: pics/essays/12/009.jpeg Graphic file (type bmp)
 <pics/essays/12/009.jpeg>
 
-Underfull \vbox (badness 1112) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [209]
+ [197]
 File: pics/essays/12/010.jpeg Graphic file (type bmp)
 <pics/essays/12/010.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [210]
-Underfull \vbox (badness 1655) has occurred while \output is active []
-
- [211]
+ [198]
 File: pics/essays/12/011.jpeg Graphic file (type bmp)
 <pics/essays/12/011.jpeg>
 
-[212]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [199]
 File: pics/essays/12/012.jpeg Graphic file (type bmp)
 <pics/essays/12/012.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [213]
-Underfull \vbox (badness 1661) has occurred while \output is active []
-
- [214]
+ [200]
 File: pics/essays/12/013.jpeg Graphic file (type bmp)
 <pics/essays/12/013.jpeg>
 
-Missing character: There is no ◇ (U+25C7) in font [lmroman10-regular]:mapping=t
-ex-text;!
-Missing character: There is no ◆ (U+25C6) in font [lmroman10-regular]:mapping=t
-ex-text;!
-Missing character: There is no ◇ (U+25C7) in font [lmroman10-regular]:mapping=t
-ex-text;!
-[215]
+Missing character: There is no ◇ (U+25C7) in font [lmroman9-regular]:mapping=te
+x-text;!
+Missing character: There is no ◆ (U+25C6) in font [lmroman9-regular]:mapping=te
+x-text;!
+Missing character: There is no ◇ (U+25C7) in font [lmroman9-regular]:mapping=te
+x-text;!
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [201]
 File: pics/essays/12/014.jpeg Graphic file (type bmp)
 <pics/essays/12/014.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [216]))
-(./chapters/13.tex (./chapters/zh/13.tex [217]
+ [202]))
+(./chapters/13.tex (./chapters/zh/13.tex [203]
 Chapter 13.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [218
+ [204
 
 ]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [205]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [206]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [207]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [208]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [209]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [210]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [211]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [212]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [213]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [214]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [215]
+File: pics/essays/13/001.jpeg Graphic file (type bmp)
+<pics/essays/13/001.jpeg>
+
+[216]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [217]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [218]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [219]
@@ -2775,20 +2771,19 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [225]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [226]
+ [226])
+(./chapters/wu/13.tex [227]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [227]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [228
 
- [228]
+]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [229]
-File: pics/essays/13/001.jpeg Graphic file (type bmp)
-<pics/essays/13/001.jpeg>
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[230]
+ [230]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [231]
@@ -2818,22 +2813,23 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [239]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [240])
-(./chapters/wu/13.tex [241]
+ [240]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [242
+ [241]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-]
+ [242]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [243]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [244]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+File: pics/essays/13/001.jpeg Graphic file (type bmp)
+<pics/essays/13/001.jpeg>
 
- [245]
+[245]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [246]
@@ -2867,9 +2863,6 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [256]
-File: pics/essays/13/001.jpeg Graphic file (type bmp)
-<pics/essays/13/001.jpeg>
-
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [257]
@@ -2878,13 +2871,15 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [258]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [259]
+ [259]))
+(./chapters/14.tex (./chapters/zh/14.tex [260]
+Chapter 14.
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [260]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [261
 
- [261]
+]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [262]
@@ -2914,15 +2909,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [270]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [271]))
-(./chapters/14.tex (./chapters/zh/14.tex [272]
-Chapter 14.
-
+ [271]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [273
+ [272]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-]
+ [273]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [274]
@@ -3144,13 +3137,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [346]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [347]
+ [347])
+(./chapters/wu/14.tex [348]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [348]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [349
 
- [349]
+]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [350]
@@ -3180,13 +3173,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [358]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [359])
-(./chapters/wu/14.tex [360]
+ [359]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [361
+ [360]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-]
+ [361]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [362]
@@ -3291,13 +3284,15 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [395]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [396]
+ [396]))
+(./chapters/15.tex (./chapters/zh/15.tex [397]
+Chapter 15.
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [397]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [398
 
- [398]
+]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [399]
@@ -3306,13 +3301,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [400]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [401]
+ [401])
+(./chapters/wu/15.tex [402]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [402]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [403
 
- [403]
+]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [404]
@@ -3324,146 +3319,114 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [406]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [407]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [408]))
-(./chapters/15.tex (./chapters/zh/15.tex [409]
-Chapter 15.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [410
-
-]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [411]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [412]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [413])
-(./chapters/wu/15.tex [414]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [415
-
-]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [416]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [417]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [418]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [419]))
-(./chapters/16.tex (./chapters/zh/16.tex [420]
+ [407]))
+(./chapters/16.tex (./chapters/zh/16.tex [408]
 Chapter 16.
 File: pics/essays/16/001.jpeg Graphic file (type bmp)
 <pics/essays/16/001.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [421
+ [409
 
 ]
 File: pics/essays/16/002.jpeg Graphic file (type bmp)
 <pics/essays/16/002.jpeg>
 
-[422]
+[410]
 File: pics/essays/16/003.jpeg Graphic file (type bmp)
 <pics/essays/16/003.jpeg>
 
 Underfull \vbox (badness 1708) has occurred while \output is active []
 
- [423]
-[424]
+ [411]
+[412]
 File: pics/essays/16/004.jpeg Graphic file (type bmp)
 <pics/essays/16/004.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [425]
+ [413]
 File: pics/essays/16/005.jpeg Graphic file (type bmp)
 <pics/essays/16/005.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [426]
-[427]
+ [414]
+[415]
 File: pics/essays/16/006.jpeg Graphic file (type bmp)
 <pics/essays/16/006.jpeg>
-) (./chapters/wu/16.tex [428]
+) (./chapters/wu/16.tex [416]
 File: pics/essays/16/001.jpeg Graphic file (type bmp)
 <pics/essays/16/001.jpeg>
+ [417
+
+]
+File: pics/essays/16/002.jpeg Graphic file (type bmp)
+<pics/essays/16/002.jpeg>
+File: pics/essays/16/003.jpeg Graphic file (type bmp)
+<pics/essays/16/003.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [429
-
-]
-Underfull \vbox (badness 2884) has occurred while \output is active []
-
- [430]
-File: pics/essays/16/002.jpeg Graphic file (type bmp)
-<pics/essays/16/002.jpeg>
-
-[431]
-File: pics/essays/16/003.jpeg Graphic file (type bmp)
-<pics/essays/16/003.jpeg>
- [432]
+ [418]
+[419]
 File: pics/essays/16/004.jpeg Graphic file (type bmp)
 <pics/essays/16/004.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [433]
+ [420]
 File: pics/essays/16/005.jpeg Graphic file (type bmp)
 <pics/essays/16/005.jpeg>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [434]
-Underfull \vbox (badness 1655) has occurred while \output is active []
+ [421]
+Underfull \vbox (badness 1661) has occurred while \output is active []
 
- [435]
+ [422]
 File: pics/essays/16/006.jpeg Graphic file (type bmp)
 <pics/essays/16/006.jpeg>
 ))
-(./chapters/17.tex (./chapters/zh/17.tex [436]
+(./chapters/17.tex (./chapters/zh/17.tex [423]
 Chapter 17.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [437
+ [424
 
 ])
-(./chapters/wu/17.tex [438]
+(./chapters/wu/17.tex [425]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [439
+ [426
 
 ]))
-(./chapters/18.tex (./chapters/zh/18.tex [440]
+(./chapters/18.tex (./chapters/zh/18.tex [427]
 Chapter 18.
 File: pics/essays/18/001.jpeg Graphic file (type bmp)
 <pics/essays/18/001.jpeg>
-[441
+[428
 
-]) (./chapters/wu/18.tex [442]
+]) (./chapters/wu/18.tex [429]
 File: pics/essays/18/001.jpeg Graphic file (type bmp)
 <pics/essays/18/001.jpeg>
- [443
+ [430
+
+])) (./chapters/poems.tex
+(./chapters/zh/poems.tex [431]
+Chapter 19.
+) (./chapters/wu/poems.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [432
 
 ]))
 No file goetsuese-essays.ind.
-[444] [445] [446] [447] (out/goetsuese-essays.aux)
+[433
+
+] [434] [435] [436] (out/goetsuese-essays.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2022/08/05>
@@ -3474,12 +3437,12 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 34406 strings out of 468168
- 881196 string characters out of 5432815
- 1872257 words of memory out of 5000000
- 62330 multiletter control sequences out of 15000+600000
- 644682 words of font info for 164 fonts, out of 8000000 for 9000
+ 34808 strings out of 468168
+ 907379 string characters out of 5432815
+ 1834000 words of memory out of 5000000
+ 62724 multiletter control sequences out of 15000+600000
+ 644690 words of font info for 165 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 121i,17n,125p,12232b,935s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 121i,17n,125p,12253b,939s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on out/goetsuese-essays.pdf (447 pages).
+Output written on out/goetsuese-essays.pdf (436 pages).

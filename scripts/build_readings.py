@@ -182,7 +182,7 @@ LOOKED_UP = {
     "滙": ["khua", "wei"],  # variant of 匯; SH 滙 IPA ɦuᴇ; DINISHING 匯 khua / wei
     "敍": ["zi"],           # variant of 敘; DINISHING 敘 zi; SH 敘 IPA ʑy
     "鵞": ["ngou", "ngu"],  # variant of 鵝; DINISHING 鵝 ngou; Wiktionary 鵝 ⁶ngu (Shanghai)
-    "搿": ["geq"],          # Wiktionary 搿個 ⁸geq-geq (Shanghai); SH IPA gəʔ
+    "搿": ["gheq"],         # house spelling, same as 箇/個; Wiktionary writes geq; SH IPA gəʔ
     "嗰": ["goq"],          # Ningbo IPA ɡoʔ; printed in essay 14 as 嗰啤酒公司
     "厦": ["gho"],          # simplified 廈; SH 廈 IPA ɦo; existing 廈 reading gho
     "拉": ["la", "laq"],    # Wiktionary 拉 ¹la; SH IPA lᴀ; 伊拉 uses laq
