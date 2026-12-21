@@ -13,7 +13,7 @@ IMAGE_ESSAYS = {3, 4, 6, 12, 14}
 
 
 def main() -> int:
-    for n in range(1, 19):
+    for n in range(1, 20):
         ocr_dir = OCR_DIR / f"{n:02d}"
         if not ocr_dir.exists():
             continue

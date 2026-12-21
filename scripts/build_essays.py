@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 from pathlib import Path
@@ -38,6 +39,7 @@ VISUAL_FIGURES = {
     (13, 1),
     (16, 1), (16, 2), (16, 3), (16, 4), (16, 5), (16, 6),
     (18, 1),
+    (19, 1), (19, 2), (19, 3), (19, 4),
 }
 # Translated poems recovered from visual figures. Kept in the poems appendix,
 # and omitted from the essay chapter that shows the image.
@@ -160,11 +162,29 @@ STACK_SPLIT = {
 }
 
 
+HANGUL_RE = re.compile(r"[\uac00-\ud7a3]+")
+LATIN_RUN_RE = re.compile(r"[A-Za-z]{8,}")
+RUBY_RE = re.compile(r"\\ruby\{[^{}]*\}\{[^{}]*\}")
+
+
 def escape_latex(text: str) -> str:
     text = text.replace("⋯", "……").replace("∅", "Ø")
     for old, new in LATEX_ESCAPE:
         text = text.replace(old, new)
-    return text
+    return HANGUL_RE.sub(lambda m: r"{\koreanfont " + m.group(0) + "}", text)
+
+
+def break_latin_runs(text: str) -> str:
+    def repl(match: re.Match[str]) -> str:
+        raw = match.group(0)
+        return r"\allowbreak{}".join(raw[i : i + 4] for i in range(0, len(raw), 4))
+
+    return LATIN_RUN_RE.sub(repl, text)
+
+
+def break_table_runs(text: str) -> str:
+    text = break_latin_runs(text)
+    return RUBY_RE.sub(lambda m: m.group(0) + r"\allowbreak{}", text)
 
 
 def lookup_siauzy(token: str) -> str | None:
@@ -212,6 +232,30 @@ def _keep_dot(raw: str, i: int) -> bool:
     return False
 
 
+def _split_glue(tokens: list[str]) -> list[str]:
+    out: list[str] = []
+    for tok in tokens:
+        if tok == "\n" or tok in PUNCT_CHARS:
+            out.append(tok)
+            continue
+        buf = ""
+        for ch in tok:
+            if ch in GLUE_PUNCT:
+                if buf:
+                    out.append(buf)
+                    buf = ""
+                out.append(ch)
+            else:
+                buf += ch
+        if buf:
+            out.append(buf)
+    return out
+
+
+def tokenize_han_wu(text: str) -> list[str]:
+    return _split_glue(tokenize(text))
+
+
 def tokenize_wu(text: str) -> list[str]:
     tokens: list[str] = []
     for raw in text.replace("\n", " \n ").split():
@@ -226,7 +270,7 @@ def tokenize_wu(text: str) -> list[str]:
             if ch == "." and _keep_dot(raw, i):
                 buf += ch
                 continue
-            if ch in PUNCT_MAP or ch in "，。？！：；、（）「」『』《》":
+            if ch in PUNCT_CHARS:
                 if buf:
                     tokens.append(buf)
                     buf = ""
@@ -248,7 +292,100 @@ def _latin_neighbour(tokens: list[str], i: int) -> bool:
     return latin(prev) or latin(nxt)
 
 
-def segment_wu(tokens: list[str], function: set[str], content: dict[str, str], max_len: int):
+# English words that are also 播音體 function syllables.
+ENGLISH_AMBIGUOUS = {"a", "to"}
+PHONETIC_LATIN_ESSAYS = {4}
+# Grammar charts glue ＋ to markers; citations glue ］ to dialect labels.
+GLUE_PUNCT = set("＋+［］[]")
+PUNCT_CHARS = set(PUNCT) | set(PUNCT_MAP) | GLUE_PUNCT | set("，。？！：；、（）「」『』《》")
+
+
+def _plain_latin(tok: str) -> bool:
+    return bool(re.fullmatch(r"[A-Za-z]+", tok))
+
+
+def _particle_syllables(function: set[str]) -> set[str]:
+    return {syll for phrase in function for syll in phrase.split()}
+
+
+def _function_phrase_at(
+    tokens: list[str], i: int, function: set[str], max_len: int
+) -> tuple[int, str] | None:
+    """Longest function phrase starting at i, including fused stacks such as iqhu."""
+    limit = min(max_len, len(tokens) - i)
+    for n in range(limit, 0, -1):
+        span = tokens[i : i + n]
+        if any(
+            t == "\n" or t in PUNCT_CHARS or not _plain_latin(t) for t in span
+        ):
+            continue
+        key = " ".join(strip_tone(t) for t in span)
+        if key in function:
+            return n, key
+        if n == 1:
+            parts = split_roman(span[0])
+            if parts:
+                fused = " ".join(parts)
+                if fused in function:
+                    return 1, fused
+    return None
+
+
+def _english_ambiguous_keep(
+    tokens: list[str], i: int, n: int, key: str, function: set[str]
+) -> bool:
+    """Keep English 'a' / 'to' when they sit inside an English run."""
+    sylls = key.split()
+    if not sylls or any(s not in ENGLISH_AMBIGUOUS for s in sylls):
+        return False
+    particles = _particle_syllables(function)
+
+    def english_neighbour(tok: str) -> bool:
+        if not tok or tok == "\n" or tok in PUNCT_CHARS:
+            return False
+        if re.search(r"[A-Z]", tok):
+            return True
+        if not re.search(r"[A-Za-z]", tok):
+            return False
+        return strip_tone(tok) not in particles
+
+    prev = tokens[i - 1] if i else ""
+    nxt = tokens[i + n] if i + n < len(tokens) else ""
+    return english_neighbour(prev) or english_neighbour(nxt)
+
+
+def function_phrase_latex(key: str, missing: list[str]) -> tuple[str, str]:
+    """Render a 播音體 function phrase. eli has no Siauzy glyph and stays Latin."""
+    parts: list[str] = []
+    saw_glyph = False
+    for tok in key.split():
+        if strip_tone(tok) == "eli":
+            if parts and not parts[-1].endswith(" "):
+                parts.append(" ")
+            parts.append("eli")
+            continue
+        glyph = lookup_siauzy(tok)
+        if glyph:
+            if parts and parts[-1] == "eli":
+                parts.append(" ")
+            parts.append(glyph)
+            saw_glyph = True
+        else:
+            missing.append(tok)
+            parts.append(escape_latex(tok))
+    body = "".join(parts)
+    if not saw_glyph:
+        return body, "latin"
+    return body, "function"
+
+
+def segment_wu(
+    tokens: list[str],
+    function: set[str],
+    content: dict[str, str],
+    max_len: int,
+    keep_phonetic_latin: bool = False,
+):
     out = []
     i = 0
     while i < len(tokens):
@@ -257,7 +394,7 @@ def segment_wu(tokens: list[str], function: set[str], content: dict[str, str], m
             out.append(("break", "\n", ""))
             i += 1
             continue
-        if tok in PUNCT_MAP or tok in "，。？！：；、（）「」『』《》":
+        if tok in PUNCT_CHARS:
             out.append(("punct", PUNCT_MAP.get(tok, tok), ""))
             i += 1
             continue
@@ -271,18 +408,27 @@ def segment_wu(tokens: list[str], function: set[str], content: dict[str, str], m
             i += 1
             continue
         # English words such as "to" and "a" are also Wu function syllables.
-        # Inside a Latin span, keep them as Latin.
+        # Inside a Latin span, keep them as Latin. Known 播音體 particles and
+        # stacks stay eligible for Siauzy even when the next token is Latin.
         if re.fullmatch(r"[A-Za-z]+", tok) and _latin_neighbour(tokens, i):
-            out.append(("latin", tok, ""))
-            i += 1
-            continue
+            phrase = None if keep_phonetic_latin else _function_phrase_at(
+                tokens, i, function, max_len
+            )
+            if not phrase or _english_ambiguous_keep(
+                tokens, i, phrase[0], phrase[1], function
+            ):
+                out.append(("latin", tok, ""))
+                i += 1
+                continue
         matched = False
         for n in range(min(max_len, len(tokens) - i), 0, -1):
             span = tokens[i : i + n]
-            if any(t == "\n" or t in PUNCT_MAP or t in "，。？！：；、（）「」『』《》" for t in span):
+            if any(t == "\n" or t in PUNCT_CHARS for t in span):
                 continue
             key = " ".join(strip_tone(t) for t in span)
-            if key in function:
+            if key in function and not (
+                keep_phonetic_latin and all(_plain_latin(t) for t in span)
+            ):
                 out.append(("function", key, key))
                 i += n
                 matched = True
@@ -297,6 +443,8 @@ def segment_wu(tokens: list[str], function: set[str], content: dict[str, str], m
         key = strip_tone(tok)
         if key == "m":
             out.append(("unknown", "m", "m"))
+        elif keep_phonetic_latin and re.fullmatch(r"[A-Za-z]+", tok):
+            out.append(("latin", tok, ""))
         elif key in function or key == "zy":
             out.append(("function", key, key))
         elif re.fullmatch(r"[A-Za-z]+", tok):
@@ -329,16 +477,20 @@ def aligned_mixed_latex(
     readings: dict,
     register: str,
     function: set[str],
+    essay_n: int = 0,
 ) -> tuple[str, list[str]] | None:
     """Render mixed script from sidecar hanzi aligned to citation ngven."""
     missing: list[str] = []
-    han_toks = tokenize(han)
-    wu_toks = tokenize(wu)
+    han_toks = tokenize_han_wu(han)
+    wu_toks = tokenize_han_wu(wu)
     if not han_toks or not wu_toks:
         return None
     paragraphs: list[str] = []
     current: list[str] = []
     wi = 0
+    hi = 0
+    max_len = max((len(key.split()) for key in function), default=1)
+    keep_phonetic_latin = essay_n in PHONETIC_LATIN_ESSAYS
 
     def flush_para() -> None:
         if current:
@@ -348,29 +500,71 @@ def aligned_mixed_latex(
     def add_piece(piece: str, kind: str) -> None:
         if current and kind != "punct":
             prev = current[-1]
-            if not prev.endswith(("，", "。", "？", "！", "：", "；", "、", "（", "《", "「", "『", "【")):
+            if not prev.endswith(("，", "。", "？", "！", "：", "；", "、", "（", "《", "「", "『", "【", "＋", "+", "［", "[")):
                 current.append(" ")
         current.append(piece)
 
-    for tok in han_toks:
+    def consume_latin_wu(tok: str) -> None:
+        nonlocal wi
+        if wi < len(wu_toks) and wu_toks[wi].strip(".,;:") == tok.strip(".,;:"):
+            wi += 1
+        elif wi < len(wu_toks) and re.search(r"[A-Za-z]", wu_toks[wi]):
+            wi += 1
+
+    while hi < len(han_toks):
+        tok = han_toks[hi]
         if tok == "\n":
             flush_para()
             while wi < len(wu_toks) and wu_toks[wi] == "\n":
                 wi += 1
+            hi += 1
             continue
-        if tok in PUNCT or tok in PUNCT_MAP:
+        if tok in PUNCT_CHARS:
             add_piece(escape_latex(PUNCT_MAP.get(tok, tok)), "punct")
-            if wi < len(wu_toks) and (wu_toks[wi] in PUNCT or wu_toks[wi] in PUNCT_MAP):
+            if wi < len(wu_toks) and wu_toks[wi] in PUNCT_CHARS:
                 wi += 1
+            hi += 1
             continue
-        # Latin reference titles keep English "to" and "a"; those strings are
-        # also Wu function syllables and must not become Siauzy here.
+        # Convert 播音體 markers before treating leftover Latin as English.
+        # Essay 04 keeps rhyme labels such as iq（亦） and eq 出 as written.
         if not any(HAN_RE.match(ch) for ch in tok) and re.search(r"[A-Za-z]", tok):
+            phrase = None if keep_phonetic_latin else _function_phrase_at(
+                han_toks, hi, function, max_len
+            )
+            if phrase and not _english_ambiguous_keep(
+                han_toks, hi, phrase[0], phrase[1], function
+            ):
+                n, key = phrase
+                sylls = key.split()
+                taken: list[str] = []
+                if (
+                    wi < len(wu_toks)
+                    and wu_toks[wi] not in PUNCT_CHARS
+                    and wu_toks[wi] != "\n"
+                    and split_roman(wu_toks[wi]) == sylls
+                ):
+                    taken.append(wu_toks[wi])
+                    wi += 1
+                else:
+                    while wi < len(wu_toks) and len(taken) < len(sylls):
+                        if wu_toks[wi] == "\n" or wu_toks[wi] in PUNCT_CHARS:
+                            break
+                        taken.append(wu_toks[wi])
+                        wi += 1
+                taken_key = " ".join(strip_tone(t) for t in taken)
+                if taken_key != key and not (
+                    len(taken) == 1 and split_roman(taken[0]) == sylls
+                ):
+                    return None
+                piece, kind = function_phrase_latex(key, missing)
+                add_piece(piece, kind)
+                hi += n
+                continue
+            # Latin reference titles keep English "to" and "a"; those strings are
+            # also Wu function syllables and must not become Siauzy here.
             add_piece(escape_latex(tok), "latin")
-            if wi < len(wu_toks) and wu_toks[wi].strip(".,;:") == tok.strip(".,;:"):
-                wi += 1
-            elif wi < len(wu_toks) and re.search(r"[A-Za-z]", wu_toks[wi]):
-                wi += 1
+            consume_latin_wu(tok)
+            hi += 1
             continue
         ng = word_to_ngven(tok, readings, register)
         han_chars = [ch for ch in tok if HAN_RE.match(ch)]
@@ -380,13 +574,14 @@ def aligned_mixed_latex(
                 add_piece("m", "latin")
                 if wi < len(wu_toks) and wu_toks[wi] == "m":
                     wi += 1
+                hi += 1
                 continue
             return None
         expected = ng.split() if ng else []
         need = len(expected) if expected else len(han_chars)
-        taken: list[str] = []
+        taken = []
         while wi < len(wu_toks) and len(taken) < need:
-            if wu_toks[wi] == "\n" or wu_toks[wi] in PUNCT or wu_toks[wi] in PUNCT_MAP:
+            if wu_toks[wi] == "\n" or wu_toks[wi] in PUNCT_CHARS:
                 break
             taken.append(wu_toks[wi])
             wi += 1
@@ -413,18 +608,27 @@ def aligned_mixed_latex(
             add_piece(escape_latex(tok), "latin")
         else:
             add_piece(wu_content_latex(" ".join(sylls), tok, missing), "content")
+        hi += 1
     flush_para()
-    if wi < len(wu_toks) and any(t not in PUNCT and t != "\n" for t in wu_toks[wi:]):
+    if wi < len(wu_toks) and any(t not in PUNCT_CHARS and t != "\n" for t in wu_toks[wi:]):
         return None
     body = "\n\n".join(paragraphs)
     return body, missing
 
 
-def wu_to_mixed_latex(text: str, function: set[str], content: dict[str, str], max_len: int) -> tuple[str, list[str]]:
+def wu_to_mixed_latex(
+    text: str,
+    function: set[str],
+    content: dict[str, str],
+    max_len: int,
+    keep_phonetic_latin: bool = False,
+) -> tuple[str, list[str]]:
     missing: list[str] = []
     unknown: list[str] = []
     tokens = tokenize_wu(text)
-    segmented = segment_wu(tokens, function, content, max_len)
+    segmented = segment_wu(
+        tokens, function, content, max_len, keep_phonetic_latin=keep_phonetic_latin
+    )
     paragraphs: list[str] = []
     current: list[str] = []
 
@@ -459,7 +663,7 @@ def wu_to_mixed_latex(text: str, function: set[str], content: dict[str, str], ma
                 piece = escape_latex(surface)
         if current and kind != "punct":
             prev = current[-1]
-            if not prev.endswith(("，", "。", "？", "！", "：", "；", "、", "（", "《", "「", "『")):
+            if not prev.endswith(("，", "。", "？", "！", "：", "；", "、", "（", "《", "「", "『", "＋", "+", "［", "[")):
                 current.append(" ")
         current.append(piece)
     flush_para()
@@ -583,7 +787,13 @@ class Annotator:
 
 def figure_path(n: int, index: int) -> str | None:
     folder = PICS / f"{n:02d}"
-    matches = list(folder.glob(f"{index:03d}.*")) if folder.exists() else []
+    if not folder.exists():
+        return None
+    for suffix in (".pdf", ".png", ".jpeg", ".jpg", ".webp", ".svg"):
+        candidate = folder / f"{index:03d}{suffix}"
+        if candidate.exists():
+            return f"pics/essays/{n:02d}/{candidate.name}"
+    matches = list(folder.glob(f"{index:03d}.*"))
     if not matches:
         return None
     return f"pics/essays/{n:02d}/{matches[0].name}"
@@ -691,9 +901,11 @@ def figure_caption_plan(
             if prev.get("type") == "para" and is_leadin_caption(prev.get("text") or ""):
                 above[i] = i - 1
                 consumed.add(i - 1)
-        if i + 1 < len(blocks) and (i + 1) not in consumed and is_after_caption(blocks, i):
-            below[i] = i + 1
-            consumed.add(i + 1)
+        if i + 1 < len(blocks) and (i + 1) not in consumed:
+            nxt = blocks[i + 1]
+            if nxt.get("type") == "caption" or is_after_caption(blocks, i):
+                below[i] = i + 1
+                consumed.add(i + 1)
     return consumed, above, below
 
 
@@ -790,6 +1002,85 @@ def zh_paragraph(body: str) -> str:
     return body.strip()
 
 
+def heading_zh(block: dict) -> str:
+    text = escape_latex((block.get("text") or "").strip())
+    if not text:
+        return ""
+    level = int(block.get("level") or 2)
+    size = r"\large" if level <= 2 else r"\normalsize"
+    return rf"\par\medskip\noindent{{\bfseries{size} {text}\par}}"
+
+
+def heading_wu(mixed: str, block: dict) -> str:
+    text = (mixed or "").strip()
+    if not text:
+        return ""
+    level = int(block.get("level") or 2)
+    size = r"\large" if level <= 2 else r"\normalsize"
+    return rf"\par\medskip\noindent{{\bfseries{size} {text}\par}}"
+
+
+def render_list_zh(block: dict) -> str:
+    env = "enumerate" if block.get("ordered") else "itemize"
+    lines = [rf"\begin{{{env}}}"]
+    for item in block.get("items") or []:
+        text = escape_latex((item.get("text") or "").strip())
+        lines.append(rf"\item {text}")
+        child = item.get("children")
+        if child:
+            lines.append(render_list_zh(child))
+    lines.append(rf"\end{{{env}}}")
+    return "\n".join(lines)
+
+
+def render_list_wu(block: dict, trans_list: dict | None, mixed_fn) -> tuple[str, list[str]]:
+    env = "enumerate" if block.get("ordered") else "itemize"
+    lines = [rf"\begin{{{env}}}"]
+    missing: list[str] = []
+    trans_items = (trans_list or {}).get("items") or []
+    for i, item in enumerate(block.get("items") or []):
+        tr = trans_items[i] if i < len(trans_items) else {}
+        mixed, miss = mixed_fn(tr if tr.get("wu") or tr.get("han") else {"han": item.get("text") or ""})
+        missing.extend(miss)
+        body = mixed or escape_latex((item.get("text") or "").strip())
+        lines.append(rf"\item {body}")
+        child = item.get("children")
+        if child:
+            child_tr = tr.get("children") if isinstance(tr, dict) else None
+            nested, nested_miss = render_list_wu(child, child_tr, mixed_fn)
+            missing.extend(nested_miss)
+            lines.append(nested)
+    lines.append(rf"\end{{{env}}}")
+    return "\n".join(lines), missing
+
+
+def translated_table(source_table: dict, trans_table: dict | None) -> dict:
+    if not trans_table:
+        return source_table
+    headers = []
+    src_headers = source_table.get("headers") or []
+    tr_headers = trans_table.get("headers") or []
+    for i, header in enumerate(src_headers):
+        cell = tr_headers[i] if i < len(tr_headers) else header
+        headers.append(cell)
+    rows = []
+    src_rows = source_table.get("rows") or []
+    tr_rows = trans_table.get("rows") or []
+    for r, row in enumerate(src_rows):
+        tr_row = tr_rows[r] if r < len(tr_rows) else []
+        out_row = []
+        for c, cell in enumerate(row):
+            out_row.append(tr_row[c] if c < len(tr_row) else cell)
+        rows.append(out_row)
+    return {"headers": headers, "rows": rows, "caption": source_table.get("caption") or ""}
+
+
+def cell_plain(cell) -> str:
+    if isinstance(cell, dict):
+        return str(cell.get("han") or cell.get("text") or "")
+    return str(cell or "")
+
+
 def siauzy_or_annotate(cell: str, annotator: Annotator, register: str) -> str:
     raw = (cell or "").strip()
     if not raw:
@@ -804,41 +1095,65 @@ def table_needs_longtable(table: dict) -> bool:
     headers = table.get("headers") or []
     rows = table.get("rows") or []
     cols = max(len(headers), max((len(r) for r in rows), default=0), 1)
-    chars = sum(len(str(c)) for row in rows for c in row)
-    return len(rows) > 12 or cols >= 6 or chars > 900
+    chars = sum(len(cell_plain(c)) for row in rows for c in row)
+    return len(rows) > 8 or cols >= 5 or chars > 400
 
 
 def render_table(table: dict, cell_fn) -> str:
-    headers = [str(h) for h in (table.get("headers") or [])]
+    headers = list(table.get("headers") or [])
     rows = table.get("rows") or []
     cols = max(len(headers), max((len(r) for r in rows), default=0), 1)
+    chars = sum(len(cell_plain(c)) for row in rows for c in row)
     use_long = table_needs_longtable(table)
+    if cols >= 5:
+        size = r"\scriptsize"
+    elif chars > 400:
+        size = r"\footnotesize"
+    else:
+        size = r"\small"
+    def render_cell(cell) -> str:
+        return break_table_runs(cell_fn(cell))
+    ruby_setup = [
+        r"\renewcommand{\rubyfont}{\fontsize{5.0}{5.6}\selectfont}",
+        r"\renewcommand{\ruby}[2]{\origRuby{#1}{{\rubyfont #2}}}",
+        r"\setlength{\extrarowheight}{1.6pt}",
+        r"\emergencystretch=1.5em",
+    ]
     if use_long:
         width = rf"\dimexpr 0.98\linewidth/{cols}-2\tabcolsep\relax"
         spec = " ".join([rf">{{\raggedright\arraybackslash}}p{{{width}}}"] * cols)
         env_begin = rf"\begin{{longtable}}{{{spec}}}"
         env_end = r"\end{longtable}"
-        open_bits = [r"\small", env_begin, r"\hline"]
-        close_bits = [r"\hline", env_end]
+        open_bits = [
+            r"\begingroup",
+            size,
+            *ruby_setup,
+            r"\setlength{\tabcolsep}{2.2pt}",
+            env_begin,
+            r"\hline",
+        ]
+        close_bits = [r"\hline", env_end, r"\endgroup"]
     else:
-        spec = " ".join(["X"] * cols)
+        spec = " ".join([r">{\raggedright\arraybackslash}X"] * cols)
         open_bits = [
             r"\begin{center}",
-            r"\small",
+            r"\begingroup",
+            size,
+            *ruby_setup,
             rf"\begin{{tabularx}}{{\linewidth}}{{{spec}}}",
             r"\hline",
         ]
-        close_bits = [r"\hline", r"\end{tabularx}", r"\end{center}"]
+        close_bits = [r"\hline", r"\end{tabularx}", r"\endgroup", r"\end{center}"]
     lines = list(open_bits)
     if headers:
         padded = headers + [""] * (cols - len(headers))
-        lines.append(" & ".join(cell_fn(h) for h in padded) + r" \\")
+        lines.append(" & ".join(render_cell(h) for h in padded) + r" \\")
         lines.append(r"\hline")
         if use_long:
             lines.append(r"\endhead")
     for row in rows:
-        cells = [str(c) for c in row] + [""] * (cols - len(row))
-        lines.append(" & ".join(cell_fn(c) for c in cells) + r" \\")
+        cells = list(row) + [""] * (cols - len(row))
+        lines.append(" & ".join(render_cell(c) for c in cells) + r" \\")
     lines.extend(close_bits)
     return "\n".join(lines)
 
@@ -1058,9 +1373,21 @@ def resegment_han(han: str, words: list[str]) -> str:
             if ch.isspace():
                 i += 1
                 continue
-            if ch in punct or not HAN_RE.match(ch):
+            if ch in punct:
                 tokens.append(ch)
                 i += 1
+                continue
+            if not HAN_RE.match(ch):
+                j = i + 1
+                while (
+                    j < len(line)
+                    and not line[j].isspace()
+                    and line[j] not in punct
+                    and not HAN_RE.match(line[j])
+                ):
+                    j += 1
+                tokens.append(line[i:j])
+                i = j
                 continue
             hit = None
             for word in words:
@@ -1148,12 +1475,16 @@ def mixed_translation(
     if words and (n == 14 or han_is_char_spaced(han)):
         han = resegment_han(han, words)
     register = "colloquial" if n in COLLOQUIAL_ESSAYS else "literary"
-    aligned = aligned_mixed_latex(han, wu, readings, register, function) if han.strip() else None
+    aligned = (
+        aligned_mixed_latex(han, wu, readings, register, function, n) if han.strip() else None
+    )
     if not aligned and han != original_han and original_han.strip():
-        aligned = aligned_mixed_latex(original_han, wu, readings, register, function)
+        aligned = aligned_mixed_latex(original_han, wu, readings, register, function, n)
     if aligned:
         return aligned
-    return wu_to_mixed_latex(wu, function, content, max_len)
+    return wu_to_mixed_latex(
+        wu, function, content, max_len, keep_phonetic_latin=n in PHONETIC_LATIN_ESSAYS
+    )
 
 
 def build_chapter(
@@ -1219,9 +1550,71 @@ def build_chapter(
             n, block_tr, function, content, max_len, readings, words
         )
         missing.extend(miss)
+        if block["type"] == "heading":
+            zh_head = heading_zh(block)
+            if zh_head:
+                zh.append(zh_head)
+                zh.append("")
+            wu_head = heading_wu(mixed, block)
+            if wu_head:
+                wu.append(wu_head)
+                wu.append("")
+            elif block.get("text"):
+                wu.append(heading_wu(annotator.annotate(block.get("text") or "", register), block))
+                wu.append("")
+            continue
+        if block["type"] == "list":
+            zh.append(render_list_zh(block))
+            zh.append("")
+            wu_list, list_miss = render_list_wu(
+                block,
+                block_tr,
+                lambda tr: mixed_translation(
+                    n, tr, function, content, max_len, readings, words
+                ),
+            )
+            missing.extend(list_miss)
+            wu.append(wu_list)
+            wu.append("")
+            continue
+        if block["type"] == "table":
+            source_table = block.get("table") or {}
+            zh.append(render_table(source_table, lambda cell: escape_latex(cell_plain(cell).strip())))
+            zh.append("")
+            wu_table = translated_table(source_table, block_tr.get("table"))
+            def wu_cell(cell, _n=n):
+                if isinstance(cell, dict) and (cell.get("wu") or cell.get("han")):
+                    rendered, cell_miss = mixed_translation(
+                        _n, cell, function, content, max_len, readings, words
+                    )
+                    missing.extend(cell_miss)
+                    if rendered:
+                        return rendered
+                return siauzy_or_annotate(cell_plain(cell), annotator, register)
+            wu.append(render_table(wu_table, wu_cell))
+            wu.append("")
+            continue
+        if block["type"] == "caption":
+            text = block.get("text") or ""
+            zh_body = zh_paragraph(plain_lines(text) or escape_latex(text))
+            if zh_body:
+                zh.append(zh_body)
+                zh.append("")
+            if mixed:
+                wu.append(mixed)
+                wu.append("")
+            elif text.strip():
+                wu.append(annotator.annotate(text, register))
+                wu.append("")
+            continue
         if block["type"] == "figure":
             zh_above, wu_above = caption_pair(caption_above.get(i))
             zh_below, wu_below = caption_pair(caption_below.get(i))
+            if not zh_below:
+                alt = (block.get("alt") or "").strip()
+                if alt:
+                    zh_below = escape_latex(alt)
+                    wu_below = annotator.annotate(alt, register)
             zh_figure = render_figure_zh(n, block, zh_above, zh_below)
             if zh_figure:
                 zh.append(zh_figure)
@@ -1479,6 +1872,9 @@ def build_poems_chapter(
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Build essay chapters")
+    parser.add_argument("--only", type=int, default=0, help="Build a single essay number")
+    args = parser.parse_args()
     readings = json.loads(READINGS.read_text(encoding="utf-8"))
     annotator = Annotator(readings)
     function, content, max_len = load_lexicon()
@@ -1487,7 +1883,8 @@ def main() -> int:
     (CHAPTERS / "zh").mkdir(parents=True, exist_ok=True)
     (CHAPTERS / "wu").mkdir(parents=True, exist_ok=True)
     all_missing: list[str] = []
-    for n in range(1, 19):
+    essay_numbers = [args.only] if args.only else list(range(1, 20))
+    for n in essay_numbers:
         zh_body, wu_body, wrapper, missing = build_chapter(
             n, annotator, function, content, max_len, readings, words
         )
@@ -1499,14 +1896,15 @@ def main() -> int:
         wrap_out.write_text(wrapper, encoding="utf-8")
         all_missing.extend(f"{n:02d}:{tok}" for tok in missing)
         print(f"wrote zh/{zh_out.name} wu/{wu_out.name} {wrap_out.name}")
-    zh_body, wu_body, wrapper, missing = build_poems_chapter(
-        annotator, function, content, max_len, readings, words
-    )
-    (CHAPTERS / "zh" / "poems.tex").write_text(zh_body, encoding="utf-8")
-    (CHAPTERS / "wu" / "poems.tex").write_text(wu_body, encoding="utf-8")
-    (CHAPTERS / "poems.tex").write_text(wrapper, encoding="utf-8")
-    all_missing.extend(f"poems:{tok}" for tok in missing)
-    print("wrote zh/poems.tex wu/poems.tex poems.tex")
+    if not args.only:
+        zh_body, wu_body, wrapper, missing = build_poems_chapter(
+            annotator, function, content, max_len, readings, words
+        )
+        (CHAPTERS / "zh" / "poems.tex").write_text(zh_body, encoding="utf-8")
+        (CHAPTERS / "wu" / "poems.tex").write_text(wu_body, encoding="utf-8")
+        (CHAPTERS / "poems.tex").write_text(wrapper, encoding="utf-8")
+        all_missing.extend(f"poems:{tok}" for tok in missing)
+        print("wrote zh/poems.tex wu/poems.tex poems.tex")
     unknown = sorted({item.split(':', 1)[1] for item in all_missing})
     if annotator.missing:
         miss_chars = sorted(set(annotator.missing))

@@ -51,7 +51,17 @@
   \IfFileExists{fonts/batang.ttf}{%
     \newfontfamily{\batang}{batang}[Path = fonts/, Extension = .ttf]
     \newCJKfontfamily\koreanfont{Batang}[Path = fonts/, Extension = .ttf]%
-  }{}%
+  }{%
+    \IfFontExistsTF{AppleGothic}{%
+      \newCJKfontfamily\koreanfont{AppleGothic}%
+    }{%
+      \IfFontExistsTF{Apple SD Gothic Neo}{%
+        \newCJKfontfamily\koreanfont{Apple SD Gothic Neo}%
+      }{%
+        \newcommand{\koreanfont}{}%
+      }%
+    }%
+  }%
 }
 
 \setlength{\parindent}{2em}

@@ -189,6 +189,8 @@ LOOKED_UP = {
     "呉": ["ngu"],          # Japanese variant of 吳; existing 吳 reading ngu
     "弾": ["dae"],          # Japanese variant of 彈; SH 彈 IPA dᴇ; existing 彈 reading dae
     "弐": ["ni"],           # variant of 貳; chars.json 貳 ni
+    "佢": ["gei", "gi"],    # TT-tiantai IPA gei; JX-tongxiang IPA gi
+    "薬": ["liaq", "yaq"],  # Japanese variant of 藥; existing 藥 readings
 }
 
 
@@ -243,7 +245,7 @@ def fill_from_traditional(chars: dict[str, list[str]], needed: set[str]) -> None
     except ImportError:
         return
     cc = OpenCC("s2t")
-    jp = {"払": "拂", "気": "氣", "県": "縣", "覚": "覺", "増": "增", "敎": "教", "尙": "尚", "様": "樣"}
+    jp = {"払": "拂", "気": "氣", "県": "縣", "覚": "覺", "増": "增", "敎": "教", "尙": "尚", "様": "樣", "薬": "藥"}
     for ch in needed:
         if chars.get(ch):
             continue
@@ -252,17 +254,35 @@ def fill_from_traditional(chars: dict[str, list[str]], needed: set[str]) -> None
             chars[ch] = list(chars[trad])
 
 
+def _collect_block_text(block: dict, bits: list[str]) -> None:
+    bits.append(block.get("text") or "")
+    bits.append(block.get("ocr_text") or "")
+    bits.append(block.get("alt") or "")
+    table = block.get("table")
+    if isinstance(table, dict):
+        bits.append(table.get("caption") or "")
+        for cell in table.get("headers") or []:
+            bits.append(cell if isinstance(cell, str) else "")
+        for row in table.get("rows") or []:
+            for cell in row:
+                bits.append(cell if isinstance(cell, str) else "")
+    for item in block.get("items") or []:
+        bits.append(item.get("text") or "")
+        child = item.get("children")
+        if isinstance(child, dict):
+            _collect_block_text(child, bits)
+
+
 def collect_source_chars() -> set[str]:
     found: set[str] = set()
     for path in sorted(SOURCE.glob("*.json")):
         if path.name == "index.json":
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        blob = data.get("title") or ""
+        bits = [data.get("title") or ""]
         for block in data.get("blocks") or []:
-            blob += "\n" + (block.get("text") or "")
-            blob += "\n" + (block.get("ocr_text") or "")
-        found.update(HAN_RE.findall(blob))
+            _collect_block_text(block, bits)
+        found.update(HAN_RE.findall("\n".join(bits)))
     return found
 
 

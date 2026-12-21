@@ -49,7 +49,7 @@ def load_corrections() -> dict:
 
 def main() -> int:
     corrections = load_corrections()
-    for n in range(1, 19):
+    for n in range(1, 20):
         path = SOURCE / f"{n:02d}.json"
         data = json.loads(path.read_text(encoding="utf-8"))
         changed = 0

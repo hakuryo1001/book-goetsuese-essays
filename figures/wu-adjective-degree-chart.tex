@@ -1,32 +1,37 @@
 % Essay 02 grammatical charts, drawn in TikZ on a white ground.
 % 002 overview; 003 x 強度; 004 y 主觀感受; 005 z 參照物.
-% Siauzy glyphs are rendered directly. Repeated Han uses 々; Siauzy repeats the glyph.
+% Upper rows: Siauzy is the ruby base; romanization is the ruby text. 範例 rows keep plain Siauzy. Repeated Han uses 々; Siauzy repeats the glyph.
+% Class numbers follow the essay list: (1) 弱級 … (9) 形容詞生動形式.
 
 \definecolor{wuDegreeBlue}{RGB}{0,70,170}
 \definecolor{wuDegreeRed}{RGB}{200,30,30}
 
-\newcommand{\WuSz}[1]{{\small\goetsuinline{#1}}}
+\newcommand{\WuSz}[1]{{\normalsize\goetsuinline{#1}}}
+\newcommand{\WuBrace}[1]{\left\{\begin{tabular}{@{}c@{}}\renewcommand{\arraystretch}{1.22}#1\end{tabular}\right.}
 
-\newcommand{\WuAxisInset}[1]{%
-  % #1 = highlighted axis: x, y, or z
-  \begin{scope}[x={(0.72cm,0.12cm)}, y={(0cm,0.68cm)}, z={(0.58cm,-0.32cm)}, scale=0.92]
+\newcommand{\WuAxisInset}[2][0.92]{%
+  % #2 = highlighted axis: x, y, or z
+  \begin{scope}[x={(0.72cm,0.12cm)}, y={(0cm,0.68cm)}, z={(0.58cm,-0.32cm)}, scale=#1]
     \draw[{Stealth[length=1.6mm]}-{Stealth[length=1.6mm]}, thick, wuDegreeRed] (-1.35,0,0) -- (1.35,0,0);
-    \node[font=\scriptsize, anchor=west, text=wuDegreeRed] at (1.35,0,0) {$x$};
+    \node[font=\small, anchor=west, text=wuDegreeRed] at (1.35,0,0) {$x$};
     \draw[-{Stealth[length=1.6mm]}, thick] (0,0,0) -- (0,1.35,0)
-      node[font=\scriptsize, anchor=south] {$y$};
+      node[font=\small, anchor=south] {$y$};
     \draw[-{Stealth[length=1.6mm]}, thick] (0,0,0) -- (0,0,1.40)
-      node[font=\scriptsize, anchor=west] {$z$};
-    \node[font=\scriptsize, text=wuDegreeRed, anchor=south east] at (-0.04,0.06,0) {$0$};
-    \node[font=\scriptsize, text=wuDegreeRed, anchor=east] at (-1.35,0,0) {$-x$};
-    \draw (0.08,-1.55,0.08) circle[radius=0.42];
-    \node[font=\scriptsize] at (0.08,-1.55,0.08) {$\infty$};
-    \ifx#1x\relax
+      node[font=\small, anchor=west] {$z$};
+    \node[font=\small, text=wuDegreeRed, anchor=south east] at (-0.04,0.06,0) {$0$};
+    \node[font=\small, text=wuDegreeRed, anchor=east] at (-1.35,0,0) {$-x$};
+    \coordinate (wuaxisinf) at (0.08,-1.55,0.08);
+    \begin{scope}[x={(1cm,0cm)}, y={(0cm,1cm)}]
+      \draw[fill=white] (wuaxisinf) circle[radius=0.38];
+      \node[font=\small] at (wuaxisinf) {$\infty$};
+    \end{scope}
+    \ifx#2x\relax
       \draw[{Stealth[length=1.6mm]}-{Stealth[length=1.6mm]}, line width=1.1pt, wuDegreeRed] (-1.35,0,0) -- (1.35,0,0);
     \fi
-    \ifx#1y\relax
+    \ifx#2y\relax
       \draw[-{Stealth[length=1.6mm]}, line width=1.1pt, wuDegreeRed] (0,0,0) -- (0,1.35,0);
     \fi
-    \ifx#1z\relax
+    \ifx#2z\relax
       \draw[-{Stealth[length=1.6mm]}, line width=1.1pt, wuDegreeRed] (0,0,0) -- (0,0,1.40);
     \fi
   \end{scope}%
@@ -34,145 +39,182 @@
 
 \newcommand{\WuAdjectiveDegreeChart}{%
   \begin{tikzpicture}[
-    x={(1.12cm,0.18cm)},
-    y={(0cm,1.00cm)},
-    z={(0.92cm,-0.40cm)},
+    x={(1.18cm,0.20cm)},
+    y={(0cm,1.04cm)},
+    z={(0.98cm,-0.42cm)},
     line cap=round,
     line join=round,
     axis/.style={-{Stealth[length=2.2mm,width=1.7mm]}, thick},
     axisboth/.style={{Stealth[length=2.2mm,width=1.7mm]}-{Stealth[length=2.2mm,width=1.7mm]}, thick},
     grade/.style={draw=black, fill=white, line width=0.6pt},
-    lab/.style={inner sep=1.1pt, font=\normalsize},
-    tinylab/.style={inner sep=0.5pt, font=\small}
+    lab/.style={inner sep=1.1pt, font=\large, align=center},
+    tinylab/.style={inner sep=0.5pt, font=\normalsize}
   ]
-    % ----- coordinate inset -----
-    \begin{scope}[shift={(-4.55,3.35)}, scale=0.70]
-      \draw[axisboth] (-1.50,0,0) -- (1.50,0,0);
-      \node[lab, anchor=west] at (1.50,0,0) {$x$};
-      \draw[axis] (0,0,0) -- (0,1.50,0) node[lab, anchor=south] {$y$};
-      \draw[axis] (0,0,0) -- (0,0,1.55) node[lab, anchor=west] {$z$};
-      \node[tinylab, anchor=south east] at (-0.06,0.08,0) {$0$};
-      \node[tinylab, anchor=east] at (-1.50,0,0) {$-x$};
-      \draw (0.05,-1.70,0.10) circle[radius=0.50];
-      \node[lab] at (0.05,-1.70,0.10) {$\infty$};
+    % ----- coordinate inset: same axis geometry as the main triad -----
+    \begin{scope}[shift={(-5.55cm,3.95cm)}, scale=0.72]
+      \draw[axisboth] (-1.55,0,0) -- (1.55,0,0);
+      \node[lab, anchor=west] at (1.62,0.04,0) {$x$};
+      \draw[axis] (0,0,0) -- (0,1.55,0) node[lab, anchor=south] {$y$};
+      \draw[axis] (0,0,0) -- (0,0,1.60) node[lab, anchor=west] {$z$};
+      \node[tinylab, anchor=south east] at (-0.10,0.12,0) {$0$};
+      \node[tinylab, anchor=east] at (-1.62,0,0) {$-x$};
+      \coordinate (insetinf) at (0.06,-1.95,0.08);
+    \end{scope}
+    \begin{scope}[x={(1cm,0cm)}, y={(0cm,1cm)}]
+      \draw[fill=white, line width=0.7pt] (insetinf) circle[radius=0.42];
+      \node[lab] at (insetinf) {$\infty$};
     \end{scope}
 
     % ----- main axes, drawn first so cards cover the shafts -----
-    \draw[axisboth] (-4.35,0,0) -- (6.85,0,0);
-    \node[lab, anchor=south west] at (6.35,0.22,0) {強度};
-    \node[lab, anchor=west] at (6.88,0.02,0) {$x$};
-    \draw[axis] (0,0,0) -- (0,4.85,0);
-    \node[lab, anchor=south] at (0,4.85,0) {$y$};
-    \draw[axis] (0,0,0) -- (0,0,5.85);
-    \node[lab, anchor=west] at (0.10,-0.02,5.90) {參照物};
-    \node[lab, anchor=north west] at (0.12,-0.18,6.05) {$z$};
-    \node[lab, anchor=south east] at (-0.08,0.78,0) {$0$};
+    \draw[axisboth] (-5.75,0,0) -- (10.35,0,0);
+    \node[lab, anchor=west] at (10.42,0.02,0) {$x$};
+    \draw[axis] (0,0,0) -- (0,5.70,0);
+    \node[lab, anchor=south] at (0,5.78,0) {$y$};
+    \draw[axis] (0,0,0) -- (0,0,8.05);
+    \node[lab, anchor=south east] at (-0.32,0.88,0) {$0$};
+    \coordinate (zarrow) at (0,0,8.05);
 
-    % ----- y-axis cards: upright rectangles in canvas coordinates -----
-    \begin{scope}[x={(1cm,0cm)}, y={(0cm,1cm)}]
-      \node[lab, anchor=south west] at (0.38,3.62) {主觀感受};
-      \draw[grade] (0.32,2.52) rectangle (4.20,3.48);
-      \node[lab] at (2.26,3.00) {過度級};
-      \draw[grade] (0.32,1.22) rectangle (4.20,2.18);
-      \node[lab] at (2.26,1.70) {適度級};
-    \end{scope}
+    % ----- y-axis cards: left edge on the y-axis, drawn in the xy plane -----
+    % (5) 適度級 nearer the origin; (6) 過度級 above it.
+    \draw[grade] (0.08,2.88,0) -- (4.55,2.88,0) -- (4.55,4.28,0) -- (0.08,4.28,0) -- cycle;
+    \node[lab] at (2.32,3.58,0) {(6)\\過度級};
+    \draw[grade] (0.08,1.18,0) -- (4.55,1.18,0) -- (4.55,2.58,0) -- (0.08,2.58,0) -- cycle;
+    \node[lab] at (2.32,1.88,0) {(5)\\適度級};
+    \node[lab, anchor=south west] at (0.22,4.98,0) {主觀感受};
 
     % ----- x-axis cards: 弱級 on -x, 原型 at the origin -----
-    \foreach \cx/\labtext in {-2.55/弱級, 0/原型, 2.55/強級, 5.10/極度級} {
-      \draw[grade] (\cx-0.95,0,-0.62) -- (\cx+0.95,0,-0.62)
-        -- (\cx+0.95,0,0.62) -- (\cx-0.95,0,0.62) -- cycle;
-      \node[lab] at (\cx,0,0) {\labtext};
+    % (1) 弱級, (2) 原型, (3) 強級, (4) 極度級
+    \foreach \cx/\num/\labtext in {-3.55/(1)/弱級, 0/(2)/原型, 3.55/(3)/強級, 7.10/(4)/極度級} {
+      \draw[grade] (\cx-1.45,0,-0.96) -- (\cx+1.45,0,-0.96)
+        -- (\cx+1.45,0,0.96) -- (\cx-1.45,0,0.96) -- cycle;
+      \node[lab] at (\cx,0,0) {\num\\\labtext};
     }
+    \node[lab, anchor=south west] at (9.55,0.52,0) {強度};
 
     % ----- z-axis cards on the ground plane -----
-    \foreach \cz/\labtext in {2.15/比較級, 4.35/頂級} {
-      \draw[grade] (-0.95,0,\cz-0.70) -- (0.95,0,\cz-0.70)
-        -- (0.95,0,\cz+0.70) -- (-0.95,0,\cz+0.70) -- cycle;
-      \node[lab] at (0,0,\cz) {\labtext};
+    % (7) 比較級, (8) 頂級
+    \foreach \cz/\num/\labtext in {2.90/(7)/比較級, 5.55/(8)/頂級} {
+      \draw[grade] (-1.45,0,\cz-0.96) -- (1.45,0,\cz-0.96)
+        -- (1.45,0,\cz+0.96) -- (-1.45,0,\cz+0.96) -- cycle;
+      \node[lab] at (0,0,\cz) {\num\\\labtext};
     }
-
-    % ----- lively-form circle and title, kept circular and rectangular -----
     \begin{scope}[x={(1cm,0cm)}, y={(0cm,1cm)}]
-      \draw[line width=0.95pt, fill=white] (0.85,-2.95) circle[radius=1.22];
-      \node[lab, align=center] at (0.85,-2.95) {形容詞生\\動形式};
+      \node[lab, anchor=west] at ([shift={(0.16,0.10)}]zarrow) {參照物};
+      \node[lab, anchor=north west] at ([shift={(0.16,-0.18)}]zarrow) {$z$};
+    \end{scope}
 
-      \draw[wuDegreeBlue, line width=1.4pt, fill=white] (-5.55,-3.95) rectangle (-2.65,-2.25);
-      \node[align=center, text=wuDegreeBlue, font=\large] at (-4.10,-3.10)
+    % ----- lively-form circle and title: same circular disk as the inset -----
+    % (9) 形容詞生動形式
+    \begin{scope}[x={(1cm,0cm)}, y={(0cm,1cm)}]
+      \draw[line width=0.95pt, fill=white] (0.85,-3.85) circle[radius=1.42];
+      \node[lab, align=center] at (0.85,-3.85) {(9)\\形容詞生\\動形式};
+
+      \draw[wuDegreeBlue, line width=1.4pt, fill=white] (-6.35,-4.85) rectangle (-3.25,-3.05);
+      \node[align=center, text=wuDegreeBlue, font=\large] at (-4.80,-3.95)
         {吳 語 形 容\\詞 程 度 級};
     \end{scope}
   \end{tikzpicture}%
 }
 
 \newcommand{\WuChartHeader}{%
-  \node[anchor=west, align=left, text=wuDegreeRed, font=\scriptsize\bfseries] at (0,0)
+  \node[anchor=south west, align=left, text=wuDegreeRed, font=\small\bfseries] at (0,0.18)
     {吳小字\\詞根＋吳小字（原漢字）};%
+}
+\newcommand{\WuClassLabel}[2]{%
+  \node[anchor=north, inner sep=1.1pt] at ([yshift=-0.18cm]#1.south) {#2};%
 }
 
 \newcommand{\WuAdjectiveXChart}{%
   \begin{tikzpicture}[
     line cap=round,
-    every node/.style={font=\scriptsize},
-    box/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=3.5pt,
-                minimum width=2.55cm, minimum height=2.85cm},
-    ex/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=3pt,
-               minimum width=2.15cm, minimum height=2.15cm}
+    every node/.style={font=\small},
+    box/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=5pt,
+                text width=2.35cm, minimum height=4.15cm},
+    ex/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=4.5pt,
+               text width=2.00cm, minimum height=2.92cm}
   ]
     \WuChartHeader
-    \node[box] (x1) at (1.70,-2.05) {%
-      詞根＋$\left\{\begin{tabular}{@{}l@{}}
-        \WuSz{}（兮々）\\ \WuSz{}（兮々）
-      \end{tabular}\right.$\\[-0.1em]
-      {\tiny 後置}\\[0.25em]
-      \WuSz{}（有限）＋詞根\\[-0.1em]
-      {\tiny 前置}};
-    \node[box] (x2) at (4.70,-2.05) {%
-      單字詞根\\一般不加\\[0.2em]
-      詞根＋$\left\{\begin{tabular}{@{}l@{}}
-        \WuSz{}（相）\\ \WuSz{}（然）
-      \end{tabular}\right.$};
-    \node[box] (x3) at (7.70,-2.05) {%
-      詞根＋$\left\{\begin{tabular}{@{}l@{}}
-        \WuSz{}（來兮）\\[-0.15em]{\tiny 北吳}\\
-        \WuSz{}（顯）\\[-0.15em]{\tiny 南吳}
-      \end{tabular}\right.$};
-    \node[box] (x4) at (10.70,-2.05) {%
-      詞根＋$\left\{\begin{tabular}{@{}l@{}}
-        \WuSz{}（煞兮）\\[-0.15em]{\tiny 北吳}\\
-        \WuSz{}（蠻）\\[-0.15em]{\tiny 南吳}
-      \end{tabular}\right.$};
+    \node[box] (x1) at (1.70,-2.35) {%
+      詞根＋\\[0.12em]
+      $\WuBrace{%
+        \WuSz{\ruby{}{shi shi}}（兮々）\\[0.18em]
+        \WuSz{\ruby{}{sy sy}}（兮々）%
+      }$\\[0.10em]
+      {\scriptsize 後置}\\[0.18em]
+      \WuSz{\ruby{}{yu' ngae}}（有限）\\[0.04em]
+      ＋詞根\\[0.06em]
+      {\scriptsize 前置}};
+    \node[box] (x2) at (4.55,-2.35) {%
+      詞根＋\\[0.12em]
+      $\WuBrace{%
+        單字詞根\\一般不加\\[0.22em]
+        \WuSz{\ruby{}{shian}}（相）\\[0.18em]
+        \WuSz{\ruby{}{nen}}（然）%
+      }$};
+    \node[box] (x3) at (7.40,-2.35) {%
+      詞根＋\\[0.12em]
+      $\WuBrace{%
+        \WuSz{\ruby{}{le shi}}（來兮）\\[0.04em]
+        {\scriptsize 北吳}\\[0.20em]
+        \WuSz{\ruby{}{shie}}（顯）\\[0.04em]
+        {\scriptsize 南吳}%
+      }$};
+    \node[box] (x4) at (10.25,-2.35) {%
+      詞根＋\\[0.12em]
+      $\WuBrace{%
+        \WuSz{\ruby{}{seq shi}}（煞兮）\\[0.04em]
+        {\scriptsize 北吳}\\[0.20em]
+        \WuSz{\ruby{}{man}}（蠻）\\[0.04em]
+        {\scriptsize 南吳}%
+      }$};
     \draw[line width=1.3pt] (x1.east) -- (x2.west);
     \draw[line width=1.3pt] (x2.east) -- (x3.west);
     \draw[line width=1.3pt] (x3.east) -- (x4.west);
-    \draw[-{Stealth[length=2.4mm]}, line width=1.3pt] (x4.east) -- ++(0.85,0);
-    \node[text=wuDegreeRed, font=\large\bfseries, anchor=south west] at ([xshift=0.15cm]x4.east) {X};
-    \node[text=wuDegreeRed, font=\small, anchor=north west] at ([xshift=0.15cm,yshift=-0.08cm]x4.east) {強度};
+    \draw[-{Stealth[length=2.4mm]}, line width=1.3pt] ([xshift=0.22cm]x4.east) -- ++(0.70,0);
+    \node[text=wuDegreeRed, font=\large\bfseries, anchor=south west] at ([xshift=0.96cm]x4.east) {X};
+    \node[text=wuDegreeRed, font=\small, anchor=north west] at ([xshift=0.96cm,yshift=-0.08cm]x4.east) {強度};
 
-    \node at (1.70,-3.70) {弱級};
-    \node at (4.70,-3.70) {原型};
-    \node at (7.70,-3.70) {強級};
-    \node at (10.70,-3.70) {極度級};
-    \node[text=wuDegreeRed, font=\Large] at (4.70,-4.20) {$0$};
+    \WuClassLabel{x1}{弱級}
+    \node[anchor=north, inner sep=1.1pt] (x2lab) at ([yshift=-0.18cm]x2.south) {原型};
+    \WuClassLabel{x3}{強級}
+    \WuClassLabel{x4}{極度級}
+    \node[text=wuDegreeRed, font=\Large, anchor=north] (xzero) at ([yshift=-0.08cm]x2lab.south) {$0$};
 
-    \node[draw=wuDegreeBlue, line width=1.1pt, text=wuDegreeBlue, inner sep=4pt] at (0.15,-5.85) {範例};
-    \node[ex] at (1.85,-5.85) {%
-      罪過＋$\left\{\begin{tabular}{@{}l@{}}\WuSz{}\\ \WuSz{}\end{tabular}\right.$\\[0.15em]
+    \node[ex] (xe1) at (1.52,-7.22) {%
+      罪過＋\\[0.10em]
+      $\WuBrace{%
+        \WuSz{}\\[0.14em]
+        \WuSz{}%
+      }$\\[0.12em]
       \WuSz{}＋罪過};
-    \node[ex] at (4.25,-5.85) {%
-      罪過＋$\left\{\begin{tabular}{@{}l@{}}
-        {\tiny 單字詞根}\\[-0.1em]{\tiny 一般不加}\\
-        \WuSz{}\\ \WuSz{}
-      \end{tabular}\right.$};
-    \node[ex] at (6.65,-5.85) {%
-      罪過＋$\left\{\begin{tabular}{@{}l@{}}\WuSz{}\\ \WuSz{}\end{tabular}\right.$};
-    \node[ex] at (9.05,-5.85) {%
-      罪過＋$\left\{\begin{tabular}{@{}l@{}}\WuSz{}\\ \WuSz{}\end{tabular}\right.$};
-    \node at (1.85,-7.15) {弱級};
-    \node at (4.25,-7.15) {原型};
-    \node at (6.65,-7.15) {強級};
-    \node at (9.05,-7.15) {極度級};
+    \node[ex] (xe2) at (4.37,-7.22) {%
+      罪過＋\\[0.10em]
+      $\WuBrace{%
+        單字詞根\\一般不加\\[0.14em]
+        \WuSz{}\\[0.12em]
+        \WuSz{}%
+      }$};
+    \node[ex] (xe3) at (7.22,-7.22) {%
+      罪過＋\\[0.10em]
+      $\WuBrace{%
+        \WuSz{}\\[0.18em]
+        \WuSz{}%
+      }$};
+    \node[ex] (xe4) at (10.07,-7.22) {%
+      罪過＋\\[0.10em]
+      $\WuBrace{%
+        \WuSz{}\\[0.18em]
+        \WuSz{}%
+      }$};
+    \node[draw=wuDegreeBlue, line width=1.1pt, text=wuDegreeBlue, inner sep=3.5pt, font=\small, anchor=east]
+      at ([xshift=-0.18cm]xe1.west) {範例};
+    \WuClassLabel{xe1}{弱級}
+    \WuClassLabel{xe2}{原型}
+    \WuClassLabel{xe3}{強級}
+    \WuClassLabel{xe4}{極度級}
 
-    \begin{scope}[shift={(11.55,-6.15)}]
-      \WuAxisInset{x}
+    \begin{scope}[shift={(12.62,-7.42)}]
+      \WuAxisInset[0.44]{x}
     \end{scope}
   \end{tikzpicture}%
 }
@@ -180,41 +222,47 @@
 \newcommand{\WuAdjectiveYChart}{%
   \begin{tikzpicture}[
     line cap=round,
-    every node/.style={font=\scriptsize},
-    box/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=4pt,
-                minimum width=3.15cm, minimum height=2.85cm},
-    ex/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=3.5pt,
-               minimum width=2.35cm, minimum height=2.15cm}
+    every node/.style={font=\small},
+    box/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=5.5pt,
+                text width=2.70cm, minimum height=3.55cm},
+    ex/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=5pt,
+               text width=2.35cm, minimum height=2.55cm}
   ]
     \WuChartHeader
-    \draw[line width=1.3pt] (1.85,-2.05) -- (11.15,-2.05);
-    \draw[-{Stealth[length=2.4mm]}, line width=1.3pt] (11.15,-2.05) -- (12.15,-2.05);
-    \node[text=wuDegreeRed, font=\large\bfseries, anchor=south] at (11.75,-1.95) {y};
-    \node[text=wuDegreeRed, font=\small, anchor=north] at (11.75,-2.15) {主觀感受};
+    \node[box] (y1) at (2.00,-2.20) {%
+      詞根＋$\WuBrace{%
+        單字詞根\\一般不加\\[0.26em]
+        \WuSz{\ruby{}{shian}}（相）\\[0.22em]
+        \WuSz{\ruby{}{nen}}（然）%
+      }$};
+    \node[box] (y2) at (5.55,-2.20) {%
+      詞根＋\WuSz{\ruby{}{u le}}（乎乎）};
+    \node[box] (y3) at (9.10,-2.20) {%
+      詞根＋\WuSz{\ruby{}{ku deu}}（過頭）};
+    \draw[line width=1.3pt] (y1.east) -- (y2.west);
+    \draw[line width=1.3pt] (y2.east) -- (y3.west);
+    \draw[-{Stealth[length=2.4mm]}, line width=1.3pt] ([xshift=0.24cm]y3.east) -- ++(0.70,0);
+    \node[text=wuDegreeRed, font=\large\bfseries, anchor=south west] at ([xshift=0.98cm]y3.east) {y};
+    \node[text=wuDegreeRed, font=\small, anchor=north west] at ([xshift=0.98cm,yshift=-0.08cm]y3.east) {主觀感受};
 
-    \node[box] at (2.15,-2.05) {%
-      單字詞根\\一般不加\\[0.2em]
-      詞根＋$\left\{\begin{tabular}{@{}l@{}}
-        \WuSz{}（相）\\ \WuSz{}（然）
-      \end{tabular}\right.$};
-    \node[box] at (5.85,-2.05) {詞根＋\WuSz{}（乎々）};
-    \node[box] at (9.55,-2.05) {詞根＋\WuSz{}（過頭）};
+    \node[anchor=north, inner sep=1.1pt] (y1lab) at ([yshift=-0.18cm]y1.south) {原型};
+    \WuClassLabel{y2}{適度級}
+    \WuClassLabel{y3}{過度級}
+    \node[text=wuDegreeRed, font=\Large, anchor=north] at ([yshift=-0.08cm]y1lab.south) {$0$};
 
-    \node at (2.15,-3.70) {原型};
-    \node at (5.85,-3.70) {適度級};
-    \node at (9.55,-3.70) {過度級};
-    \node[text=wuDegreeRed, font=\Large] at (2.15,-4.25) {$0$};
+    \node[ex] (ye1) at (2.00,-6.78) {黑};
+    \node[ex] (ye2) at (5.55,-6.78) {%
+      黑＋\WuSz{}};
+    \node[ex] (ye3) at (9.10,-6.78) {%
+      黑＋\WuSz{}};
+    \node[draw=wuDegreeBlue, line width=1.1pt, text=wuDegreeBlue, inner sep=3.5pt, font=\small, anchor=east]
+      at ([xshift=-0.18cm]ye1.west) {範例};
+    \WuClassLabel{ye1}{原型}
+    \WuClassLabel{ye2}{適度級}
+    \WuClassLabel{ye3}{過度級}
 
-    \node[draw=wuDegreeBlue, line width=1.1pt, text=wuDegreeBlue, inner sep=4pt] at (0.15,-5.55) {範例};
-    \node[ex] at (2.55,-5.55) {黑};
-    \node[ex] at (5.25,-5.55) {黑＋\WuSz{}};
-    \node[ex] at (7.95,-5.55) {黑＋\WuSz{}};
-    \node at (2.55,-6.85) {原型};
-    \node at (5.25,-6.85) {適度級};
-    \node at (7.95,-6.85) {過度級};
-
-    \begin{scope}[shift={(11.35,-5.85)}]
-      \WuAxisInset{y}
+    \begin{scope}[shift={(12.15,-7.02)}]
+      \WuAxisInset[0.62]{y}
     \end{scope}
   \end{tikzpicture}%
 }
@@ -222,58 +270,70 @@
 \newcommand{\WuAdjectiveZChart}{%
   \begin{tikzpicture}[
     line cap=round,
-    every node/.style={font=\scriptsize},
-    box/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=3.5pt,
-                minimum width=3.25cm, minimum height=2.95cm},
-    ex/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=3pt,
-               minimum width=2.35cm, minimum height=2.25cm}
+    every node/.style={font=\small},
+    box/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=5pt,
+                text width=2.85cm, minimum height=4.85cm},
+    ex/.style={draw, line width=1.05pt, fill=white, align=center, inner sep=4.5pt,
+               text width=2.45cm, minimum height=2.28cm}
   ]
     \WuChartHeader
-    \draw[line width=1.3pt] (1.85,-2.10) -- (11.15,-2.10);
-    \draw[-{Stealth[length=2.4mm]}, line width=1.3pt] (11.15,-2.10) -- (12.15,-2.10);
-    \node[text=wuDegreeRed, font=\large\bfseries, anchor=south] at (11.75,-2.00) {Z};
-    \node[text=wuDegreeRed, font=\small, anchor=north] at (11.75,-2.20) {參照物};
+    \node[box] (z1) at (2.00,-2.55) {%
+      詞根＋\\[0.12em]
+      $\WuBrace{%
+        單字詞根\\一般不加\\[0.22em]
+        \WuSz{\ruby{}{shian}}（相）\\[0.18em]
+        \WuSz{\ruby{}{nen}}（然）%
+      }$};
+    \node[box] (z2) at (5.45,-2.55) {%
+      詞根＋\\[0.12em]
+      $\WuBrace{%
+        \WuSz{\ruby{}{ngae}}（限）\\[0.20em]
+        \WuSz{\ruby{}{soq}}（些）%
+      }$};
+    \node[box] (z3) at (8.90,-2.55) {%
+      詞根＋\\[0.10em]
+      $\WuBrace{%
+        \WuSz{\ruby{}{veq ku}}（弗過）\\[0.16em]
+        \WuSz{\ruby{}{Tsoq sy yin}}\\[0.06em]
+        {\scriptsize （足勢盈、足輪盤、}\\
+        {\scriptsize 作勢盈、作輪盤）}%
+      }$\\[0.08em]
+      {\scriptsize 後置}\\[0.16em]
+      \begin{tabular}{@{}c@{}l@{}}
+        \WuSz{\ruby{}{tin shi}} & （敢）＋詞根\\[0.04em]
+        {\scriptsize 前置} &
+      \end{tabular}};
+    \draw[line width=1.3pt] (z1.east) -- (z2.west);
+    \draw[line width=1.3pt] (z2.east) -- (z3.west);
+    \draw[-{Stealth[length=2.4mm]}, line width=1.3pt] ([xshift=0.24cm]z3.east) -- ++(0.70,0);
+    \node[text=wuDegreeRed, font=\large\bfseries, anchor=south west] at ([xshift=0.98cm]z3.east) {Z};
+    \node[text=wuDegreeRed, font=\small, anchor=north west] at ([xshift=0.98cm,yshift=-0.08cm]z3.east) {參照物};
 
-    \node[box] at (2.15,-2.10) {%
-      單字詞根\\一般不加\\[0.2em]
-      詞根＋$\left\{\begin{tabular}{@{}l@{}}
-        \WuSz{}（相）\\ \WuSz{}（然）
-      \end{tabular}\right.$};
-    \node[box] at (5.90,-2.10) {%
-      詞根＋$\left\{\begin{tabular}{@{}l@{}}
-        \WuSz{}（限）\\ \WuSz{}（些）
-      \end{tabular}\right.$};
-    \node[box] at (9.70,-2.10) {%
-      詞根＋$\left\{\begin{tabular}{@{}l@{}}
-        \WuSz{}（弗過）\\
-        \WuSz{}\\
-        {\tiny （足勢盈、足輪盤、}\\
-        {\tiny 作勢盈、作輪盤）}
-      \end{tabular}\right.$\\[-0.15em]
-      {\tiny 後置}\\[0.15em]
-      \WuSz{}（敢）＋詞根\\[-0.1em]
-      {\tiny 前置}};
+    \node[anchor=north, inner sep=1.1pt] (z1lab) at ([yshift=-0.18cm]z1.south) {原型};
+    \WuClassLabel{z2}{比較級}
+    \WuClassLabel{z3}{頂級}
+    \node[text=wuDegreeRed, font=\Large, anchor=north] at ([yshift=-0.08cm]z1lab.south) {$0$};
 
-    \node at (2.15,-3.80) {原型};
-    \node at (5.90,-3.80) {比較級};
-    \node at (9.70,-3.80) {頂級};
-    \node[text=wuDegreeRed, font=\Large] at (2.15,-4.35) {$0$};
-
-    \node[draw=wuDegreeBlue, line width=1.1pt, text=wuDegreeBlue, inner sep=4pt] at (0.15,-5.65) {範例};
-    \node[ex] at (2.55,-5.65) {黑};
-    \node[ex] at (5.25,-5.65) {%
-      黑＋$\left\{\begin{tabular}{@{}l@{}}\WuSz{}\\ \WuSz{}\end{tabular}\right.$};
-    \node[ex] at (7.95,-5.65) {%
-      黑＋$\left\{\begin{tabular}{@{}l@{}}
-        \WuSz{}\\ \WuSz{}
-      \end{tabular}\right.$\\[0.1em]
+    \node[ex] (ze1) at (2.00,-7.62) {黑};
+    \node[ex] (ze2) at (5.45,-7.62) {%
+      黑＋$\WuBrace{%
+        \WuSz{}\\[0.16em]
+        \WuSz{}%
+      }$};
+    \node[ex] (ze3) at (8.90,-7.62) {%
+      黑＋$\WuBrace{%
+        \WuSz{}\\[0.16em]
+        \WuSz{}%
+      }$\\[0.14em]
       \WuSz{}＋黑};
-    \node at (2.55,-7.00) {原型};
-    \node at (5.25,-7.00) {比較級};
-    \node at (7.95,-7.00) {頂級};
+    \node[draw=wuDegreeBlue, line width=1.1pt, text=wuDegreeBlue, inner sep=3.5pt, font=\small, anchor=east]
+      at ([xshift=-0.18cm]ze1.west) {範例};
+    \WuClassLabel{ze1}{原型}
+    \WuClassLabel{ze2}{比較級}
+    \WuClassLabel{ze3}{頂級}
 
-    \begin{scope}[shift={(11.35,-5.95)}]
-      \WuAxisInset{z}
+    \begin{scope}[shift={(12.05,-7.82)}]
+      \WuAxisInset[0.52]{z}
     \end{scope}
   \end{tikzpicture}%
 }

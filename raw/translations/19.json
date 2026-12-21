@@ -1,0 +1,1542 @@
+{
+  "n": 19,
+  "blocks": [
+    {
+      "i": 0,
+      "han": "吳語 個 底層 語法 骨骼 搭 演化 動力",
+      "wu": "ngu ngei gheq ti zen ngei faq kueq kaq taeq ye huo don liq"
+    },
+    {
+      "i": 1,
+      "han": "交關 辰光 以來，大眾 甚至 部分 學界 對 吳語 個 印象，往往 停 勒 「軟糯 個 發音」 或者 「保留 古 入聲 搭 全濁 聲母」 等 音韻 層面。等到 人 想 描述 吳語 語法 個 辰光，又 習慣 直接 套用 普通話 個 「了、著、過」 框架，結果 往往 拿 豐富 個 吳語 語法 標記 統統 歸 進 模糊 個 「語氣詞」，叫 原生態 個 句法 規律 撥 徹底 遮蔽 tseq。",
+      "wu": "kau kuae zhin kuaon yi lai ， da cion zhin ciy beu fen ghoq ka tei ngu ngei gheq in zian ， yaon yaon din leq 「 nioe nou gheq faq in 」 weq cia 「 pau lieu ku niq shin taeq zioe dzoq shin meu 」 tai in yun zen mie 。 tai tau nin sian mau zhioq ngu ngei ngei faq gheq zhin kuaon ， yeu ziq kuae jiq tsieq thau yon phu thon wo gheq 「 liau 、 ciaq 、 ku 」 khiaon ko ， kiaq kou yaon yaon no fon feu gheq ngu ngei ngei faq piau ki thon thon kiu tsin mu wu gheq 「 ngei hi zy 」 ， kiau ngioe san thai gheq giu faq kiu lioq peq chieq ti cia pi tseq 。"
+    },
+    {
+      "i": 2,
+      "han": "近年來，PUTARA 搭 saiilliw 代表 個 吳語 語法 重構 研究，受 tseq 喬姆斯基 生成語法學（Generative Grammar） 方法論 個 啟發，提出 tseq 一條 截然不同 個 路徑：跳出 繁瑣 個 單字 音韻 考證，拿 音韻 降格 成功 輔助 診斷 工具，直擊 決定 語言 運作 個 底層 「語法 骨骼」 搭 「內生 思維」。",
+      "wu": "gin niae lai ， PUTARA taeq saiilliw dai piau gheq ngu ngei ngei faq jion keu ngiae kieu ， zhieu tseq giau meu sy ki san zhin ngei faq ghoq （ Generative Grammar ） faon faq len gheq khi faq ， di tsheq tseq iq diau ziaq nie feq don gheq lu kin ： diau tsheq boe sou gheq tae zy in yun khau cin ， no in yun ghaon kaq zhin kon vu zu cin doe kon giu ， jiq kiq hioq din ngei ngie yun tsoq gheq ti zen 「 ngei faq kueq kaq 」 taeq 「 nei san sy yu 」 。"
+    },
+    {
+      "i": 3,
+      "han": "本文 要 結合 搿套 「體態—時態—事態」 分析 框架，引入 南部 吳語（拿 台州話 做 例子） 個 第一手 口語 實證，從 語序、人稱 主語 標記、靜態／動態 時體 分工，一路 剖析 到 正 勒 發生 個 未來 助詞 演化，呈現 吳語 搭 日語、韓語 等 東亞 黏著語 驚人 同構 個 底層 邏輯。",
+      "wu": "pen ven iau kiaq gheq gheq thau 「 thi thai — zhiy thai — tsy thai 」 fen siq khiaon ko ， yin niq ne beu ngu ngei （ no thai cieu wo tsu li tsy ） gheq di iq shieu kheu ngei zhiq cin ， tson ngei zi 、 nin chin ciu ngei piau ki 、 zin thai ／ don thai zhiy thi fen kon ， iq lu fu siq tau cin leq faq san gheq vi lai zu zy ye huo ， jin yae ngu ngei taeq niq ngei 、 ghoe ngei tai ton o nie ciaq ngei kin nin don keu gheq ti zen lou ziq 。"
+    },
+    {
+      "i": 4,
+      "han": "一、為啥 研究 吳語 必須 「重 句法 骨骼、輕 音韻 細節」？",
+      "wu": "iq 、 yu zhia ngiae kieu ngu ngei piq siu 「 jion giu faq kueq kaq 、 khin in yun si tsiaq 」 ？"
+    },
+    {
+      "i": 5,
+      "han": "勒 傳統 漢語 方言學 裏向，南北 吳語 因為 明清 以來 語音 演化 速度 勿 同，表層 聽感 差異 交關 大，彷彿 嘸沒 辦法 互通 個 散沙。不過 如果 改用 生成語法 「深層 語法 位元 統一、表層 語音 實現 各異」 個 視角 去 觀察，各地 吳語 就會 瞬間 顯露 出 高度 一致 個 系統 結構：",
+      "wu": "leq cioe thon hoe ngei faon ngie ghoq li hian ， ne poq ngu ngei in yu min tsin yi lai ngei in ye huo soq doq veq don ， piau zen thin ke tsa yi kau kuae da ， baon feq m meq bae faq wu thon gheq sae so 。 feq kou ni kou kai yon san zhin ngei faq 「 shin zen ngei faq yu ngioe thon iq 、 piau zen ngei in zhiq yae koq yi 」 gheq zhiy koq khei kuoe tsaq ， koq di ngu ngei zieu wei shiun kae hiae lu tsheq kau doq iq ciy gheq yi thon kiaq keu ："
+    },
+    {
+      "i": 6,
+      "han": "",
+      "wu": "",
+      "items": [
+        {
+          "han": "同一 語法 位元 個 跨區 對應：北吳 個 「變化 已然態」 常 讀作 deq / tseq / leq，南吳 溫州 讀 bo / ba、台州 讀 ghau，表面 聲音 天差地遠，不過 勒 深層 句法 裏向 佔據 個 是 完全 同一個 「事態 變化 槽位」。",
+          "wu": "don iq ngei faq yu ngioe gheq khu eu tei in ： poq ngu gheq 「 pie huo yi nie thai 」 zhian deu tsoq deq / tseq / leq ， ne ngu uen cieu deu bo / ba 、 thai cieu deu ghau ， piau mie shin in thiae tsa di yoe ， feq kou leq shin zen giu faq li hian tiae kei gheq zy woe zioe don iq kou 「 tsy thai pie huo tsau yu 」 。"
+        },
+        {
+          "han": "三態 線性 疊加 結構：原生 吳語 搭 日語、韓語、蒙古語 一樣，具備 嚴密 個 後置 助詞 疊加 公式——實詞 詞根 + 體態（Aspect）+ 時態（Tense）+ 事態（Mood/Change-of-state），並且 拿 嚴格 個 「遞推性」 構成 系統，勿 是 零散 詞彙。",
+          "wu": "sae thai sie sin diaq ko kiaq keu ： ngioe san ngu ngei taeq niq ngei 、 ghoe ngei 、 mon ku ngei iq yan ， giu bi ngie miq gheq gheu ciy zu zy diaq ko kon shiq — — zhiq zy zy ken + thi thai （ Aspect ） + zhiy thai （ Tense ） + tsy thai （ Mood / Change - of - state ） ， bin tsia no ngie kaq gheq 「 di the sin 」 keu zhin yi thon ， veq zy liae sae zy yu 。"
+        }
+      ]
+    },
+    {
+      "i": 7,
+      "han": "一旦 拋開 漢字 字面 搭 普通話 語感，阿拉 就 可以 勒 南部 吳語 台州話 個 日常 口語 裏向，看到 四組 極 具 代表性 個 底層 句法 現象。",
+      "wu": "iq tae phau khai hoe zy zy mie taeq phu thon wo ngei ke ， aq laq zieu khou yi leq ne beu ngu ngei thai cieu wo gheq niq zhian kheu ngei li hian ， khoe tau sy tsu giq giu dai piau sin gheq ti zen giu faq yae zian 。"
+    },
+    {
+      "i": 8,
+      "han": "二、底層 SOV 搭 「名詞 併入」：SVO 其實 只 是 動名詞？",
+      "wu": "ni 、 ti zen SOV taeq 「 min zy ban niq 」 ： SVO gi zhiq ci zy don min zy ？"
+    },
+    {
+      "i": 9,
+      "han": "勒 普通話 裏向，SVO（主—動—賓） 是 絕對 強勢 個 默認 語序，賓語 前置 通常 要 靠 「把」 字句。不過 勒 原生 台州話 裏向，勿 加 介詞、直接 裸用 個 「S + O + V + 事態 後綴」 才 是 執行 真實 及物 動作 個 常態 句式；表面 個 SVO 結構，勒 語法 上 更 接近 「動名詞化（名詞 併入 Noun Incorporation）」 以後 個 狀態 謂詞。",
+      "wu": "leq phu thon wo li hian ， SVO （ ciu — don — pin ） zy zioq tei gian shi gheq meq nin ngei zi ， pin ngei ziae ciy thon zhian iau khau 「 po 」 zy giu 。 feq kou leq ngioe san thai cieu wo li hian ， veq ko ka zy 、 jiq tsieq lou yon gheq 「 S + O + V + tsy thai gheu cioq 」 zai zy ciq ghan cin zhiq giq veq don tsoq gheq zhian thai giu shiq ； piau mie gheq SVO kiaq keu ， leq ngei faq zhian kan tsieq gin 「 don min zy huo （ min zy ban niq Noun Incorporation ） 」 yi gheu gheq zaon thai yu zy 。"
+    },
+    {
+      "i": 10,
+      "han": "觀察 以下 兩組 對比（ghau 是 變化 已然態，相當於 北吳 tseq；liau 是 變化 即然態）：",
+      "wu": "kuoe tsaq yi gho lian tsu tei bi （ ghau zy pie huo yi nie thai ， sian taon i poq ngu tseq ； liau zy pie huo tsiq nie thai ） ："
+    },
+    {
+      "i": 11,
+      "han": "1. 及物 動作 完成（SOV） vs. 進入 某種 狀態（VO 名詞 併入）",
+      "wu": "1 . giq veq don tsoq woe zhin （ SOV ） vs. tsin niq meu cion zaon thai （ VO min zy ban niq ）"
+    },
+    {
+      "i": 12,
+      "han": "",
+      "wu": "",
+      "items": [
+        {
+          "han": "ha我 藥 喫ghau（S + O + V-變化 已然）→「我 藥 喫 tseq／我 喫 過 藥 tseq」。此地 個 「藥」 是 確指 個 獨立 受事 賓語，前置 勒 動詞 前頭，構成 標準 個 及物 SOV 句。",
+          "wu": "ha ngu liaq khiq ghau （ S + O + V - pie huo yi nie ） → 「 ngu liaq khiq tseq ／ ngu khiq ku liaq tseq 」 。 tsy di gheq 「 liaq 」 zy khoq ciy gheq doq liq zhieu tsy pin ngei ， ziae ciy leq don zy ziae deu ， keu zhin piau cioq gheq giq veq SOV giu 。"
+        },
+        {
+          "han": "我 喫藥ghau（S + [VO 動名詞] + 變化 已然）→「我 個 病 進入 tseq 需要 喫藥 個 狀態」。此地 「喫」 搭 「藥」 融合 成 勿 可以 分割 個 活動 概念（相當於 日語 サ變 名詞 「服薬」 或者 英語 medication），加 上 變化 已然態 ghau 以後，表達 個 是 主語 進入 tseq 「服藥 狀態」。搿個 也 精準 印證 tseq 吳語 語法 體系 裏向，拿 「動賓 短語 視為 等於 可 持續 自動詞 個 整體、搭 名詞 歸 成 一類」 個 核心 分類。",
+          "wu": "ngu khiq liaq ghau （ S + [VO don min zy ] + pie huo yi nie ） → 「 ngu gheq bin tsin niq tseq siu iau khiq liaq gheq zaon thai 」 。 tsy di 「 khiq 」 taeq 「 liaq 」 yon gheq zhin veq khou yi fen koq gheq kuoq don kai niae （ sian taon i niq ngei サ pie min zy 「 voq liaq 」 weq cia in ngei medication ） ， ko zhian pie huo yi nie thai ghau yi gheu ， piau daq gheq zy ciu ngei tsin niq tseq 「 voq liaq zaon thai 」 。 gheq kou a tsin cioq in cin tseq ngu ngei ngei faq thi yi li hian ， no 「 don pin toe ngei zhiy yu tai i khou jiy zoq zy don zy gheq cin thi 、 taeq min zy kiu zhin iq li 」 gheq ghaq sin fen li 。"
+        }
+      ]
+    },
+    {
+      "i": 13,
+      "han": "2. 信息 結構 驅動 個 語序 切換",
+      "wu": "2 . sin siq kiaq keu khiu don gheq ngei zi tsi woe"
+    },
+    {
+      "i": 14,
+      "han": "",
+      "wu": "",
+      "items": [
+        {
+          "han": "我 喫藥liau（全新 信息 焦點）：對方 完全 勿 曉得 儂 要 做 啥，儂 對 對方 宣告 一個 整體 事件（「我 要 開始 『喫藥』 搿樁 事體 liau」）。",
+          "wu": "ngu khiq liaq liau （ zioe sin sin siq tsiau tiae ） ： tei faon woe zioe veq hiau teq non iau tsu zhia ， non tei tei faon sioe kau iq kou cin thi tsy gie （ 「 ngu iau khai shiy 『 khiq liaq 』 gheq tsaon tsy thi liau 」 ） 。"
+        },
+        {
+          "han": "我 藥 喫liau（已知 信息 前置）：對方 已經 曉得 儂 要 喫藥，並且 正 勒 催促，「藥」 屬於 雙方 已知 話題，所以 移 到 動詞 前頭，拿 頂 核心 個 動作 執行 「喫liau（馬上 就 喫）」 推 到 句尾，承受 焦點 重音。",
+          "wu": "ngu liaq khiq liau （ yi ci sin siq ziae ciy ） ： tei faon yi kin hiau teq non iau khiq liaq ， bin tsia cin leq tsei tsoq ， 「 liaq 」 cioq i saon faon yi ci wo di ， su yi yi tau don zy ziae deu ， no tin ghaq sin gheq don tsoq ciq ghan 「 khiq liau （ mo zhian zieu khiq ） 」 the tau giu vi ， zhin zhieu tsiau tiae jion in 。"
+        }
+      ]
+    },
+    {
+      "i": 15,
+      "han": "三、隱藏 個 主語 格 搭 敬謙 系統：ha- 搭 cia- 個 人稱 前綴",
+      "wu": "sae 、 in zaon gheq ciu ngei kaq taeq kin khiae yi thon ： ha - taeq cia - gheq nin chin ziae cioq"
+    },
+    {
+      "i": 16,
+      "han": "普通話 缺乏 專門 個 主語 格位 標記，不過 勒 老派 台州話 裏向，人稱 代詞 前頭 保留 勒海 兩套 完整 覆蓋 第一、第二、第三人稱 個 語法 前綴，功能 搭 日語、韓語 形成 精準 對位：",
+      "wu": "phu thon wo khioq vaq cioe men gheq ciu ngei kaq yu piau ki ， feq kou leq lau pha thai cieu wo li hian ， nin chin dai zy ziae deu pau lieu leq he lian thau woe cin feu gheq di iq 、 di ni 、 di sae nin chin gheq ngei faq ziae cioq ， kon nai taeq niq ngei 、 ghoe ngei yin zhin tsin cioq tei yu ："
+    },
+    {
+      "i": 17,
+      "han": "",
+      "wu": "",
+      "items": [
+        {
+          "han": "焦點／排他 主語 標記 ha-（ha我、ha爾、ha佢）：帶 勒 強烈 個 個人 主張 搭 主語 排他 意味，句法 功能 直接 對應 日語 個 排他 主語 助詞 「が」（私が／あなたが／彼が） 搭 韓語 個 「가」（내가／네가）。新生代 受 普通話 「零 主語 標記」 影響，已經 逐漸 拿 伊 脫落 tseq。",
+          "wu": "tsiau tiae ／ ba ta ciu ngei piau ki ha - （ ha ngu 、 ha ni 、 ha gei ） ： ta leq gian lieq gheq kou nin ciu cian taeq ciu ngei ba ta i vi ， giu faq kon nai jiq tsieq tei in niq ngei gheq ba ta ciu ngei zu zy 「 が 」 （ sy が ／ あなたが ／ pi が ） taeq ghoe ngei gheq 「 가 」 （ 내가 ／ 네가 ） 。 sin san dai zhieu phu thon wo 「 liae ciu ngei piau ki 」 in hian ， yi kin jioq tsie no i dei loq tseq 。"
+        },
+        {
+          "han": "主語 降格／貶抑 前綴 cia-（cia我、cia爾、cia佢）：伊 個 底層 語義 是 「拿 主語 個 社交 地位 往下 壓低 一級」，搭 日語 個 接尾詞 「-め（me）」 完全 鏡像——加 勒 第一人稱 cia我（對位 日語 「私め」） 個 辰光，透過 壓低 自家 達成 自謙、客氣 個 禮貌 效果；一旦 加 勒 第二人稱 cia爾（對位 日語 「お前め」） 或者 第三人稱 cia佢 上頭，雖然 完全 合乎 構詞 語法，語用 上 卻 會 瞬間 反轉 成功 極 勿 禮貌 個 貶稱。",
+          "wu": "ciu ngei ghaon kaq ／ pie iq ziae cioq cia - （ cia ngu 、 cia ni 、 cia gei ） ： i gheq ti zen ngei ngi zy 「 no ciu ngei gheq zhia kau di yu yaon gho aq ti iq kiq 」 ， taeq niq ngei gheq tsieq vi zy 「 - め （ me ） 」 woe zioe kin zian — — ko leq di iq nin chin cia ngu （ tei yu niq ngei 「 sy め 」 ） gheq zhin kuaon ， shioq kou aq ti zy ko daq zhin zy khiae 、 khaq hi gheq li mau ghau kou ； iq tae ko leq di ni nin chin cia ni （ tei yu niq ngei 「 お ziae め 」 ） weq cia di sae nin chin cia gei zhian deu ， siu nie woe zioe gheq wu keu zy ngei faq ， ngei yon zhian khiaq wei shiun kae fae cioe zhin kon giq veq li mau gheq pie chin 。"
+        }
+      ]
+    },
+    {
+      "i": 18,
+      "han": "四、zhiega 搭 gathi 個 嚴格 分工：物品 靜態 持續 vs. 人 個 動態 動作",
+      "wu": "sy 、 zhiega taeq gathi gheq ngie kaq fen kon ： veq phin zin thai jiy zoq vs. nin gheq don thai don tsoq"
+    },
+    {
+      "i": 19,
+      "han": "勒 PUTARA 個 吳語 時態 研究 裏向，空間 處所詞 個 遠近 語法化 成功 時間 搭 感知 差異，構成 tseq 拿 leq（在） 搭配 近指 現在 leqda 搭 遠指 過去 leqhu 做 核心 個 時態 系統；同時 指出，非 系動詞 個 動態 動作 勿 可以 直接 尾綴 leqhu，必須 拿 處所 時態 組合 前置 勒 動詞 前頭。",
+      "wu": "leq PUTARA gheq ngu ngei zhiy thai ngiae kieu li hian ， khon kae tsy su zy gheq yoe gin ngei faq huo zhin kon zhiy kae taeq ke ci tsa yi ， keu zhin tseq no leq （ zai ） thaq phei gin ciy yae zai leqda taeq yoe ciy kou khei leqhu tsu ghaq sin gheq zhiy thai yi thon ； don zhiy ciy tsheq ， fi yi don zy gheq don thai don tsoq veq khou yi jiq tsieq vi cioq leqhu ， piq siu no tsy su zhiy thai tsu gheq ziae ciy leq don zy ziae deu 。"
+    },
+    {
+      "i": 20,
+      "han": "勒 台州話 裏向，leq 對應 表示 「在」 個 zhie，北吳 現在時 leqda 對應 zhietaq，核心 遠指 過去／處所 標記 hu 就 對應 ga（或者 後置 gathi），搭 zhie 組合 成 過去 標記 zhiega（對應 北吳 leqhu）。兩者 勒 真實 口語 裏向 呈現 出 極其 嚴格 個 「有生性 搭 動靜 分工」：",
+      "wu": "leq thai cieu wo li hian ， leq tei in piau gi 「 zai 」 gheq zhie ， poq ngu yae zai zhiy leqda tei in zhietaq ， ghaq sin yoe ciy kou khei ／ tsy su piau ki hu zieu tei in ga （ weq cia gheu ciy gathi ） ， taeq zhie tsu gheq zhin kou khei piau ki zhiega （ tei in poq ngu leqhu ） 。 lian cia leq cin zhiq kheu ngei li hian jin yae tsheq giq gi ngie kaq gheq 「 yeu san sin taeq don zin fen kon 」 ："
+    },
+    {
+      "i": 21,
+      "han": "",
+      "wu": "",
+      "items": [
+        {
+          "han": "無生命 物品 個 靜態 結果 持續（直接 後置 gathi）：",
+          "wu": "vu san min veq phin gheq zin thai kiaq kou jiy zoq （ jiq tsieq gheu ciy gathi ） ：",
+          "children": {
+            "ordered": false,
+            "items": [
+              {
+                "han": "門 開gathi（門 正 開 勒海）",
+                "wu": "men khai gathi （ men cin khai leq he ）"
+              },
+              {
+                "han": "照片 掛gathi（照片 正 掛 勒海）",
+                "wu": "ciau phiae kuo gathi （ ciau phiae cin kuo leq he ）"
+              },
+              {
+                "han": "語法 解析：搿類 句子 屬於 非賓格 結果 狀態，動作 結束 以後 勒 物體 上 留下 tseq 可 持續 感知 個 靜止 狀態，伊 個 句法 地位 等同 形容詞 或者 動補 狀態，所以 可以 直接 勒 動詞 後頭 掛載 後綴 gathi（對應 日語 表 結果 存續 個 「開いている」「掛かっている」）。",
+                "wu": "ngei faq gha siq ： gheq li giu tsy cioq i fi pin kaq kiaq kou zaon thai ， don tsoq kiaq shioq yi gheu leq veq thi zhian lieu gho tseq khou jiy zoq ke ci gheq zin ciy zaon thai ， i gheq giu faq di yu tai don yin yon zy weq cia don pu zaon thai ， su yi khou yi jiq tsieq leq don zy gheu deu kuo tsai gheu cioq gathi （ tei in niq ngei piau kiaq kou zen zoq gheq 「 khai いている 」 「 kuo かっている 」 ） 。"
+              }
+            ],
+            "wu": ""
+          }
+        },
+        {
+          "han": "人 個 動態 持續 動作（強制 前置 zhietaq / zhiega，禁用 後置 gathi）：",
+          "wu": "nin gheq don thai jiy zoq don tsoq （ gian ci ziae ciy zhietaq / zhiega ， kin yon gheu ciy gathi ） ：",
+          "children": {
+            "ordered": false,
+            "items": [
+              {
+                "han": "ha我 zhietaq 讀書（我 現在 正 勒 讀書，現在時 對應 北吳 leqda）",
+                "wu": "ha ngu zhietaq deu sy （ ngu yae zai cin leq deu sy ， yae zai zhiy tei in poq ngu leqda ）"
+              },
+              {
+                "han": "ha我 zhiega 讀書（我 當時／剛剛 勒 讀書，過去時 對應 北吳 leqhu）",
+                "wu": "ha ngu zhiega deu sy （ ngu taon zhiy ／ kaon kaon leq deu sy ， kou khei zhiy tei in poq ngu leqhu ）"
+              },
+              {
+                "han": "× *ha我 讀書gathi（勿 合 母語 語感）",
+                "wu": "× *ha ngu deu sy gathi （ veq gheq meu ngei ngei ke ）"
+              },
+              {
+                "han": "語法 解析：人類 自主 做 個 動態 動作 本身 勿 是 一個 靜態 個 結果 狀態，嘸沒 辦法 直接 接受 後置 狀態 尾綴 gathi，必須 拿 zhie + taq（現在） 或者 zhie + ga（過去） 前置 勒 動詞 前頭，充當 進行體 標記（搭 北吳 前置 個 leqda / leqhu 完全 平行）。",
+                "wu": "ngei faq gha siq ： nin li zy ciu tsu gheq don thai don tsoq pen shin veq zy iq kou zin thai gheq kiaq kou zaon thai ， m meq bae faq jiq tsieq tsieq zhieu gheu ciy zaon thai vi cioq gathi ， piq siu no zhie + taq （ yae zai ） weq cia zhie + ga （ kou khei ） ziae ciy leq don zy ziae deu ， chion taon tsin ghan thi piau ki （ taeq poq ngu ziae ciy gheq leqda / leqhu woe zioe bie ghan ） 。"
+              }
+            ],
+            "wu": ""
+          }
+        }
+      ]
+    },
+    {
+      "i": 22,
+      "han": "搿個 現象 修正 tseq 過往 「南部 吳語 時態 功能 較 弱」 個 粗略 印象，顯示 南吳 實際 上 拿 「施事 動態 動作」 搭 「受事 靜態 存續」 做 tseq 極為 精密 個 句法 切分。",
+      "wu": "gheq kou yae zian sieu cin tseq kou yaon 「 ne beu ngu ngei zhiy thai kon nai kau niaq 」 gheq zu liaq in zian ， hiae gi ne ngu zhiq tsi zhian no 「 shi tsy don thai don tsoq 」 taeq 「 zhieu tsy zin thai zen zoq 」 tsu tseq giq yu tsin miq gheq giu faq tsi fen 。"
+    },
+    {
+      "i": 23,
+      "han": "詞源 拼圖：ga 搭 hu 同源 於 「何許（gahu）」——搭 南北 吳語 個 「一詞 分拆」 規律",
+      "wu": "zy ngioe pan du ： ga taeq hu don ngioe i 「 ghou hei （ gahu ） 」 — — taeq ne poq ngu ngei gheq 「 iq zy fen tsaq 」 kiu lioq"
+    },
+    {
+      "i": 24,
+      "han": "為啥 台州話 個 過去 標記 是 ga（比如 zhiega、gathi），北吳 個 過去 標記 卻 是 hu（比如 leqhu、iqhu、hu）？兩者 作興 源自 同一個 底層 漢語 處所詞——「何許」（gahu）。到 今朝，台州話 口語 裏向 表示 「啥地方（where）」 個 疑問詞 依然 讀作 gawu。從 認知 語法化 來看，方位 上 個 勿 確定 搭 勿 可見（「勒 何處／勿 曉得 所在」），經由 時空 映射 演變 成功 時間 上 個 模糊 搭 非 當下性，最終 定型 成功 「非 現在時（過去／言者 當下 嘸沒 辦法 直接 感知）」 個 語法 標記。",
+      "wu": "yu zhia thai cieu wo gheq kou khei piau ki zy ga （ bi ni zhiega 、 gathi ） ， poq ngu gheq kou khei piau ki khiaq zy hu （ bi ni leqhu 、 iqhu 、 hu ） ？ lian cia tsoq hin ngioe zy don iq kou ti zen hoe ngei tsy su zy — — 「 ghou hei 」 （ gahu ） 。 tau kin ciau ， thai cieu wo kheu ngei li hian piau gi 「 zhia di faon （ where ） 」 gheq ngi ven zy i nie deu tsoq gawu 。 tson nin ci ngei faq huo lai khoe ， faon yu zhian gheq veq khoq din taeq veq khou kiae （ 「 leq ghou tsy ／ veq hiau teq su zai 」 ） ， kin yeu zhiy khon in ya ye pie zhin kon zhiy kae zhian gheq mu wu taeq fi taon gho sin ， tsei cion din yin zhin kon 「 fi yae zai zhiy （ kou khei ／ ngie cia taon gho m meq bae faq jiq tsieq ke ci ） 」 gheq ngei faq piau ki 。"
+    },
+    {
+      "i": 25,
+      "han": "至於 南吳 讀 ga、北吳 讀 hu，搿個 其實 是 吳語 史上 常見 個 「南北 一詞 分拆、各 取 半截」 現象。頂 典型 個 平行 例證 就 是 第二人稱 代詞 「爾儂」：原 是 同一個 雙音節 詞，演化 裏向 南吳 縮寫 保留 tseq 前半截 「爾」，北吳 縮寫 保留 tseq 後半截 「儂」。何許（gahu） 正 循 同一 路徑，南吳 截留 前字 ga、北吳 截留 後字 hu，表層 音形 雖然 兩樣，實 是 同一枚 底層 語素 化石 個 兩半。",
+      "wu": "ciy i ne ngu deu ga 、 poq ngu deu hu ， gheq kou gi zhiq zy ngu ngei sy zhian zhian kiae gheq 「 ne poq iq zy fen tsaq 、 koq tseu poe ziaq 」 yae zian 。 tin tiae yin gheq bie ghan li cin zieu zy di ni nin chin dai zy 「 ni non 」 ： ngioe zy don iq kou saon in tsiaq zy ， ye huo li hian ne ngu soq sia pau lieu tseq ziae poe ziaq 「 ni 」 ， poq ngu soq sia pau lieu tseq gheu poe ziaq 「 non 」 。 ghou hei （ gahu ） cin ziun don iq lu kin ， ne ngu ziaq lieu ziae zy ga 、 poq ngu ziaq lieu gheu zy hu ， piau zen in yin siu nie lian yan ， zhiq zy don iq mei ti zen ngei su huo zaq gheq lian poe 。"
+    },
+    {
+      "i": 26,
+      "han": "五、活 生生 個 語法 演化 現場：未來 助詞 mae 為啥 滑 到 句尾？",
+      "wu": "ngu 、 kuoq san san gheq ngei faq ye huo yae jian ： vi lai zu zy mae yu zhia kueq tau giu vi ？"
+    },
+    {
+      "i": 27,
+      "han": "北吳 語法 研究 通常 認為 吳語 缺乏 專門 個 語法 將來時，只 靠 一般時、能願 動詞 或者 變化 預然態 eli 承擔 將來 語義。不過 勒 台州話 裏向，存在 一個 功能 近似 英語 will 個 未來 助詞 mae，並且 正 展現 出 罕見 個 句法 移位 搭 語法化 現象：",
+      "wu": "poq ngu ngei faq ngiae kieu thon zhian nin yu ngu ngei khioq vaq cioe men gheq ngei faq tsian lai zhiy ， ci khau iq boe zhiy 、 nai ngioe don zy weq cia pie huo yi nie thai eli zhin tae tsian lai ngei ngi 。 feq kou leq thai cieu wo li hian ， zen zai iq kou kon nai gin zy in ngei will gheq vi lai zu zy mae ， bin tsia cin cie yae tsheq hoe kiae gheq giu faq yi yu taeq ngei faq huo yae zian ："
+    },
+    {
+      "i": 28,
+      "han": "",
+      "wu": "",
+      "items": [
+        {
+          "han": "常規 陳述 語序（動前 助動詞）：ha我 mae 上班kheh（我 會 去 上班／我 要 去 上班）",
+          "wu": "zhian kiu jin zhioq ngei zi （ don ziae zu don zy ） ： ha ngu mae zhian pae kheh （ ngu wei khei zhian pae ／ ngu iau khei zhian pae ）"
+        },
+        {
+          "han": "急促／強調 語氣（句末 焦點位）：ha我 上班khe mae（強調 「我 馬上／一定 會 去 上班！」）",
+          "wu": "kiq tsoq ／ gian cieu ngei hi （ giu moq tsiau tiae yu ） ： ha ngu zhian pae khe mae （ gian cieu 「 ngu mo zhian ／ iq din wei khei zhian pae ！ 」 ）"
+        }
+      ]
+    },
+    {
+      "i": 29,
+      "han": "為啥 語氣 一 急，mae 就會 從 動詞 前頭 跳 到 整句 話 個 最後？從 生成語法 搭 類型學 來看，背後 是 吳語 底層 「中心語 後置（Head-final）＋ 句末 情態 槽位」 個 強大 引力 勒 起作用：",
+      "wu": "yu zhia ngei hi iq kiq ， mae zieu wei tson don zy ziae deu diau tau cin giu wo gheq tsei gheu ？ tson san zhin ngei faq taeq li yin ghoq lai khoe ， bei gheu zy ngu ngei ti zen 「 cion sin ngei gheu ciy （ Head - final ） ＋ giu moq zin thai tsau yu 」 gheq gian da yin liq leq khi tsoq yon ："
+    },
+    {
+      "i": 30,
+      "han": "",
+      "wu": "",
+      "items": [
+        {
+          "han": "底層 思維 驅動 個 槽位 對齊：因為 吳語 個 核心 事態 搭 時態 確認位 全部 集中 勒 句尾（比如 ghau、liau、tseq、eli），等到 說話者 急 要 強化 「未來 必然 發生」 個 主觀 確認 個 辰光，大腦 個 內生 語法 思維 會 自然 拿 mae 推 進 句末 焦點／情態 槽位。",
+          "wu": "ti zen sy yu khiu don gheq tsau yu tei tsa ： in yu ngu ngei gheq ghaq sin tsy thai taeq zhiy thai khoq nin yu zioe beu ziq cion leq giu vi （ bi ni ghau 、 liau 、 tseq 、 eli ） ， tai tau shioq wo cia kiq iau gian huo 「 vi lai piq nie faq san 」 gheq ciu kuoe khoq nin gheq zhin kuaon ， da nau gheq nei san ngei faq sy yu wei zy nie no mae the tsin giu moq tsiau tiae ／ zin thai tsau yu 。"
+        },
+        {
+          "han": "語法化 早期 個 「非 黏附性」 證據：勿 同 於 已經 經歷 數 百年 語音 弱化、緊緊 黏附 勒 動詞 上 並且 觸發 連讀 變調 個 ghau 或者 liau，處 勒 句尾 個 mae 勒 聽感 上 依然 相對 獨立、嘸沒 詞綴 黏附 感。搿個 恰恰 證明 阿拉 正 勒 目睹 一個 由 底層 語法 思維 驅動、正 勒 發生 個 新 語法 特徵 誕生。",
+          "wu": "ngei faq huo tsau gi gheq 「 fi nie vu sin 」 cin kei ： veq don i yi kin kin liq soq paq niae ngei in niaq huo 、 kin kin nie vu leq don zy zhian bin tsia chioq faq lie deu pie cieu gheq ghau weq cia liau ， tsy leq giu vi gheq mae leq thin ke zhian i nie sian tei doq liq 、 m meq zy cioq nie vu ke 。 gheq kou khaq khaq cin min aq laq cin leq moq tu iq kou yeu ti zen ngei faq sy yu khiu don 、 cin leq faq san gheq sin ngei faq deq cin dae san 。"
+        }
+      ]
+    },
+    {
+      "i": 31,
+      "han": "六、吳語 底層 語法 位元 全景 對照表",
+      "wu": "loq 、 ngu ngei ti zen ngei faq yu ngioe zioe kin tei ciau piau"
+    },
+    {
+      "i": 32,
+      "han": "",
+      "wu": "",
+      "table": {
+        "headers": [
+          {
+            "han": "語法 範疇",
+            "wu": "ngei faq vae jieu"
+          },
+          {
+            "han": "台州話（南部 吳語 實證）",
+            "wu": "thai cieu wo （ ne beu ngu ngei zhiq cin ）"
+          },
+          {
+            "han": "北吳 播音體 框架（PUTARA/saiilliw）",
+            "wu": "poq ngu pou in thi khiaon ko （ PUTARA / saiilliw ）"
+          },
+          {
+            "han": "日語／英語 結構 對位",
+            "wu": "niq ngei ／ in ngei kiaq keu tei yu"
+          },
+          {
+            "han": "核心 句法 機制",
+            "wu": "ghaq sin giu faq ki ci"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "han": "及物 動作 vs. 動名詞",
+              "wu": "giq veq don tsoq vs. don min zy"
+            },
+            {
+              "han": "ha我 藥 喫ghau vs. 我 喫藥ghau",
+              "wu": "ha ngu liaq khiq ghau vs. ngu khiq liaq ghau"
+            },
+            {
+              "han": "SOV 賓語 前置 vs. 動賓式 視同 自動詞",
+              "wu": "SOV pin ngei ziae ciy vs. don pin shiq zhiy don zy don zy"
+            },
+            {
+              "han": "日語：薬を飲んだ vs. 服薬になった",
+              "wu": "niq ngei ： liaq を in んだ vs. voq liaq になった"
+            },
+            {
+              "han": "真 SOV 移位 vs. 名詞 併入（Noun Incorporation）",
+              "wu": "cin SOV yi yu vs. min zy ban niq （ Noun Incorporation ）"
+            }
+          ],
+          [
+            {
+              "han": "焦點 主語 標記",
+              "wu": "tsiau tiae ciu ngei piau ki"
+            },
+            {
+              "han": "ha我 / ha爾 / ha佢",
+              "wu": "ha ngu / ha ni / ha gei"
+            },
+            {
+              "han": "（北吳 多 已經 脫落 或者 轉 用 別樣 方法 表達）",
+              "wu": "（ poq ngu tou yi kin dei loq weq cia cioe yon bieq yan faon faq piau daq ）"
+            },
+            {
+              "han": "日語：私が / あなたが / 彼が",
+              "wu": "niq ngei ： sy が / あなたが / pi が"
+            },
+            {
+              "han": "左緣 主語 排他 焦點 標記（Focus Marker）",
+              "wu": "tsou yoe ciu ngei ba ta tsiau tiae piau ki （ Focus Marker ）"
+            }
+          ],
+          [
+            {
+              "han": "主語 降格／敬謙",
+              "wu": "ciu ngei ghaon kaq ／ kin khiae"
+            },
+            {
+              "han": "cia我（自謙）/ cia爾（貶損）",
+              "wu": "cia ngu （ zy khiae ） / cia ni （ pie sen ）"
+            },
+            {
+              "han": "—",
+              "wu": "—"
+            },
+            {
+              "han": "日語：私め / お前め",
+              "wu": "niq ngei ： sy め / お ziae め"
+            },
+            {
+              "han": "社交 地位 降格 詞綴，依 人稱 產生 語用 反轉",
+              "wu": "zhia kau di yu ghaon kaq zy cioq ， i nin chin sae san ngei yon fae cioe"
+            }
+          ],
+          [
+            {
+              "han": "物品 靜態 持續",
+              "wu": "veq phin zin thai jiy zoq"
+            },
+            {
+              "han": "門 開gathi、照片 掛gathi",
+              "wu": "men khai gathi 、 ciau phiae kuo gathi"
+            },
+            {
+              "han": "形容詞／動補 + leqhu / leqthaq",
+              "wu": "yin yon zy ／ don pu + leqhu / leqthaq"
+            },
+            {
+              "han": "日語：ドアが開いている（結果 存續）",
+              "wu": "niq ngei ： ドアが khai いている （ kiaq kou zen zoq ）"
+            },
+            {
+              "han": "非賓格 結果 狀態 後置 標記",
+              "wu": "fi pin kaq kiaq kou zaon thai gheu ciy piau ki"
+            }
+          ],
+          [
+            {
+              "han": "人 個 動態 動作",
+              "wu": "nin gheq don thai don tsoq"
+            },
+            {
+              "han": "ha我 zhietaq / zhiega 讀書（現在／過去；禁用 後置）",
+              "wu": "ha ngu zhietaq / zhiega deu sy （ yae zai ／ kou khei ； kin yon gheu ciy ）"
+            },
+            {
+              "han": "leqda / leqhu + 動詞",
+              "wu": "leqda / leqhu + don zy"
+            },
+            {
+              "han": "英語：be V-ing（動態 動作）",
+              "wu": "in ngei ： be V - ing （ don thai don tsoq ）"
+            },
+            {
+              "han": "動態 施事 動詞 受限，要 前置 「在＋時態」 進行體 標記（zhie/leq＝「在」、過去 zhiega/leqhu、現在 zhietaq/leqda）",
+              "wu": "don thai shi tsy don zy zhieu ghae ， iau ziae ciy 「 zai ＋ zhiy thai 」 tsin ghan thi piau ki （ zhie / leq＝ 「 zai 」 、 kou khei zhiega / leqhu 、 yae zai zhietaq / leqda ）"
+            }
+          ],
+          [
+            {
+              "han": "未來 標記 搭 演化",
+              "wu": "vi lai piau ki taeq ye huo"
+            },
+            {
+              "han": "mae（動前 → 急促 辰光 移 到 句尾）",
+              "wu": "mae （ don ziae → kiq tsoq zhin kuaon yi tau giu vi ）"
+            },
+            {
+              "han": "嘸沒 專門 將來時，用 能願詞 或者 eli 替代",
+              "wu": "m meq cioe men tsian lai zhiy ， yon nai ngioe zy weq cia eli thi dai"
+            },
+            {
+              "han": "英語：will（正 撥 吳語 右緣 結構 同化）",
+              "wu": "in ngei ： will （ cin peq ngu ngei yeu yoe kiaq keu don huo ）"
+            },
+            {
+              "han": "句末 焦點 引力 驅動、正 勒 發生 個 語法化",
+              "wu": "giu moq tsiau tiae yin liq khiu don 、 cin leq faq san gheq ngei faq huo"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "i": 33,
+      "han": "延伸 圖譜：吳語 三態、程度 體系 搭 書面化",
+      "wu": "cin shin du pu ： ngu ngei sae thai 、 jin doq thi yi taeq sy mie huo"
+    },
+    {
+      "i": 34,
+      "han": "",
+      "wu": ""
+    },
+    {
+      "i": 35,
+      "han": "一、三態 線性 疊加：吳語 個 「體態 × 時態 × 事態」 核心 引擎",
+      "wu": "iq 、 sae thai sie sin diaq ko ： ngu ngei gheq 「 thi thai × zhiy thai × tsy thai 」 ghaq sin yin gin"
+    },
+    {
+      "i": 36,
+      "han": "普通話 缺乏 系統化 個 形態 時態，時間 概念 多 仰賴 零散 副詞 搭 語境（相對 時制）。相反，原生 吳語 搭 日語、韓語、蒙古語 等 東亞 黏著語 高度 同構，是 勒 實詞 詞根 後頭 像 火車 車廂 一樣，按 嚴格 順序 掛載 三層 後綴：體態（Aspect）＋ 時態（Tense）＋ 事態（Mood / State-of-Affairs）。",
+      "wu": "phu thon wo khioq vaq yi thon huo gheq yin thai zhiy thai ， zhiy kae kai niae tou ngian la liae sae feu zy taeq ngei kin （ sian tei zhiy ci ） 。 sian fae ， ngioe san ngu ngei taeq niq ngei 、 ghoe ngei 、 mon ku ngei tai ton o nie ciaq ngei kau doq don keu ， zy leq zhiq zy zy ken gheu deu zian hou chia chia sian iq yan ， oe ngie kaq zhiun zi kuo tsai sae zen gheu cioq ： thi thai （ Aspect ） ＋ zhiy thai （ Tense ） ＋ tsy thai （ Mood / State - of - Affairs ） 。"
+    },
+    {
+      "i": 37,
+      "han": "",
+      "wu": ""
+    },
+    {
+      "i": 38,
+      "han": "FIG. 01 / 吳語 三態 線性 疊加 公式：吳語 個 時體 勿 是 零散 副詞 堆砌，是 具備 嚴格 「遞推性」 個 層級 系統，最長 可以 疊加 出 3 至 4 個 音節 個 純 語法 後綴 串。",
+      "wu": "FIG. 01 / ngu ngei sae thai sie sin diaq ko kon shiq ： ngu ngei gheq zhiy thi veq zy liae sae feu zy tei tsi ， zy giu bi ngie kaq 「 di the sin 」 gheq zen kiq yi thon ， tsei jian khou yi diaq ko tsheq 3 ciy 4 gheq in tsiaq gheq ciun ngei faq gheu cioq chioe 。"
+    },
+    {
+      "i": 39,
+      "han": "表 1：吳語 播音體 「體態 × 時態 × 事態」 三態 疊加 速查 矩陣",
+      "wu": "piau 1 ： ngu ngei pou in thi 「 thi thai × zhiy thai × tsy thai 」 sae thai diaq ko soq tso kiu jin"
+    },
+    {
+      "i": 40,
+      "han": "",
+      "wu": "",
+      "table": {
+        "headers": [
+          {
+            "han": "體態 × 時態 ＼ 事態",
+            "wu": "thi thai × zhiy thai ＼ tsy thai"
+          },
+          {
+            "han": "變化 已然 (tseq)",
+            "wu": "pie huo yi nie (tseq)"
+          },
+          {
+            "han": "變化 未然 (li)",
+            "wu": "pie huo vi nie (li)"
+          },
+          {
+            "han": "變化 預然 (eli)",
+            "wu": "pie huo yi nie (eli)"
+          },
+          {
+            "han": "變化 將然 (tseqli)",
+            "wu": "pie huo tsian nie (tseqli)"
+          },
+          {
+            "han": "變化 才然 (zeqli)",
+            "wu": "pie huo zai nie (zeqli)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "han": "完成體（嘸沒 前 體態）＋現在時",
+              "wu": "woe zhin thi （ m meq ziae thi thai ） ＋ yae zai zhiy"
+            },
+            {
+              "han": "leqthaqtseq",
+              "wu": "leqthaqtseq"
+            },
+            {
+              "han": "leqthaqli",
+              "wu": "leqthaqli"
+            },
+            {
+              "han": "leqthaqeli",
+              "wu": "leqthaqeli"
+            },
+            {
+              "han": "leqthaqtseqli",
+              "wu": "leqthaqtseqli"
+            },
+            {
+              "han": "leqthaqzeqli",
+              "wu": "leqthaqzeqli"
+            }
+          ],
+          [
+            {
+              "han": "完成體（嘸沒 前 體態）＋過去時",
+              "wu": "woe zhin thi （ m meq ziae thi thai ） ＋ kou khei zhiy"
+            },
+            {
+              "han": "leqhutseq",
+              "wu": "leqhutseq"
+            },
+            {
+              "han": "leqhuli",
+              "wu": "leqhuli"
+            },
+            {
+              "han": "leqhueli",
+              "wu": "leqhueli"
+            },
+            {
+              "han": "leqhutseqli",
+              "wu": "leqhutseqli"
+            },
+            {
+              "han": "leqhuzeqli",
+              "wu": "leqhuzeqli"
+            }
+          ],
+          [
+            {
+              "han": "持續體 (chi) ＋現在時",
+              "wu": "jiy zoq thi (chi) ＋ yae zai zhiy"
+            },
+            {
+              "han": "chileqthaqtseq",
+              "wu": "chileqthaqtseq"
+            },
+            {
+              "han": "chileqthaqli",
+              "wu": "chileqthaqli"
+            },
+            {
+              "han": "chileqthaqeli",
+              "wu": "chileqthaqeli"
+            },
+            {
+              "han": "chileqthaqtseqli",
+              "wu": "chileqthaqtseqli"
+            },
+            {
+              "han": "chileqthaqzeqli",
+              "wu": "chileqthaqzeqli"
+            }
+          ],
+          [
+            {
+              "han": "持續體 (chi) ＋過去時",
+              "wu": "jiy zoq thi (chi) ＋ kou khei zhiy"
+            },
+            {
+              "han": "chileqhutseq",
+              "wu": "chileqhutseq"
+            },
+            {
+              "han": "chileqhuli",
+              "wu": "chileqhuli"
+            },
+            {
+              "han": "chileqhueli",
+              "wu": "chileqhueli"
+            },
+            {
+              "han": "chileqhutseqli",
+              "wu": "chileqhutseqli"
+            },
+            {
+              "han": "chileqhuzeqli",
+              "wu": "chileqhuzeqli"
+            }
+          ],
+          [
+            {
+              "han": "經歷體 (sheq) ＋現在時",
+              "wu": "kin liq thi (sheq) ＋ yae zai zhiy"
+            },
+            {
+              "han": "sheqleqthaqtseq",
+              "wu": "sheqleqthaqtseq"
+            },
+            {
+              "han": "sheqleqthaqli",
+              "wu": "sheqleqthaqli"
+            },
+            {
+              "han": "sheqleqthaqeli",
+              "wu": "sheqleqthaqeli"
+            },
+            {
+              "han": "sheqleqthaqtseqli",
+              "wu": "sheqleqthaqtseqli"
+            },
+            {
+              "han": "sheqleqthaqzeqli",
+              "wu": "sheqleqthaqzeqli"
+            }
+          ],
+          [
+            {
+              "han": "經歷體 (sheq) ＋過去時",
+              "wu": "kin liq thi (sheq) ＋ kou khei zhiy"
+            },
+            {
+              "han": "sheqleqhutseq",
+              "wu": "sheqleqhutseq"
+            },
+            {
+              "han": "sheqleqhuli",
+              "wu": "sheqleqhuli"
+            },
+            {
+              "han": "sheqleqhueli",
+              "wu": "sheqleqhueli"
+            },
+            {
+              "han": "sheqleqhutseqli",
+              "wu": "sheqleqhutseqli"
+            },
+            {
+              "han": "sheqleqhuzeqli",
+              "wu": "sheqleqhuzeqli"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "i": 41,
+      "han": "持續體 chi 表示 行為 或者 狀態 開始 以後 持續 到 某刻，經歷體 sheq 表示 嘸沒 持續 到 某刻。另外 有 三種 體態 一般 勿 疊加 時態 搭 事態，多 用 勒 祈使句：重行體 ku（過，帶 修正 意）、試行體 koe / khe（看，帶 試探 意）、再行體 thie / tshe（添／湊，追加 發生）。",
+      "wu": "jiy zoq thi chi piau gi ghan yu weq cia zaon thai khai shiy yi gheu jiy zoq tau meu kheq ， kin liq thi sheq piau gi m meq jiy zoq tau meu kheq 。 lin nga yeu sae cion thi thai iq boe veq diaq ko zhiy thai taeq tsy thai ， tou yon leq gi sy giu ： jion ghan thi ku （ ku ， ta sieu cin i ） 、 shiy ghan thi koe / khe （ khoe ， ta shiy the i ） 、 tsai ghan thi thie / tshe （ thiae ／ tseu ， ciu ko faq san ） 。"
+    },
+    {
+      "i": 42,
+      "han": "表 2：時態 助詞 搭 三大 實詞 詞類 個 「示證性」 搭配 規則",
+      "wu": "piau 2 ： zhiy thai zu zy taeq sae da zhiq zy zy li gheq 「 gi cin sin 」 thaq phei kiu tseq"
+    },
+    {
+      "i": 43,
+      "han": "",
+      "wu": "",
+      "table": {
+        "headers": [
+          {
+            "han": "實詞 詞類 歸組",
+            "wu": "zhiq zy zy li kiu tsu"
+          },
+          {
+            "han": "一般 現在時",
+            "wu": "iq boe yae zai zhiy"
+          },
+          {
+            "han": "強調 現在時（言者 當下 可 感知）",
+            "wu": "gian cieu yae zai zhiy （ ngie cia taon gho khou ke ci ）"
+          },
+          {
+            "han": "過去時（當下 勿 可 感知）",
+            "wu": "kou khei zhiy （ taon gho veq khou ke ci ）"
+          },
+          {
+            "han": "關鍵 句法 搭 避 歧義 規則",
+            "wu": "kuae gie giu faq taeq bi gi ngi kiu tseq"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "han": "第一類：名詞 ＋ 動賓 短語",
+              "wu": "di iq li ： min zy ＋ don pin toe ngei"
+            },
+            {
+              "han": "eq 或者 勿 加",
+              "wu": "eq weq cia veq ko"
+            },
+            {
+              "han": "+ iqthaq",
+              "wu": "+ iqthaq"
+            },
+            {
+              "han": "+ iqhu",
+              "wu": "+ iqhu"
+            },
+            {
+              "han": "用 iqhu 取代 leqhu，避免 「是 警察（であった）」 搭 「警察 勒 （があった）」 歧義；動賓 短語 視同 名詞性 活動 整體。",
+              "wu": "yon iqhu tseu dai leqhu ， bi mie 「 zy kin tsaq （ であった ） 」 taeq 「 kin tsaq leq （ があった ） 」 gi ngi ； don pin toe ngei zhiy don min zy sin kuoq don cin thi 。"
+            }
+          ],
+          [
+            {
+              "han": "第二類：形容詞 ＋ 動補 短語（含 系動詞）",
+              "wu": "di ni li ： yin yon zy ＋ don pu toe ngei （ ghe yi don zy ）"
+            },
+            {
+              "han": "eq 或者 勿 加",
+              "wu": "eq weq cia veq ko"
+            },
+            {
+              "han": "+ leqthaq",
+              "wu": "+ leqthaq"
+            },
+            {
+              "han": "+ leqhu",
+              "wu": "+ leqhu"
+            },
+            {
+              "han": "表 狀態 或者 動作 結果；比如 「件 衣裳 洗 清爽 leqhu」（搿件 衣裳 當時 是 洗 清爽 個 狀態）。",
+              "wu": "piau zaon thai weq cia don tsoq kiaq kou ； bi ni 「 gie i zhian si tsin saon leqhu 」 （ gheq gie i zhian taon zhiy zy si tsin saon gheq zaon thai ） 。"
+            }
+          ],
+          [
+            {
+              "han": "第三類：單純 動詞 ＋ 動趨 短語（le 來 / khi 去）",
+              "wu": "di sae li ： tae ciun don zy ＋ don tsiu toe ngei （ le lai / khi khei ）"
+            },
+            {
+              "han": "SOV / SV 句尾 強制 加 eq",
+              "wu": "SOV / SV giu vi gian ci ko eq"
+            },
+            {
+              "han": "要 前置 進行體 副詞 leqlaq",
+              "wu": "iau ziae ciy tsin ghan thi feu zy leqlaq"
+            },
+            {
+              "han": "直接 + hu",
+              "wu": "jiq tsieq + hu"
+            },
+            {
+              "han": "非 系動詞 原型 表 瞬間 動作，勿 可以 直接 尾綴 leqhu；SOV 語序 動詞 原型 結尾 必 加 eq（比如 「是 吾 飯 喫 eq」），否則 勿 完整 或者 轉 祈使。",
+              "wu": "fi yi don zy ngioe yin piau shiun kae don tsoq ， veq khou yi jiq tsieq vi cioq leqhu ； SOV ngei zi don zy ngioe yin kiaq vi piq ko eq （ bi ni 「 zy ngo vae khiq eq 」 ） ， bi tseq veq woe cin weq cia cioe gi sy 。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "i": 44,
+      "han": "二、七大 事態 範疇：吳語 哪能 精準 切片 「變化」 搭 「存在」？",
+      "wu": "ni 、 tsiq da tsy thai vae jieu ： ngu ngei na nai tsin cioq tsi phiae 「 pie huo 」 taeq 「 zen zai 」 ？"
+    },
+    {
+      "i": 45,
+      "han": "普通話 一句 「落雨 tseq」，勒 勿 同 語境 下頭 可以 同時 代表 「落 過 tseq」「正 勒 落」「快要 落」 三種 相反 狀態。吳語 就 透過 位 勒 句末 個 事態 範疇（7 個 獨立 語法 位元），拿 「起事 變化點」 做 座標軸，拿 事態 階段 切片 得 極其 清晰。",
+      "wu": "phu thon wo iq giu 「 loq yu tseq 」 ， leq veq don ngei kin gho deu khou yi don zhiy dai piau 「 loq ku tseq 」 「 cin leq loq 」 「 khua iau loq 」 sae cion sian fae zaon thai 。 ngu ngei zieu shioq kou yu leq giu moq gheq tsy thai vae jieu （ 7 gheq doq liq ngei faq yu ngioe ） ， no 「 khi tsy pie huo tiae 」 tsu zou piau jioq ， no tsy thai ka doe tsi phiae teq giq gi tsin siq 。"
+    },
+    {
+      "i": 46,
+      "han": "",
+      "wu": ""
+    },
+    {
+      "i": 47,
+      "han": "FIG. 02 / 吳語 七大 事態 範疇 時間軸：6 種 「事態 變化 助詞」 沿 線性 時間軸 圍繞 「起事 變化點」 排布，搭 下頭 勿 關注 變化 個 「存在 實然態 keq」 構成 兩大 分支。",
+      "wu": "FIG. 02 / ngu ngei tsiq da tsy thai vae jieu zhiy kae jioq ： 6 cion 「 tsy thai pie huo zu zy 」 yoe sie sin zhiy kae jioq yu niau 「 khi tsy pie huo tiae 」 ba pu ， taeq gho deu veq kuae ciu pie huo gheq 「 zen zai zhiq nie thai keq 」 keu zhin lian da fen ci 。"
+    },
+    {
+      "i": 48,
+      "han": "表 3：吳語 七大 事態 助詞 跨區 速查 總表",
+      "wu": "piau 3 ： ngu ngei tsiq da tsy thai zu zy khu eu soq tso tson piau"
+    },
+    {
+      "i": 49,
+      "han": "",
+      "wu": "",
+      "table": {
+        "headers": [
+          {
+            "han": "類別",
+            "wu": "li bieq"
+          },
+          {
+            "han": "事態 名稱",
+            "wu": "tsy thai min chin"
+          },
+          {
+            "han": "播音體",
+            "wu": "pou in thi"
+          },
+          {
+            "han": "南北 吳 各地 主要 變體",
+            "wu": "ne poq ngu koq di ciu iau pie thi"
+          },
+          {
+            "han": "時間軸 定位 搭 核心 語義",
+            "wu": "zhiy kae jioq din yu taeq ghaq sin ngei ngi"
+          },
+          {
+            "han": "典型 例句 對照",
+            "wu": "tiae yin li giu tei ciau"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "han": "事態 變化",
+              "wu": "tsy thai pie huo"
+            },
+            {
+              "han": "變化 已然態",
+              "wu": "pie huo yi nie thai"
+            },
+            {
+              "han": "tseq",
+              "wu": "tseq"
+            },
+            {
+              "han": "北吳：deq / teq / cieq / tseq / leq（著） / 南吳：bo / ba / bau / vau / ghau（罷／爻）",
+              "wu": "poq ngu ： deq / teq / cieq / tseq / leq （ ciaq ） / ne ngu ： bo / ba / bau / vau / ghau （ ba ／ ghau ）"
+            },
+            {
+              "han": "已經 邁過 起事 變化點：非 持續 謂語 表 完結，持續 謂語 表 進入 新 狀態。",
+              "wu": "yi kin ma kou khi tsy pie huo tiae ： fi jiy zoq yu ngei piau woe kiaq ， jiy zoq yu ngei piau tsin niq sin zaon thai 。"
+            },
+            {
+              "han": "上海 到 tseq（到 上海 tseq） / 時間 來 弗及 爻（台州 ghau）",
+              "wu": "zaon he tau tseq （ tau zaon he tseq ） / zhiy kae lai feq giq ghau （ thai cieu ghau ）"
+            }
+          ],
+          [
+            {
+              "han": "事態 變化",
+              "wu": "tsy thai pie huo"
+            },
+            {
+              "han": "變化 未然態",
+              "wu": "pie huo vi nie thai"
+            },
+            {
+              "han": "li",
+              "wu": "li"
+            },
+            {
+              "han": "北吳：li / leh / le / leq / 南吳：ghi / i / ni / deq",
+              "wu": "poq ngu ： li / leh / le / leq / ne ngu ： ghi / i / ni / deq"
+            },
+            {
+              "han": "還 嘸沒 邁過 變化點：①配 否定詞 表 「還 嘸沒…」；②勿 配 否定詞 表 「還 勒…」（「還」 可以 省，li 強制 出現）。",
+              "wu": "wae m meq ma kou pie huo tiae ： ① phei bi din zy piau 「 wae m meq … 」 ； ② veq phei bi din zy piau 「 wae leq … 」 （ 「 wae 」 khou yi san ， li gian ci tsheq yae ） 。"
+            },
+            {
+              "han": "上海 弗曾 到 li（還 嘸沒 到） / 到 杭州 路 遠 化 哩（湖州 li）",
+              "wu": "zaon he feq tsen tau li （ wae m meq tau ） / tau ghaon cieu lu yoe huo li （ wu cieu li ）"
+            }
+          ],
+          [
+            {
+              "han": "事態 變化",
+              "wu": "tsy thai pie huo"
+            },
+            {
+              "han": "變化 即然態",
+              "wu": "pie huo tsiq nie thai"
+            },
+            {
+              "han": "tsy / dzy",
+              "wu": "tsy / dzy"
+            },
+            {
+              "han": "北吳 多 靠 連讀 變調 區分；江陰 「留」、東陽 「喊」、台州 liau",
+              "wu": "poq ngu tou khau lie deu pie cieu eu fen ； kaon in 「 lieu 」 、 ton yan 「 ghae 」 、 thai cieu liau"
+            },
+            {
+              "han": "正 處 起事 變化點 上：間隔 極 短、馬上 發生；配 「就 ka」 構成 條件句。",
+              "wu": "cin tsy khi tsy pie huo tiae zhian ： kae kaq giq toe 、 mo zhian faq san ； phei 「 zieu ka 」 keu zhin diau gie giu 。"
+            },
+            {
+              "han": "上海 到 dzy（正好 到 tseq） / 落雨 dzy（正要 落雨 tseq）",
+              "wu": "zaon he tau dzy （ cin hau tau tseq ） / loq yu dzy （ cin iau loq yu tseq ）"
+            }
+          ],
+          [
+            {
+              "han": "事態 變化",
+              "wu": "tsy thai pie huo"
+            },
+            {
+              "han": "變化 預然態",
+              "wu": "pie huo yi nie thai"
+            },
+            {
+              "han": "eli",
+              "wu": "eli"
+            },
+            {
+              "han": "各地 多 靠 連讀 區分 或者 增音 iqli / eli / chili",
+              "wu": "koq di tou khau lie deu eu fen weq cia tsen in iqli / eli / chili"
+            },
+            {
+              "han": "還 嘸沒 發生 不過 預定 發生：表 客觀 預計；配 先行體 leqka 表 「只有…才…」。",
+              "wu": "wae m meq faq san feq kou yi din faq san ： piau khaq kuoe yi ki ； phei siae ghan thi leqka piau 「 ci yeu … zai … 」 。"
+            },
+            {
+              "han": "上海 明朝 到 eli（明朝 才 到） / 是 伊 大 起來 齊整 eli",
+              "wu": "zaon he min ciau tau eli （ min ciau zai tau ） / zy i da khi lai tsa cin eli"
+            }
+          ],
+          [
+            {
+              "han": "事態 變化",
+              "wu": "tsy thai pie huo"
+            },
+            {
+              "han": "變化 將然態",
+              "wu": "pie huo tsian nie thai"
+            },
+            {
+              "han": "tseqli",
+              "wu": "tseqli"
+            },
+            {
+              "han": "北吳：tseqli / deqli / deqle（區別 於 補語 「快哉」）",
+              "wu": "poq ngu ： tseqli / deqli / deqle （ eu bieq i pu ngei 「 khua tsai 」 ）"
+            },
+            {
+              "han": "靠近 起事點 個 一段 期間：快要 發生 變化 前頭 個 臨界 區間（只 用 勒 事態句）。",
+              "wu": "khau gin khi tsy tiae gheq iq doe gi kae ： khua iau faq san pie huo ziae deu gheq lin ka eu kae （ ci yon leq tsy thai giu ） 。"
+            },
+            {
+              "han": "上海 到 tseqli（快 到 上海 tseq） / 天 穹 亮 tseqli（天 快 亮 tseq）",
+              "wu": "zaon he tau tseqli （ khua tau zaon he tseq ） / thiae khion lian tseqli （ thiae khua lian tseq ）"
+            }
+          ],
+          [
+            {
+              "han": "事態 變化",
+              "wu": "tsy thai pie huo"
+            },
+            {
+              "han": "變化 才然態",
+              "wu": "pie huo zai nie thai"
+            },
+            {
+              "han": "zeqli",
+              "wu": "zeqli"
+            },
+            {
+              "han": "zeqli / zaele / neqli / ciaqleq（常州）、ghaughi（溫嶺）",
+              "wu": "zeqli / zaele / neqli / ciaqleq （ zhian cieu ） 、 ghaughi （ uen lin ）"
+            },
+            {
+              "han": "剛剛 邁過 起事點 勿 久：只 達 階段性 結果，隱含 後續 目標 等待 達成。",
+              "wu": "kaon kaon ma kou khi tsy tiae veq kieu ： ci daq ka doe sin kiaq kou ， in ghe gheu zoq moq piau tai dai daq zhin 。"
+            },
+            {
+              "han": "杭州 暴介 到 zeqli（才 剛剛 到） / 本 書 我 只 望 一半 爻 咦（溫嶺）",
+              "wu": "ghaon cieu bau ka tau zeqli （ zai kaon kaon tau ） / pen sy ngu ci maon iq poe ghau hi （ uen lin ）"
+            }
+          ],
+          [
+            {
+              "han": "事態 存在",
+              "wu": "tsy thai zen zai"
+            },
+            {
+              "han": "存在 實然態",
+              "wu": "zen zai zhiq nie thai"
+            },
+            {
+              "han": "keq",
+              "wu": "keq"
+            },
+            {
+              "han": "keq / koq / ko / geq / goq / go / gi 搭 合音 ke / kae",
+              "wu": "keq / koq / ko / geq / goq / go / gi taeq gheq in ke / kae"
+            },
+            {
+              "han": "非 線性、勿 關注 變化：只 確認 指定 時段 裏向 是勿是 存在 起始相。",
+              "wu": "fi sie sin 、 veq kuae ciu pie huo ： ci khoq nin ciy din zhiy doe li hian zy veq zy zen zai khi shiy sian 。"
+            },
+            {
+              "han": "昨日 到 蘇州 個（keq）",
+              "wu": "zoq niq tau su cieu gheq （ keq ）"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "i": 50,
+      "han": "表 4：謂語 持續性 檢驗表（為啥 他動詞 接 tseq 會 變 成功 「做完」？）",
+      "wu": "piau 4 ： yu ngei jiy zoq sin kie ngie piau （ yu zhia ta don zy tsieq tseq wei pie zhin kon 「 tsu woe 」 ？ ）"
+    },
+    {
+      "i": 51,
+      "han": "",
+      "wu": "",
+      "table": {
+        "headers": [
+          {
+            "han": "謂語 類型",
+            "wu": "yu ngei li yin"
+          },
+          {
+            "han": "語法 實例（搭配 tseq）",
+            "wu": "ngei faq zhiq li （ thaq phei tseq ）"
+          },
+          {
+            "han": "事態 持續性",
+            "wu": "tsy thai jiy zoq sin"
+          },
+          {
+            "han": "背後 機制 搭 檢驗 方式",
+            "wu": "bei gheu ki ci taeq kie ngie faon shiq"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "han": "名詞 / 形容詞 / 系動詞",
+              "wu": "min zy / yin yon zy / yi don zy"
+            },
+            {
+              "han": "是 伊 大人 tseq / 面孔 紅 tseq / 房子 有 tseq",
+              "wu": "zy i da nin tseq / mie khon ghon tseq / baon tsy yeu tseq"
+            },
+            {
+              "han": "具 持續性",
+              "wu": "giu jiy zoq sin"
+            },
+            {
+              "han": "描述 主語 性質 或者 狀態，邁過 起事點 就 持續 處 勒 搿個 狀態。",
+              "wu": "mau zhioq ciu ngei sin ciq weq cia zaon thai ， ma kou khi tsy tiae zieu jiy zoq tsy leq gheq kou zaon thai 。"
+            }
+          ],
+          [
+            {
+              "han": "可 持續 自動詞（哭、笑）",
+              "wu": "khou jiy zoq zy don zy （ khoq 、 siau ）"
+            },
+            {
+              "han": "是 伊 笑 tseq（正 勒 笑）",
+              "wu": "zy i siau tseq （ cin leq siau ）"
+            },
+            {
+              "han": "具 持續性",
+              "wu": "giu jiy zoq sin"
+            },
+            {
+              "han": "嘸沒 動作 客體，變化 作用 勒 主語 自身，進入 持續 狀態。",
+              "wu": "m meq don tsoq khaq thi ， pie huo tsoq yon leq ciu ngei zy shin ， tsin niq jiy zoq zaon thai 。"
+            }
+          ],
+          [
+            {
+              "han": "勿 可 持續 自動詞（死、坐）",
+              "wu": "veq khou jiy zoq zy don zy （ sy 、 zou ）"
+            },
+            {
+              "han": "是 伊 死 tseq（處 勒 死 以後 個 狀態）",
+              "wu": "zy i sy tseq （ tsy leq sy yi gheu gheq zaon thai ）"
+            },
+            {
+              "han": "結果 具 持續性",
+              "wu": "kiaq kou giu jiy zoq sin"
+            },
+            {
+              "han": "雖然 勿 可以 加 leqlaq，不過 動作 勒 主語 身上 留下 持續 結果。",
+              "wu": "siu nie veq khou yi ko leqlaq ， feq kou don tsoq leq ciu ngei shin zhian lieu gho jiy zoq kiaq kou 。"
+            }
+          ],
+          [
+            {
+              "han": "他動詞（普通 及物）",
+              "wu": "ta don zy （ phu thon giq veq ）"
+            },
+            {
+              "han": "是 伊 飯 喫 tseq（喫 過 tseq，現在 勿 勒 喫）",
+              "wu": "zy i vae khiq tseq （ khiq ku tseq ， yae zai veq leq khiq ）"
+            },
+            {
+              "han": "勿 具 持續性",
+              "wu": "veq giu jiy zoq sin"
+            },
+            {
+              "han": "變化 落 勒 客體（飯） 上；要 加 前置 leqlaq（「飯 leqlaq 喫 tseq」） 才 轉 成功 持續 勒海。",
+              "wu": "pie huo loq leq khaq thi （ vae ） zhian ； iau ko ziae ciy leqlaq （ 「 vae leqlaq khiq tseq 」 ） zai cioe zhin kon jiy zoq leq he 。"
+            }
+          ],
+          [
+            {
+              "han": "動賓式 / 動結式",
+              "wu": "don pin shiq / don kiaq shiq"
+            },
+            {
+              "han": "是 伊 喫-飯 tseq / 飯 喫光 tseq",
+              "wu": "zy i khiq - vae tseq / vae khiq kuaon tseq"
+            },
+            {
+              "han": "具 持續性",
+              "wu": "giu jiy zoq sin"
+            },
+            {
+              "han": "動賓式 視同 可 持續 自動詞 整體；動結式 自帶 結果 補語，所以 必 呈 持續 狀態。",
+              "wu": "don pin shiq zhiy don khou jiy zoq zy don zy cin thi ； don kiaq shiq zy ta kiaq kou pu ngei ， su yi piq jin jiy zoq zaon thai 。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "i": 52,
+      "han": "三、三維 九級 ＋ ∞：吳語 個 形容詞 程度級 體系",
+      "wu": "sae 、 sae yu kieu kiq ＋ ∞ ： ngu ngei gheq yin yon zy jin doq kiq thi yi"
+    },
+    {
+      "i": 53,
+      "han": "普通話 書面語 個 形容詞 程度 多 靠 割裂 副詞 或者 零星 固定詞 拼湊；原生 吳語（涵蓋 低地、濱海、高地、徽語 搭 甌語） 就 演化 出 一套 像 印歐語 一樣 嚴整 個 「三維 九級＋無限 生動 形式」 詞綴 系統。",
+      "wu": "phu thon wo sy mie ngei gheq yin yon zy jin doq tou khau koq lieq feu zy weq cia liae sin ku din zy pan tseu ； ngioe san ngu ngei （ ghe gheq ti di 、 pin hai 、 kau di 、 hiu ngei taeq eu ngei ） zieu ye huo tsheq iq thau zian in eu ngei iq yan ngie cin gheq 「 sae yu kieu kiq ＋ vu ghae san don yin shiq 」 zy cioq yi thon 。"
+    },
+    {
+      "i": 54,
+      "han": "",
+      "wu": ""
+    },
+    {
+      "i": 55,
+      "han": "FIG. 03 / 吳語 形容詞 三維 九級 立體 座標：拿 單字 詞根 「原型」 做 原點，沿 X（客觀 強度）、Y（主觀 感受）、Z（參照物 對比） 三軸 展開 九級 形態，外加 ∞ 維 修辭 生動 詞綴。",
+      "wu": "FIG. 03 / ngu ngei yin yon zy sae yu kieu kiq liq thi zou piau ： no tae zy zy ken 「 ngioe yin 」 tsu ngioe tiae ， yoe X （ khaq kuoe gian doq ） 、 Y （ ciu kuoe ke zhieu ） 、 Z （ sae ciau veq tei bi ） sae jioq cie khai kieu kiq yin thai ， nga ko ∞ yu sieu zy san don zy cioq 。"
+    },
+    {
+      "i": 56,
+      "han": "表 5：吳語 形容詞 程度級 速查表",
+      "wu": "piau 5 ： ngu ngei yin yon zy jin doq kiq soq tso piau"
+    },
+    {
+      "i": 57,
+      "han": "",
+      "wu": "",
+      "table": {
+        "headers": [
+          {
+            "han": "維度 軸線",
+            "wu": "yu doq jioq sie"
+          },
+          {
+            "han": "程度 層級",
+            "wu": "jin doq zen kiq"
+          },
+          {
+            "han": "構詞 位置 搭 常見 吳語 詞綴（北吳 / 南吳）",
+            "wu": "keu zy yu ciy taeq zhian kiae ngu ngei zy cioq （ poq ngu / ne ngu ）"
+          },
+          {
+            "han": "詞形 範例",
+            "wu": "zy yin vae li"
+          },
+          {
+            "han": "語義 定位",
+            "wu": "ngei ngi din yu"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "han": "原點 (0)",
+              "wu": "ngioe tiae (0)"
+            },
+            {
+              "han": "原型",
+              "wu": "ngioe yin"
+            },
+            {
+              "han": "單字 詞根 勿 加，或者 後置 shian（相）/ nen（然）",
+              "wu": "tae zy zy ken veq ko ， weq cia gheu ciy shian （ sian ） / nen （ nie ）"
+            },
+            {
+              "han": "罪過、黑",
+              "wu": "zei kou 、 heq"
+            },
+            {
+              "han": "嘸沒 程度 偏移 個 中性 狀態",
+              "wu": "m meq jin doq phie yi gheq cion sin zaon thai"
+            }
+          ],
+          [
+            {
+              "han": "X 軸：客觀 強度",
+              "wu": "X jioq ： khaq kuoe gian doq"
+            },
+            {
+              "han": "弱級",
+              "wu": "niaq kiq"
+            },
+            {
+              "han": "後置 shishi / sysy（兮々）；或者 前置 yu'ngae（有限）",
+              "wu": "gheu ciy shishi / sysy （ yi 々 ） ； weq cia ziae ciy yu ' ngae （ yeu ghae ）"
+            },
+            {
+              "han": "罪過 + shishi",
+              "wu": "zei kou + shishi"
+            },
+            {
+              "han": "輕微、略 帶 搿種 性質",
+              "wu": "khin vi 、 liaq ta gheq cion sin ciq"
+            }
+          ],
+          [
+            {
+              "han": "X 軸：客觀 強度",
+              "wu": "X jioq ： khaq kuoe gian doq"
+            },
+            {
+              "han": "強級",
+              "wu": "gian kiq"
+            },
+            {
+              "han": "北吳 後置 leshi（來兮）；南吳 後置 shie（顯）",
+              "wu": "poq ngu gheu ciy leshi （ lai yi ） ； ne ngu gheu ciy shie （ hiae ）"
+            },
+            {
+              "han": "罪過 + leshi / shie",
+              "wu": "zei kou + leshi / shie"
+            },
+            {
+              "han": "程度 顯著 增強",
+              "wu": "jin doq hiae ciaq tsen gian"
+            }
+          ],
+          [
+            {
+              "han": "X 軸：客觀 強度",
+              "wu": "X jioq ： khaq kuoe gian doq"
+            },
+            {
+              "han": "極度級",
+              "wu": "giq doq kiq"
+            },
+            {
+              "han": "北吳 後置 seqshi（煞兮）；南吳 後置 man（猛）",
+              "wu": "poq ngu gheu ciy seqshi （ saq yi ） ； ne ngu gheu ciy man （ man ）"
+            },
+            {
+              "han": "罪過 + seqshi / man",
+              "wu": "zei kou + seqshi / man"
+            },
+            {
+              "han": "達到 客觀 強度 個 極限值",
+              "wu": "daq tau khaq kuoe gian doq gheq giq ghae jiq"
+            }
+          ],
+          [
+            {
+              "han": "Y 軸：主觀 感受",
+              "wu": "Y jioq ： ciu kuoe ke zhieu"
+            },
+            {
+              "han": "適度級",
+              "wu": "ciq doq kiq"
+            },
+            {
+              "han": "單字 詞根 + uu（乎乎）",
+              "wu": "tae zy zy ken + uu （ wu wu ）"
+            },
+            {
+              "han": "黑 + uu",
+              "wu": "heq + uu"
+            },
+            {
+              "han": "符合 說話者 主觀 預期 個 適中 程度",
+              "wu": "vu gheq shioq wo cia ciu kuoe yi gi gheq ciq cion jin doq"
+            }
+          ],
+          [
+            {
+              "han": "Y 軸：主觀 感受",
+              "wu": "Y jioq ： ciu kuoe ke zhieu"
+            },
+            {
+              "han": "過度級",
+              "wu": "kou doq kiq"
+            },
+            {
+              "han": "單字 詞根 + kudeu（過頭）",
+              "wu": "tae zy zy ken + kudeu （ kou deu ）"
+            },
+            {
+              "han": "黑 + kudeu",
+              "wu": "heq + kudeu"
+            },
+            {
+              "han": "超出 主觀 忍受 或者 合理 邊界（類 英語 too）",
+              "wu": "chiau tsheq ciu kuoe nin zhieu weq cia gheq li piae ka （ li in ngei too ）"
+            }
+          ],
+          [
+            {
+              "han": "Z 軸：參照物 對比",
+              "wu": "Z jioq ： sae ciau veq tei bi"
+            },
+            {
+              "han": "比較級",
+              "wu": "bi kau kiq"
+            },
+            {
+              "han": "後置 soq（些）、ngae（限）、veqku（弗過）、tsoq sy yin",
+              "wu": "gheu ciy soq （ si ） 、 ngae （ ghae ） 、 veqku （ feq kou ） 、 tsoq sy yin"
+            },
+            {
+              "han": "黑 + soq / ngae",
+              "wu": "heq + soq / ngae"
+            },
+            {
+              "han": "相較 於 特定 參照 對象 更 甚 一籌",
+              "wu": "sian kau i deq din sae ciau tei zian kan zhin iq jieu"
+            }
+          ],
+          [
+            {
+              "han": "Z 軸：參照物 對比",
+              "wu": "Z jioq ： sae ciau veq tei bi"
+            },
+            {
+              "han": "頂級（最高級）",
+              "wu": "tin kiq （ tsei kau kiq ）"
+            },
+            {
+              "han": "前置 頂（或者 敢）+ 詞根",
+              "wu": "ziae ciy tin （ weq cia ke ） + zy ken"
+            },
+            {
+              "han": "頂 + 黑",
+              "wu": "tin + heq"
+            },
+            {
+              "han": "參照 集合 裏向 個 最高端",
+              "wu": "sae ciau ziq gheq li hian gheq tsei kau toe"
+            }
+          ],
+          [
+            {
+              "han": "∞ 維：修辭 派生",
+              "wu": "∞ yu ： sieu zy pha san"
+            },
+            {
+              "han": "生動 形式",
+              "wu": "san don yin shiq"
+            },
+            {
+              "han": "狀態 描述、比喻、起興、擬聲 詞綴 黏附 勒 單字 詞根",
+              "wu": "zaon thai mau zhioq 、 bi yu 、 khi hin 、 ngi shin zy cioq nie vu leq tae zy zy ken"
+            },
+            {
+              "han": "開放 派生族",
+              "wu": "khai faon pha san zoq"
+            },
+            {
+              "han": "具 極 高 生產力 個 形容詞 修辭 系統",
+              "wu": "giu giq kau san sae liq gheq yin yon zy sieu zy yi thon"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "i": 58,
+      "han": "五、歷史 演化 倒掛 搭 吳語 「高階化」 書面 路徑",
+      "wu": "ngu 、 liq sy ye huo tau kuo taeq ngu ngei 「 kau ka huo 」 sy mie lu kin"
+    },
+    {
+      "i": 59,
+      "han": "理解 上述 語法 骨骼 以後，回頭 檢視 南北 吳語 個 歷史 演化，會 浮現 一組 反直覺 個 「倒掛 現象」——同時 也 可以 看 清 為啥 傳統 文藝式 個 方言 寫作 嘸沒 辦法 讓 吳語 承載 現代 高階 文本。",
+      "wu": "li gha zhian zhioq ngei faq kueq kaq yi gheu ， wei deu kie zhiy ne poq ngu ngei gheq liq sy ye huo ， wei veu yae iq tsu fae jiq kau gheq 「 tau kuo yae zian 」 — — don zhiy a khou yi khoe tsin yu zhia cioe thon ven ngi shiq gheq faon ngie sia tsoq m meq bae faq nian ngu ngei zhin tsai yae dai kau ka ven pen 。"
+    },
+    {
+      "i": 60,
+      "han": "表 7：南北 吳語 歷史 演化 倒掛 搭 書面化 三條 路徑 對照表",
+      "wu": "piau 7 ： ne poq ngu ngei liq sy ye huo tau kuo taeq sy mie huo sae diau lu kin tei ciau piau"
+    },
+    {
+      "i": 61,
+      "han": "",
+      "wu": "",
+      "table": {
+        "headers": [
+          {
+            "han": "維度／方案",
+            "wu": "yu doq ／ faon oe"
+          },
+          {
+            "han": "核心 特徵 搭 歷史 成因",
+            "wu": "ghaq sin deq cin taeq liq sy zhin in"
+          },
+          {
+            "han": "實際 後果 搭 結構 評估",
+            "wu": "zhiq tsi gheu kou taeq kiaq keu bin ku"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "han": "語音 演化 速度 倒掛",
+              "wu": "ngei in ye huo soq doq tau kuo"
+            },
+            {
+              "han": "明代 《洪武正韻》 凍結 tseq 接壤 南直隸 個 北吳 語音；南吳（溫州、台州 等 封閉 山海區） 勒 清代 以後 脫離 官話 滲透，語音 自然 演化 極 快。",
+              "wu": "min dai 《 ghon vu cin yun 》 ton kiaq tseq tsieq nian ne jiq li gheq poq ngu ngei in ； ne ngu （ uen cieu 、 thai cieu tai fon pi sae hai eu ） leq tsin dai yi gheu dei li kuoe wo sen shioq ， ngei in zy nie ye huo giq khua 。"
+            },
+            {
+              "han": "造成 「南吳 語音 演化 快、北吳 慢」，並且 「文讀＝當朝 推普 官話音、白讀＝前朝 殘留 官話音」（對比 南北 讀音 接近 勿 接近，可以 按 「七成 法則」 粗判 詞彙 定型 勒 唐宋 或者 分化 勒 元明）。",
+              "wu": "tsau zhin 「 ne ngu ngei in ye huo khua 、 poq ngu mae 」 ， bin tsia 「 ven deu ＝ taon ciau the phu kuoe wo in 、 baq deu ＝ ziae ciau zae lieu kuoe wo in 」 （ tei bi ne poq deu in tsieq gin veq tsieq gin ， khou yi oe 「 tsiq zhin faq tseq 」 zu phoe zy yu din yin leq daon son weq cia fen huo leq ngioe min ） 。"
+            }
+          ],
+          [
+            {
+              "han": "語法 保留度 倒掛",
+              "wu": "ngei faq pau lieu doq tau kuo"
+            },
+            {
+              "han": "浙北 搭 上海 郊縣 商業 市鎮 演化 並且 保留 tseq 極 豐富 個 三態 助詞 搭 口語 語法；反而 府城／縣城 士大夫 階層 長期 混用 「藍青 官話」，句法 更 靠近 明清 官話。",
+              "wu": "cieq poq taeq zaon he kau yoe shian ngieq zhiy cin ye huo bin tsia pau lieu tseq giq fon feu gheq sae thai zu zy taeq kheu ngei ngei faq ； fae ni fu zhin ／ yoe zhin zy da fu ka zen jian gi wen yon 「 lae tsin kuoe wo 」 ， giu faq kan khau gin min tsin kuoe wo 。"
+            },
+            {
+              "han": "打破 「城市話 頂 純正」 或者 「南吳 一定 更 保守」 個 單線 刻板 印象；同時 吳語 保留 高度 內生 思維 主導 個 連讀 切分（比如 太湖片 拿 「中華人民共和國」 切 成 三個 獨立 變調 詞組 [tsōn gho], [tshén min], [kôn ‘oq khoq]）。",
+              "wu": "tan phou 「 zhin zhiy wo tin ciun cin 」 weq cia 「 ne ngu iq din kan pau shieu 」 gheq tae sie kheq pae in zian ； don zhiy ngu ngei pau lieu kau doq nei san sy yu ciu dau gheq lie deu tsi fen （ bi ni tha wu phiae no 「 cion huo nin min gion ghou kueq 」 tsi zhin sae kou doq liq pie cieu zy tsu [tsōn gho] , [tshén min] , [kôn ‘ oq khoq] ） 。"
+            }
+          ],
+          [
+            {
+              "han": "路徑 A：藍青 官話 舊 文學（比如 《海上花列傳》）",
+              "wu": "lu kin A ： lae tsin kuoe wo gieu ven ghoq （ bi ni 《 hai zhian huo ciu cioe 》 ）"
+            },
+            {
+              "han": "「官話 語法 骨架 ＋ 半官 半吳 詞彙 皮 ＋ 少許 虛詞」，直接 拿 吳語 朗讀 普通話 結構 文本。",
+              "wu": "「 kuoe wo ngei faq kueq ko ＋ poe kuoe poe ngu zy yu bi ＋ shiau hei hei zy 」 ， jiq tsieq no ngu ngei laon deu phu thon wo kiaq keu ven pen 。"
+            },
+            {
+              "han": "失敗 陷阱：徹底 掩蓋 吳語 原生 個 三態 疊加、名詞 三層 實例化 搭 SOV 思維，淪為 嘸沒 效率 個 「土話」。",
+              "wu": "shiq ba ghae zin ： chieq ti ie gheq ngu ngei ngioe san gheq sae thai diaq ko 、 min zy sae zen zhiq li huo taeq SOV sy yu ， liun yu m meq ghau li gheq 「 du wo 」 。"
+            }
+          ],
+          [
+            {
+              "han": "路徑 B：激進 純 拉丁化（東幹語 前車之鑑）",
+              "wu": "lu kin B ： kiau tsin ciun la tin huo （ ton koe ngei ziae chia ciy kae ）"
+            },
+            {
+              "han": "徹底 拋棄 漢字，純 拿 拼音 字母 轉寫 方言。",
+              "wu": "chieq ti phau khi hoe zy ， ciun no pan in zy meu cioe sia faon ngie 。"
+            },
+            {
+              "han": "失敗 陷阱：脫離 漢字 以後 喪失 高階 抽象 詞彙 個 原生 構詞 能力，嘸沒 辦法 承載 現代 科技 搭 學術 文本。",
+              "wu": "shiq ba ghae zin ： dei li hoe zy yi gheu saon shiq kau ka chieu zian zy yu gheq ngioe san keu zy nai liq ， m meq bae faq zhin tsai yae dai khou gi taeq ghoq zhioq ven pen 。"
+            }
+          ],
+          [
+            {
+              "han": "路徑 C：漢字（實詞）＋ 吳小字（虛詞）",
+              "wu": "lu kin C ： hoe zy （ zhiq zy ） ＋ ngu siau zy （ hei zy ）"
+            },
+            {
+              "han": "借鑑 日語 「漢字＋假名」 搭 契丹／女真 小字：實詞 用 漢字 跨區 溝通，虛詞 搭 語法 後綴 用 寬式 表音 「吳小字」 標記（入文 可以 勿 標 聲調、取消 yu 韻母）。",
+              "wu": "tsia kae niq ngei 「 hoe zy ＋ ko min 」 taeq khi tae ／ ni cin siau zy ： zhiq zy yon hoe zy khu eu keu thon ， hei zy taeq ngei faq gheu cioq yon khuoe shiq piau in 「 ngu siau zy 」 piau ki （ niq ven khou yi veq piau shin cieu 、 tseu siau yu yun meu ） 。"
+            },
+            {
+              "han": "高階化 可行 方案：繞過 南北 正音 死結，勒 視覺 上 徹底 分離 實詞 搭 功能 語法 位元，消除 漢字 實虛 勿 分 對 句法 分析 個 干擾。",
+              "wu": "kau ka huo khou ghan faon oe ： niau kou ne poq cin in sy kiaq ， leq zhiy kau zhian chieq ti fen li zhiq zy taeq kon nai ngei faq yu ngioe ， siau dzy hoe zy zhiq hei veq fen tei giu faq fen siq gheq koe niau 。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "i": 62,
+      "han": "常見 問題（FAQ）",
+      "wu": "zhian kiae ven di （ FAQ ）"
+    },
+    {
+      "i": 63,
+      "han": "Q1：吳語 真個 是 SOV 語序？為啥 平常 聽到 個 吳語 也 有 交關 SVO 句子？",
+      "wu": "Q1 ： ngu ngei cin kou zy SOV ngei zi ？ yu zhia bie zhian thin tau gheq ngu ngei a yeu kau kuae SVO giu tsy ？"
+    },
+    {
+      "i": 64,
+      "han": "吳語 同時 存在 SOV 搭 SVO 兩種 表層 語序，不過 兩者 有 明確 個 語法 搭 信息 分工。等到 賓語 是 確指、具體 或者 雙方 已知 個 實體 個 辰光，原生 吳語（尤其 是 南吳 台州話） 高度 傾向 採用 裸用 SOV 語序（比如 「ha我 藥 喫ghau」）；等到 賓語 泛指、或者 搭 動詞 捆綁 成 一項 整體 活動 概念 個 辰光，才 會 出現 SVO 形式（比如 「我 喫藥ghau」），伊 個 本質 更 接近 動名詞化。",
+      "wu": "ngu ngei don zhiy zen zai SOV taeq SVO lian cion piau zen ngei zi ， feq kou lian cia yeu min khoq gheq ngei faq taeq sin siq fen kon 。 tai tau pin ngei zy khoq ciy 、 giu thi weq cia saon faon yi ci gheq zhiq thi gheq zhin kuaon ， ngioe san ngu ngei （ yeu gi zy ne ngu thai cieu wo ） kau doq khion hian tsai yon lou yon SOV ngei zi （ bi ni 「 ha ngu liaq khiq ghau 」 ） ； tai tau pin ngei fae ciy 、 weq cia taeq don zy khuen paon zhin iq ghaon cin thi kuoq don kai niae gheq zhin kuaon ， zai wei tsheq yae SVO yin shiq （ bi ni 「 ngu khiq liaq ghau 」 ） ， i gheq pen ciq kan tsieq gin don min zy huo 。"
+    },
+    {
+      "i": 65,
+      "han": "Q2：吳語 語法 研究 搭 喬姆斯基 個 生成語法學 有 啥 關係？",
+      "wu": "Q2 ： ngu ngei ngei faq ngiae kieu taeq giau meu sy ki gheq san zhin ngei faq ghoq yeu zhia kuae ki ？"
+    },
+    {
+      "i": 66,
+      "han": "PUTARA 等 人 代表 個 現代 吳語 語法 研究，雖然 勿 是 學院派 畫 句法樹 個 形式 推導，不過 勒 方法論 上 深受 喬姆斯基 啟發：拒絕 陷入 傳統 方言學 對 單字 音韻 細節 個 無止境 考證，改 拿 「深層 語法 位元（比如 七種 事態 助詞）」「系統 遞推性」 搭 「母語者 合語法 直覺」 做 核心，拿 南北 吳語 迥異 個 表層 讀音 統一 歸納 進 同一套 底層 句法 骨骼 裏向。",
+      "wu": "PUTARA tai nin dai piau gheq yae dai ngu ngei ngei faq ngiae kieu ， siu nie veq zy ghoq woe pha waq giu faq zhiu gheq yin shiq the dau ， feq kou leq faon faq len zhian shin zhieu giau meu sy ki khi faq ： gei zioq ghae niq cioe thon faon ngie ghoq tei tae zy in yun si tsiaq gheq vu ciy kin khau cin ， kai no 「 shin zen ngei faq yu ngioe （ bi ni tsiq cion tsy thai zu zy ） 」 「 yi thon di the sin 」 taeq 「 meu ngei cia gheq ngei faq jiq kau 」 tsu ghaq sin ， no ne poq ngu ngei yon yi gheq piau zen deu in thon iq kiu neq tsin don iq thau ti zen giu faq kueq kaq li hian 。"
+    },
+    {
+      "i": 67,
+      "han": "Q3：為啥 台州話 可以 講 「門 開gathi」，卻 勿 可以 講 「我 讀書gathi」？",
+      "wu": "Q3 ： yu zhia thai cieu wo khou yi kaon 「 men khai gathi 」 ， khiaq veq khou yi kaon 「 ngu deu sy gathi 」 ？"
+    },
+    {
+      "i": 68,
+      "han": "因為 吳語 對 「靜態 結果 持續」 搭 「動態 動作」 有 嚴格 個 句法 邊界。「門 開 勒海」「照片 掛 勒海」 屬於 動作 完成 以後 留 勒 物品 上 個 靜止 狀態，可以 直接 掛載 後置 狀態 標記 gathi；「人 讀書」 是 持續 消耗 精力 個 動態 施事 行為，必須 依 時態 使用 前置 個 進行體 標記——現在時 用 zhietaq（對應 北吳 leqda），過去時 用 zhiega（對應 北吳 leqhu，比如 「ha我 zhiega 讀書」）。至於 台州話 個 過去 標記 ga 搭 北吳 個 hu（兩者 作興 同源 於 底層 處所詞 「何許 gahu」，台州話 「啥地方」 到 今朝 仍舊 讀 gawu，由 方位 勿 確定 演變 成功 時間 上 個 非 現在時，並且 像 第二人稱 「爾儂」 南 取 「爾」、北 取 「儂」 一樣 由 南北 吳 各 取 半截），正 說明 兩者 勒 底層 語素 搭 句法 結構 上 高度 同源。",
+      "wu": "in yu ngu ngei tei 「 zin thai kiaq kou jiy zoq 」 taeq 「 don thai don tsoq 」 yeu ngie kaq gheq giu faq piae ka 。 「 men khai leq he 」 「 ciau phiae kuo leq he 」 cioq i don tsoq woe zhin yi gheu lieu leq veq phin zhian gheq zin ciy zaon thai ， khou yi jiq tsieq kuo tsai gheu ciy zaon thai piau ki gathi ； 「 nin deu sy 」 zy jiy zoq siau hau tsin liq gheq don thai shi tsy ghan yu ， piq siu i zhiy thai sy yon ziae ciy gheq tsin ghan thi piau ki — — yae zai zhiy yon zhietaq （ tei in poq ngu leqda ） ， kou khei zhiy yon zhiega （ tei in poq ngu leqhu ， bi ni 「 ha ngu zhiega deu sy 」 ） 。 ciy i thai cieu wo gheq kou khei piau ki ga taeq poq ngu gheq hu （ lian cia tsoq hin don ngioe i ti zen tsy su zy 「 ghou hei gahu 」 ， thai cieu wo 「 zhia di faon 」 tau kin ciau nin gieu deu gawu ， yeu faon yu veq khoq din ye pie zhin kon zhiy kae zhian gheq fi yae zai zhiy ， bin tsia zian di ni nin chin 「 ni non 」 ne tseu 「 ni 」 、 poq tseu 「 non 」 iq yan yeu ne poq ngu koq tseu poe ziaq ） ， cin shioq min lian cia leq ti zen ngei su taeq giu faq kiaq keu zhian kau doq don ngioe 。"
+    },
+    {
+      "i": 69,
+      "han": "Q4：台州話 個 未來 助詞 mae 放 勒 句尾（ha我 上班khe mae） 屬於 語氣詞？",
+      "wu": "Q4 ： thai cieu wo gheq vi lai zu zy mae faon leq giu vi （ ha ngu zhian pae khe mae ） cioq i ngei hi zy ？"
+    },
+    {
+      "i": 70,
+      "han": "伊 更 準確 個 定位 是 「正 勒 發生 句末 語法化 個 未來 焦點 助詞」。勒 常規 語序 裏向 mae 位 勒 動詞 前頭（相當於 英語 will），不過 勒 急促 強調 個 辰光，吳語 底層 拿 核心 事態 搭 情態 標記 放 勒 句尾 個 句法 習慣 會 拿 mae 拉 到 句末；因為 搿個 演化 仍舊 勒 發生，伊 目前 仍舊 保持 語音 獨立，還 嘸沒 像 ghau、liau 實蓋 弱化 成功 黏附 詞尾。",
+      "wu": "i kan cioq khoq gheq din yu zy 「 cin leq faq san giu moq ngei faq huo gheq vi lai tsiau tiae zu zy 」 。 leq zhian kiu ngei zi li hian mae yu leq don zy ziae deu （ sian taon i in ngei will ） ， feq kou leq kiq tsoq gian cieu gheq zhin kuaon ， ngu ngei ti zen no ghaq sin tsy thai taeq zin thai piau ki faon leq giu vi gheq giu faq ziq kuae wei no mae la tau giu moq ； in yu gheq kou ye huo nin gieu leq faq san ， i moq ziae nin gieu pau jiy ngei in doq liq ， wae m meq zian ghau 、 liau zhiq gheq niaq huo zhin kon nie vu zy vi 。"
+    }
+  ]
+}

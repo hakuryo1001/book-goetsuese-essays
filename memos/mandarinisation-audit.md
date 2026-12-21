@@ -282,7 +282,7 @@ For 以來, split the time phrase out (see §3.2) rather than hunting a synonym 
 
 - `specification.md`: 「Do not treat 搿 as Shanghai “this”: in Wuxi, 搿 means “hug”.」 Wiktionary attests Shanghai 搿個 「這個」 and 搿能 「這樣」. The Wuxi hug sense is real and irrelevant to the Shanghai demonstrative.
 - `lexicon.md` row 這個: Shanghai cell is 「look up」; Suzhou is 搿个 / 哀个. Pott 第個 is missing from the row.
-- Pack examples in `SKILL.md`, `critic.md`, `register.md`, `discourse.md`, `syntax.md`, and `lexicon.md` use 箇. The book uses 第個. `putara-grammar.json` has 33 entries, none of them a demonstrative.
+- Pack examples in `SKILL.md`, `critic.md`, `register.md`, `discourse.md`, `syntax.md`, and `lexicon.md` use 箇. The book uses 第個. `遠雷弗響-grammar.json` has 33 entries, none of them a demonstrative.
 - `syntax.md` already prefers a bare classifier: 「Bare classifier + noun is productive」. The translations do not follow that.
 
 **Frequency.** 254 第個 in 17 essays. Essay 13 has 92. Many of those are anaphoric 這個 / 這種 copied as 第個 / 第種, where Wu would often use a bare classifier, 伊, or drop the demonstrative.
@@ -429,7 +429,7 @@ Optional: a small counting script that prints the §2.3 table for a draft. The c
 - Keep Wuxi affirmative 咾 in the Wuxi table.
 - 末: add Ningbo pause 「提頓」 beside the existing hypothetical gloss, so topic 末 is sourced.
 
-### 5.7 `dictionaries/putara-grammar.json`
+### 5.7 `dictionaries/遠雷弗響-grammar.json`
 
 Record gaps. Do not invent morphemes.
 
@@ -438,7 +438,7 @@ Missing from the 33-entry 播音體 grammar file:
 - demonstrative (第個 / 搿個 / 箇 / 地個)
 - distal demonstrative (伊個)
 - clause-joining 咾 / 佬
-- topic 末 (末 is in Pott and Ningbo; it is not in `putara-grammar`)
+- topic 末 (末 is in Pott and Ningbo; it is not in `遠雷弗響-grammar`)
 - modal 可以 / 好
 - 一直
 

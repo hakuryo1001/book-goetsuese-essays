@@ -1,6 +1,6 @@
 ---
 name: goetsuese-generation
-description: Writes and revises native Wu Chinese (Goetsuese) under PUTARA written-language dogma. Use when producing, translating, revising, or reviewing Wu prose, including 吳語, 播音體, 高階化, ngven, Siauzy, 吳小字, Mandarinisation, and 官話化.
+description: Writes and revises native Wu Chinese (Goetsuese) under 遠雷弗響 written-language dogma. Use when producing, translating, revising, or reviewing Wu prose, including 吳語, 播音體, 高階化, ngven, Siauzy, 吳小字, Mandarinisation, and 官話化.
 ---
 
 # Goetsuese generation

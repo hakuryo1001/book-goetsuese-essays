@@ -127,7 +127,7 @@ def merge_source(n: int, recovered: dict[int, str]) -> None:
 def main() -> int:
     OCR_DIR.mkdir(parents=True, exist_ok=True)
     missing_images: list[str] = []
-    for n in range(1, 19):
+    for n in range(1, 20):
         images = essay_images(n)
         source = json.loads((SOURCE / f"{n:02d}.json").read_text(encoding="utf-8"))
         expected = sum(1 for b in source["blocks"] if b.get("type") == "figure")
